@@ -1,0 +1,54 @@
+{
+  "eltriks": {
+    "class": "overseer",
+    "female": false,
+    "texts": {
+      "name": "Eltriks",
+      "biography": "Eltriks shields his broods from hostile sorcery, preparing for every magical threat.",
+      "specialty": {
+        "name": "Swarm Dispersal",
+        "tooltip": "Swarm Dispersal",
+        "description": "Once per battle, using the hero's spell action: the Swarm takes 25% less spell damage for 1 round, but cannot retaliate."
+      }
+    },
+    "images": {
+      "specialtySmall": "swarm/heroAbilities/disperse-small.png",
+      "specialtyLarge": "swarm/heroAbilities/disperse-large.png",
+      "large": "swarm/heroes/eltriks/portrait-large.png",
+      "small": "swarm/heroes/eltriks/portrait-small.png"
+    },
+    "army": [
+      {
+        "creature": "zergling1",
+        "min": 10,
+        "max": 15
+      },
+      {
+        "creature": "roach1",
+        "min": 6,
+        "max": 9
+      },
+      {
+        "creature": "hydralisk1",
+        "min": 4,
+        "max": 6
+      }
+    ],
+    "skills": [
+      {
+        "skill": "resistance",
+        "level": "advanced"
+      }
+    ],
+    "specialty": {
+      "bonuses": {
+        "uniqueSkill": {
+          "type": "SPELL",
+          "subtype": "swHeroDisperse",
+          "val": 3,
+          "addInfo": true
+        }
+      }
+    }
+  }
+}

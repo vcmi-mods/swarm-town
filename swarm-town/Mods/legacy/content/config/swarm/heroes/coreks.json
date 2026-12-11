@@ -1,0 +1,57 @@
+{
+	"coreks" : {
+		"class" : "overseer",
+		"female" : true,
+		"texts" : {
+			"name" : "Сoreks",
+			"biography" : "undetermined",
+			"specialty" : {
+				"description" : "Increases Speed of any Roaches or Ravagers by 1 and their Attack and Defense skills by 5% for every 2 levels (rounded up)",
+				"tooltip" : "Creature Bonus: Roaches",
+				"name" : "Roaches"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "swarm/heroes/coreks/spec-small.png",
+			"specialtyLarge" : "swarm/heroes/coreks/spec-large.png",
+			"large" : "swarm/heroes/coreks/portrait-large.png",
+			"small" : "swarm/heroes/coreks/portrait-small.png"
+		},
+
+		"spellbook" : [
+			"magicArrow"
+		],
+		"army" : [
+			{
+				"creature" : "roach1",
+				"min" : 4,
+				"max" : 9
+			},
+			{
+				"creature" : "roach1",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "roach1",
+				"min" : 4,
+				"max" : 6
+			}
+		],
+
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "offence"
+			},
+			{
+				"level" : "basic",
+				"skill" : "tactics"
+			}
+		],
+
+		"specialty" : {
+			"creature" : "roach1"
+		}
+	}
+}

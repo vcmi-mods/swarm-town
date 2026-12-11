@@ -1,0 +1,118 @@
+{
+  "core:deadVegetation": {
+    "types": {
+      "object": {
+        "templates": {
+          "creLanDeaVeg00": {
+            "animation": "creep/decorations/deadVegetation/creLanDeaVeg00",
+            "mask": [
+              "0B",
+              "BB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "creLanDeaVeg01": {
+            "animation": "creep/decorations/deadVegetation/creLanDeaVeg01",
+            "mask": [
+              "0B",
+              "BB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "creLanDeaVeg02": {
+            "animation": "creep/decorations/deadVegetation/creLanDeaVeg02",
+            "mask": [
+              "0B",
+              "BB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "creLanDeaVeg03": {
+            "animation": "creep/decorations/deadVegetation/creLanDeaVeg03",
+            "mask": [
+              "0B",
+              "BB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "creLanDeaVeg04": {
+            "animation": "creep/decorations/deadVegetation/creLanDeaVeg04",
+            "mask": [
+              "0BB0",
+              "BBBB",
+              "0BBB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "creLanDeaVeg05": {
+            "animation": "creep/decorations/deadVegetation/creLanDeaVeg05",
+            "mask": [
+              "0BBB",
+              "BBBB",
+              "BBB0"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "creLanDeaVeg06": {
+            "animation": "creep/decorations/deadVegetation/creLanDeaVeg06",
+            "mask": [
+              "BBB0",
+              "BBBB",
+              "0BBB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "creLanDeaVeg07": {
+            "animation": "creep/decorations/deadVegetation/creLanDeaVeg07",
+            "mask": [
+              "0BBB",
+              "BBBB",
+              "BBB0"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "creLanDeaVeg08": {
+            "animation": "creep/decorations/deadVegetation/creLanDeaVeg08",
+            "mask": [
+              "0BB0",
+              "BBBB",
+              "BBBB",
+              "0BBB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "creLanDeaVeg09": {
+            "animation": "creep/decorations/deadVegetation/creLanDeaVeg09",
+            "mask": [
+              "00BB",
+              "BBBB",
+              "BBBB",
+              "BBB0"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

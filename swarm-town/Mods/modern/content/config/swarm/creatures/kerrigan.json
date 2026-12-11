@@ -1,0 +1,106 @@
+{
+  "kerrigan1": {
+    "name": {
+      "plural": "Queens of Blades",
+      "singular": "Queen of Blades"
+    },
+    "special": true,
+    "faction": "swarm",
+    "level": 0,
+    "cost": {
+      "gold": 140
+    },
+    "speed": 4,
+    "hitPoints": 40,
+    "shots": 24,
+    "attack": 5,
+    "defense": 5,
+    "damage": {
+      "min": 6,
+      "max": 12
+    },
+    "fightValue": 130,
+    "aiValue": 156,
+    "advMapAmount": {
+      "min": 16,
+      "max": 25
+    },
+    "growth": 9,
+    "doubleWide": true,
+    "abilities": {
+      "magicResistance": {
+        "type": "MAGIC_RESISTANCE",
+        "val": 5,
+        "icon": "swarm/abilities/native/psionicCarapace.png"
+      },
+      "castsAmount": {
+        "type": "CASTS",
+        "val": 1,
+        "hidden": true
+      },
+      "enchant": {
+        "type": "CREATURE_ENCHANT_POWER",
+        "val": 1,
+        "hidden": true
+      },
+      "spellpower": {
+        "type": "CREATURE_SPELL_POWER",
+        "val": 100,
+        "hidden": true
+      },
+      "healPower": {
+        "type": "SPECIFIC_SPELL_POWER",
+        "subtype": "core:cure",
+        "val": 30,
+        "hidden": true
+      },
+      "cure": {
+        "type": "SPELLCASTER",
+        "subtype": "core:cure",
+        "val": 2,
+        "icon": "swarm/abilities/native/transfusion.png"
+      }
+    },
+    "graphics": {
+      "animation": "swarm/battle/kerrigan2",
+      "iconSmall": "swarm/iconsSmall/kerrigan2s.png",
+      "iconLarge": "swarm/iconsBig/kerrigan2l.png",
+      "timeBetweenFidgets": 1,
+      "animationTime": {
+        "walk": 1.0,
+        "attack": 1,
+        "idle": 10
+      },
+      "missile": {
+        "projectile": "swarm/battle/projectile/stinger.def",
+        "attackClimaxFrame": 7,
+        "offset": {
+          "upperX": 41,
+          "upperY": -92,
+          "middleX": 58,
+          "middleY": -79,
+          "lowerX": 29,
+          "lowerY": -14
+        },
+        "frameAngles": [
+          90,
+          72,
+          45,
+          27,
+          0,
+          -27,
+          -45,
+          -72,
+          -90
+        ]
+      }
+    },
+    "sound": {
+      "attack": "swarm/kerrigan_attack.wav",
+      "defend": "swarm/kerrigan_defend.wav",
+      "killed": "swarm/kerrigan_killed.wav",
+      "move": "swarm/kerrigan_move.wav",
+      "wince": "swarm/kerrigan_wince.wav"
+    }
+  }
+}

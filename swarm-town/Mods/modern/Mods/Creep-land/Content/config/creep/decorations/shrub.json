@@ -1,0 +1,112 @@
+{
+  "core:shrub": {
+    "types": {
+      "object": {
+        "templates": {
+          "creLanShr00": {
+            "animation": "creep/decorations/shrub/creLanShr00",
+            "mask": [
+              "00",
+              "BB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "creLanShr01": {
+            "animation": "creep/decorations/shrub/creLanShr01",
+            "mask": [
+              "00",
+              "BB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "creLanShr02": {
+            "animation": "creep/decorations/shrub/creLanShr02",
+            "mask": [
+              "00",
+              "BB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "creLanShr03": {
+            "animation": "creep/decorations/shrub/creLanShr03",
+            "mask": [
+              "00",
+              "BB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "creLanShr04": {
+            "animation": "creep/decorations/shrub/creLanShr04",
+            "mask": [
+              "BB",
+              "00"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "creLanShr05": {
+            "animation": "creep/decorations/shrub/creLanShr05",
+            "mask": [
+              "0B",
+              "BB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "creLanShr06": {
+            "animation": "creep/decorations/shrub/creLanShr06",
+            "mask": [
+              "00",
+              "BB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "creLanShr07": {
+            "animation": "creep/decorations/shrub/creLanShr07",
+            "mask": [
+              "00",
+              "BB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "creLanShr08": {
+            "animation": "creep/decorations/shrub/creLanShr08",
+            "mask": [
+              "000",
+              "BBB",
+              "BBB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "creLanShr09": {
+            "animation": "creep/decorations/shrub/creLanShr09",
+            "mask": [
+              "000",
+              "BBB",
+              "BBB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

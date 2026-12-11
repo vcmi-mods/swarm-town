@@ -1,0 +1,121 @@
+{
+  "corrosiveBile": {
+    "flags": {
+      "damage": true,
+      "negative": true,
+      "special": true
+    },
+    "defaultGainChance": 0,
+    "graphics": {
+      "iconEffect": "swarm/spells/corrosiveBileEffect.png",
+      "iconScenarioBonus": "swarm/heroAbilities/corrosiveBile-scenario.png",
+      "iconScroll": "swarm/heroAbilities/corrosiveBile-scroll.png",
+      "iconImmune": "swarm/abilities/native/corrosiveBile.png",
+      "iconBook": "swarm/heroAbilities/corrosiveBile-book.png"
+    },
+    "level": 0,
+    "levels": {
+      "advanced": {
+        "battleEffects": {
+          "aBileVisual": {
+            "type": "swarm-town.modern:swBileVisual",
+            "optional": true
+          },
+          "directDamage": {
+            "type": "core:damage"
+          }
+        },
+        "cost": 1,
+        "description": "{Corrosive Bile}\n\nDeals 5 spell damage per living Ravager to the target hex and adjacent hexes, including allies. Shares 2 casts per battle with Dissolving Bile. Spell protection applies.",
+        "power": 0,
+        "range": "0,1",
+        "targetModifier": {
+          "smart": false
+        }
+      },
+      "base": {
+        "battleEffects": {
+          "aBileVisual": {
+            "type": "swarm-town.modern:swBileVisual",
+            "optional": true
+          },
+          "directDamage": {
+            "type": "core:damage"
+          }
+        },
+        "range": "0,1",
+        "targetModifier": {
+          "smart": false
+        },
+        "power": 0
+      },
+      "basic": {
+        "battleEffects": {
+          "aBileVisual": {
+            "type": "swarm-town.modern:swBileVisual",
+            "optional": true
+          },
+          "directDamage": {
+            "type": "core:damage"
+          }
+        },
+        "cost": 1,
+        "description": "{Corrosive Bile}\n\nDeals 5 spell damage per living Ravager to the target hex and adjacent hexes, including allies. Shares 2 casts per battle with Dissolving Bile. Spell protection applies.",
+        "power": 0,
+        "range": "0,1",
+        "targetModifier": {
+          "smart": false
+        }
+      },
+      "expert": {
+        "battleEffects": {
+          "aBileVisual": {
+            "type": "swarm-town.modern:swBileVisual",
+            "optional": true
+          },
+          "directDamage": {
+            "type": "core:damage"
+          }
+        },
+        "cost": 1,
+        "description": "{Corrosive Bile}\n\nDeals 5 spell damage per living Ravager to the target hex and adjacent hexes, including allies. Shares 2 casts per battle with Dissolving Bile. Spell protection applies.",
+        "power": 0,
+        "range": "0,1",
+        "targetModifier": {
+          "smart": false
+        }
+      },
+      "none": {
+        "battleEffects": {
+          "aBileVisual": {
+            "type": "swarm-town.modern:swBileVisual",
+            "optional": true
+          },
+          "directDamage": {
+            "type": "core:damage"
+          }
+        },
+        "cost": 1,
+        "description": "{Corrosive Bile}\n\nDeals 5 spell damage per living Ravager to the target hex and adjacent hexes, including allies. Shares 2 casts per battle with Dissolving Bile. Spell protection applies.",
+        "power": 0,
+        "range": "0,1",
+        "targetModifier": {
+          "smart": false
+        }
+      }
+    },
+    "name": "Corrosive Bile",
+    "power": 0,
+    "school": {
+      "air": false,
+      "earth": false,
+      "fire": false,
+      "water": false
+    },
+    "targetCondition": {
+      "noneOf": {}
+    },
+    "targetType": "LOCATION",
+    "type": "combat"
+  }
+}

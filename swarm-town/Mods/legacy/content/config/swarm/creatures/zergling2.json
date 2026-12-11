@@ -1,0 +1,104 @@
+{
+  "zergling2": {
+    "name": {
+      "plural": "Winged Zerglings",
+      "singular": "Winged Zergling"
+    },
+    "advMapAmount": {
+      "max": 20,
+      "min": 12
+    },
+    "faction": "swarm",
+    "horde": 10,
+    "aiValue": 90,
+    "attack": 3,
+    "hasDoubleWeek": true,
+    "cost": {
+      "gold": 30
+    },
+    "damage": {
+      "max": 3,
+      "min": 1
+    },
+    "defense": 2,
+    "fightValue": 90,
+    "graphics": {
+      "animation": "swarm/battle/zergling2",
+      "animationTime": {
+        "attack": 1,
+        "idle": 10,
+        "walk": 1
+      },
+      "map": "swarm/map/zergling2map",
+      "iconSmall": "swarm/iconsSmall/zergling2s.png",
+      "iconLarge": "swarm/iconsBig/zergling2l.png",
+      "timeBetweenFidgets": 1
+    },
+    "growth": 20,
+    "hitPoints": 3,
+    "level": 1,
+    "sound": {
+      "attack": "swarm/zergling_attack.wav",
+      "defend": "swarm/zergling_defend.wav",
+      "killed": "swarm/zergling_death.wav",
+      "move": "swarm/zergling_move.wav",
+      "wince": "swarm/zergling_wince.wav"
+    },
+    "speed": 9,
+    "stackExperience": [
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "attack"
+        },
+        "values": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "defence"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACK_HEALTH"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  }
+}

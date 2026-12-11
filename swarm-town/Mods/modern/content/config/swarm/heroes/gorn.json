@@ -1,0 +1,56 @@
+{
+  "gorn": {
+    "class": "queen",
+    "female": false,
+    "texts": {
+      "name": "Gorn",
+      "biography": "Gorn is a rare Swarm psionic who breaks enemy resistance from within.",
+      "specialty": {
+        "name": "Sever Link",
+        "tooltip": "Sever Link",
+        "description": "Once per battle, removes an enemy's Attack/Defense bonuses from hero stats, artifacts and specialty for 1 round."
+      }
+    },
+    "images": {
+      "specialtySmall": "swarm/heroAbilities/sever-small.png",
+      "specialtyLarge": "swarm/heroAbilities/sever-large.png",
+      "large": "swarm/heroes/gorn/portrait-large.png",
+      "small": "swarm/heroes/gorn/portrait-small.png"
+    },
+    "army": [
+      {
+        "creature": "zergling1",
+        "min": 10,
+        "max": 15
+      },
+      {
+        "creature": "roach1",
+        "min": 6,
+        "max": 9
+      },
+      {
+        "creature": "hydralisk1",
+        "min": 4,
+        "max": 6
+      }
+    ],
+    "spellbook": [
+      "hypnotize"
+    ],
+    "skills": [
+      {
+        "skill": "wisdom",
+        "level": "advanced"
+      }
+    ],
+    "specialty": {
+      "bonuses": {
+        "uniqueSkill": {
+          "type": "SPELL",
+          "subtype": "swHeroSever",
+          "val": 3
+        }
+      }
+    }
+  }
+}

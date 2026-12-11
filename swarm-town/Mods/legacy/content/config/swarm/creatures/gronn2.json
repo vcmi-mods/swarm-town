@@ -1,0 +1,65 @@
+{
+	"gronn2" : {
+		"name" : {
+			"plural" : "Elder Gronns",
+			"singular" : "Elder Gronn"
+		},
+		"advMapAmount" : {
+			"max" : 8,
+			"min" : 3
+		},
+		"faction" : "swarm",
+		"aiValue" : 4000,
+		"attack" : 32,
+		"cost" : {
+			"gold" : 5000,
+			"crystal" : 3
+		},
+		"damage" : {
+			"max" : 65,
+			"min" : 35
+		},
+		"defense" : 28,
+		"fightValue" : 4635,
+		"graphics" : {
+			"animation" : "swarm/battle/gronn2.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"map" : "swarm/map/gronn2mini.def",
+			"iconSmall" : "swarm/iconsSmall/gronn2s.bmp",
+			"iconLarge" : "swarm/iconsBig/gronn2l.bmp",
+			"timeBetweenFidgets" : 1
+		},
+		"doubleWide" : true,
+		"growth" : 1,
+		"hitPoints" : 250,
+		"level" : 7,
+		"sound" : {
+			"attack" : "swarm/gronnatk.wav",
+			"defend" : "swarm/gronnhit.wav",
+			"killed" : "swarm/gronndie.wav",
+			"move" : "swarm/gronnwlk.wav",
+			"wince" : "swarm/gronnhit.wav"
+		},
+		"speed" : 13,
+		"abilities" : {
+			"nomorale" : {
+				"type" : "NO_MORALE"
+			},
+
+			"fearless" : {
+				"type" : "FEARFUL",
+				"valueType" : "AT_MOST",
+				"description" : "PLACEHOLDER",
+				"val" : 0
+			},
+			"HPregenerate" : {
+				"type" : "HP_REGENERATION",
+				"val" : 45
+			}
+		}
+	}
+}

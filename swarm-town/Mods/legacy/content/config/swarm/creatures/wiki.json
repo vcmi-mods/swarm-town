@@ -1,0 +1,41 @@
+{
+  "zergling1": {
+    "description": "{green|Zergling}\n\n{gold|Special abilities.}\n\nFast melee attacker. No additional special ability in this edition.\n\n{gold|Stack experience - Carapace.}\nAt rank 10: +2 Attack, +3 Defense, +1 HP. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "zergling2": {
+    "description": "{green|Winged Zergling}\n\n{gold|Special abilities.}\n\nFaster upgraded melee attacker. No additional special ability in this edition.\n\n{gold|Stack experience - Assault.}\nAt rank 10: +3 Attack, +2 Defense, +1 HP. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "roach1": {
+    "description": "{green|Roach}\n\n{gold|Special abilities.}\n\nDurable melee creature. No additional special ability in this edition.\n\n{gold|Stack experience - Carapace.}\nAt rank 10: +2 Attack, +3 Defense, +4 HP. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "ravager2": {
+    "description": "{green|Ravager}\n\n{gold|Special abilities.}\n\nShooter. Can cast Corrosive Bile to damage creatures in the target hex and adjacent hexes, including allies, or use Corrosive Bile2 to remove a Force Field. Three shared casts per battle.\n\n{gold|Stack experience - Assault.}\nAt rank 10: +3 Attack, +2 Defense, +4 HP. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "hydralisk1": {
+    "description": "{green|Hydralisk}\n\n{gold|Special abilities.}\n\nShooter. Deals full damage in melee (no melee penalty).\n\n{gold|Stack experience - Carapace.}\nAt rank 10: +3 Attack, +4 Defense, +4 HP, +1/+1 minimum/maximum damage. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "hydralisk2": {
+    "description": "{green|Primal Hydralisk}\n\n{gold|Special abilities.}\n\nShooter. Deals full damage in melee (no melee penalty).\n\n{gold|Stack experience - Assault.}\nAt rank 10: +4 Attack, +3 Defense, +4 HP, +1/+2 minimum/maximum damage. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "mutalisk1": {
+    "description": "{green|Mutalisk}\n\n{gold|Special abilities.}\n\nFlying creature: can pass over obstacles and other creatures.\n\n{gold|Stack experience - Carapace.}\nAt rank 10: +3 Attack, +4 Defense, +8 HP, +1/+1 minimum/maximum damage. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "mutalisk2": {
+    "description": "{green|Primal Mutalisk}\n\n{gold|Special abilities.}\n\nFlying creature: can pass over obstacles and other creatures.\n\n{gold|Stack experience - Assault.}\nAt rank 10: +4 Attack, +3 Defense, +6 HP, +1/+2 minimum/maximum damage. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "queen1": {
+    "description": "{green|Queen}\n\n{gold|Special abilities.}\n\nDurable melee creature. No additional special ability in this edition.\n\n{gold|Stack experience - Carapace.}\nAt rank 10: +3 Attack, +4 Defense, +14 HP, +1/+1 minimum/maximum damage. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "queen2": {
+    "description": "{green|Primal Queen}\n\n{gold|Special abilities.}\n\nCan cast Cure at Advanced level twice per battle, with up to 50 HP of healing per Primal Queen. Cure does not resurrect fallen creatures.\n\n{gold|Stack experience - Assault.}\nAt rank 10: +4 Attack, +3 Defense, +13 HP, +1/+2 minimum/maximum damage. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "brutalisk1": {
+    "description": "{green|Brutalisk}\n\n{gold|Special abilities.}\n\nHeavy melee creature. No additional special ability in this edition.\n\n{gold|Stack experience - Carapace.}\nAt rank 10: +4 Attack, +5 Defense, +23 HP, +2/+2 minimum/maximum damage. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "hunterling2": {
+    "description": "{green|Hunterling}\n\n{gold|Special abilities.}\n\nFlying creature: can pass over obstacles and other creatures.\n\n{gold|Stack experience - Assault.}\nAt rank 10: +5 Attack, +4 Defense, +18 HP, +2/+3 minimum/maximum damage. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "kerrigan1": {
+    "description": "{green|Queen of Blades}\n\n{gold|Special abilities.}\n\nFlying creature. Its breath attack also hits an enemy on the hex directly behind its target. King ability: susceptible to relevant slayer effects.\n\n{gold|Stack experience - Carapace.}\nAt rank 10: +4 Attack, +5 Defense, +50 HP, +2/+2 minimum/maximum damage. Active with the Stack Experience module. No new special abilities are unlocked."
+  }
+}

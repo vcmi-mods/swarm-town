@@ -1,0 +1,51 @@
+{
+  "neurotoxin": {
+    "type": "ability",
+    "name": "Neurotoxin",
+    "level": 0,
+    "power": 0,
+    "defaultGainChance": 0,
+    "school": {
+      "air": false,
+      "earth": false,
+      "fire": false,
+      "water": false
+    },
+    "flags": {
+      "negative": true,
+      "special": true
+    },
+    "targetType": "CREATURE",
+    "graphics": {
+      "iconEffect": "swarm/abilities/neurotoxin-effect.png",
+      "iconImmune": "swarm/abilities/neurotoxin-bonus.png",
+      "iconBook": "swarm/heroAbilities/neurotoxin-book.png",
+      "iconScenarioBonus": "swarm/heroAbilities/neurotoxin-scenario.png",
+      "iconScroll": "swarm/heroAbilities/neurotoxin-scroll.png"
+    },
+    "animation": {
+      "affect": [
+        "swarm/spells/neurotoxin"
+      ]
+    },
+    "levels": {
+      "base": {
+        "range": "0",
+        "cost": 0,
+        "power": 0
+      },
+      "none": {
+        "description": "{Neurotoxin}\n\nHydralisk shots reduce living enemies' retaliation damage by 15% (25% for Primal Hydralisks) for 2 rounds. A weaker toxin cannot replace or refresh a stronger one. Removed by Cure or Dispel."
+      },
+      "basic": {
+        "description": "{Neurotoxin}\n\nHydralisk shots reduce living enemies' retaliation damage by 15% (25% for Primal Hydralisks) for 2 rounds. A weaker toxin cannot replace or refresh a stronger one. Removed by Cure or Dispel."
+      },
+      "advanced": {
+        "description": "{Neurotoxin}\n\nHydralisk shots reduce living enemies' retaliation damage by 15% (25% for Primal Hydralisks) for 2 rounds. A weaker toxin cannot replace or refresh a stronger one. Removed by Cure or Dispel."
+      },
+      "expert": {
+        "description": "{Neurotoxin}\n\nHydralisk shots reduce living enemies' retaliation damage by 15% (25% for Primal Hydralisks) for 2 rounds. A weaker toxin cannot replace or refresh a stronger one. Removed by Cure or Dispel."
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Swarm – Legacy Collection",
+  "description": "Choose exactly one edition: Modern 0.5 (default) or Legacy 0.22. Each edition has its own terrain and assets.",
+  "author": "ROFL team,Runawayq; Runawayq, acidchalk, zeryss. Assets by Blizzard Entertainment.",
+  "contact": "https://forum.vcmi.eu/",
+  "version": "0.5.1",
+  "modType": "Town",
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "changelog": {
+    "0.5.1": [
+      "Modern 0.5 is the default edition; Legacy 0.22 is an optional replacement.",
+      "Preserve edition-specific SD and HD graphics, scripts, translations and terrain.",
+      "Restore 3276 verified legacy high-resolution battle frames and icons to Modern.",
+      "Convert 256 Legacy BMP resources to PNG with exact decoded pixels and indexed palettes; preserve all existing HD assets.",
+      "Migrate Modern Creep Colony and regeneration bonus descriptors to AT_LEAST; no gameplay value changes.",
+      "Fix Modern Swarm detection in shared Lua hero helper after moving the edition into a submod; no balance changes.",
+      "Fix Synaptic Node transferring health while the protected unit is under enemy control (Hypnotize).",
+      "Correct misleading building descriptions and outdated Chinese and Russian localization entries without changing gameplay.",
+      "Add English creature encyclopedia entries for both editions, including the Modern commander, siege tower and Infestor.",
+      "Add separate Carapace and Assault stack experience progressions to base and upgraded creatures in both editions, plus Aberration. Preserve original Infestor progression and rank-zero stats."
+    ]
+  }
+}

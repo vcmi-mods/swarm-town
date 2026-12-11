@@ -1,0 +1,483 @@
+{
+  "core:shrub": {
+    "types": {
+      "swcrVeins": {
+        "name": "Organic veins",
+        "templates": {
+          "swcrVeins01Legacy": {
+            "animation": "creep/details/swcrVeins01.def",
+            "mask": [
+              "BBB",
+              "BBB"
+            ],
+            "allowedTerrains": []
+          },
+          "swcrVeins02Legacy": {
+            "animation": "creep/details/swcrVeins02.def",
+            "mask": [
+              "BBB",
+              "BBB"
+            ],
+            "allowedTerrains": []
+          }
+        }
+      },
+      "swcrRemains": {
+        "name": "Remains",
+        "templates": {
+          "swcrRemains01Legacy": {
+            "animation": "creep/details/swcrRemains01.def",
+            "mask": [
+              "BB"
+            ],
+            "allowedTerrains": []
+          },
+          "swcrRemains02Legacy": {
+            "animation": "creep/details/swcrRemains02.def",
+            "mask": [
+              "BB"
+            ],
+            "allowedTerrains": []
+          },
+          "swcrRemains03Legacy": {
+            "animation": "creep/details/swcrRemains03.def",
+            "mask": [
+              "BB"
+            ],
+            "allowedTerrains": []
+          },
+          "swcrRemains04Legacy": {
+            "animation": "creep/details/swcrRemains04.def",
+            "mask": [
+              "BB"
+            ],
+            "allowedTerrains": []
+          },
+          "swcrRemains05Legacy": {
+            "animation": "creep/details/swcrRemains05.def",
+            "mask": [
+              "B"
+            ],
+            "allowedTerrains": []
+          },
+          "swcrRemains06Legacy": {
+            "animation": "creep/details/swcrRemains06.def",
+            "mask": [
+              "BB"
+            ],
+            "allowedTerrains": []
+          },
+          "swcrRemains07Legacy": {
+            "animation": "creep/details/swcrRemains07.def",
+            "mask": [
+              "BB"
+            ],
+            "allowedTerrains": []
+          },
+          "swcrRemains08Legacy": {
+            "animation": "creep/details/swcrRemains08.def",
+            "mask": [
+              "BB"
+            ],
+            "allowedTerrains": []
+          }
+        }
+      },
+      "swcrSpores": {
+        "name": "Spore growths",
+        "templates": {
+          "swcrSpores01Legacy": {
+            "animation": "creep/details/swcrSpores01.def",
+            "mask": [
+              "B"
+            ],
+            "allowedTerrains": []
+          },
+          "swcrSpores02Legacy": {
+            "animation": "creep/details/swcrSpores02.def",
+            "mask": [
+              "BB"
+            ],
+            "allowedTerrains": []
+          },
+          "swcrSpores03Legacy": {
+            "animation": "creep/details/swcrSpores03.def",
+            "mask": [
+              "BB"
+            ],
+            "allowedTerrains": []
+          },
+          "swcrSpores04Legacy": {
+            "animation": "creep/details/swcrSpores04.def",
+            "mask": [
+              "BB",
+              "BB"
+            ],
+            "allowedTerrains": []
+          },
+          "swcrSpores05Legacy": {
+            "animation": "creep/details/swcrSpores05.def",
+            "mask": [
+              "00",
+              "BB"
+            ],
+            "allowedTerrains": []
+          },
+          "swcrSpores06Legacy": {
+            "animation": "creep/details/swcrSpores06.def",
+            "mask": [
+              "BB"
+            ],
+            "allowedTerrains": []
+          },
+          "swcrSpores07Legacy": {
+            "animation": "creep/details/swcrSpores07.def",
+            "mask": [
+              "BB0",
+              "BBB"
+            ],
+            "allowedTerrains": []
+          },
+          "swcrSpores08Legacy": {
+            "animation": "creep/details/swcrSpores08.def",
+            "mask": [
+              "BBB",
+              "BBB"
+            ],
+            "allowedTerrains": []
+          },
+          "swcrSpores09Legacy": {
+            "animation": "creep/details/swcrSpores09.def",
+            "mask": [
+              "BBB",
+              "BBB"
+            ],
+            "allowedTerrains": []
+          },
+          "swcrSpores10Legacy": {
+            "animation": "creep/details/swcrSpores10.def",
+            "mask": [
+              "BBB",
+              "BBB"
+            ],
+            "allowedTerrains": []
+          }
+        }
+      }
+    }
+  },
+  "swcrVeins": {
+    "name": "Organic veins",
+    "handler": "static",
+    "types": {
+      "object": {
+        "name": "Organic veins",
+        "templates": {
+          "swcrVeins01": {
+            "animation": "creep/details/swcrVeins01.def",
+            "mask": [
+              "BBB",
+              "BBB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcrVeins02": {
+            "animation": "creep/details/swcrVeins02.def",
+            "mask": [
+              "BBB",
+              "BBB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcrVeins03": {
+            "animation": "creep/details/swcrVeins03.def",
+            "mask": [
+              "BB0",
+              "BBB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcrVeins04": {
+            "animation": "creep/details/swcrVeins04.def",
+            "mask": [
+              "0BB",
+              "BBB",
+              "BBB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcrVeins05": {
+            "animation": "creep/details/swcrVeins05.def",
+            "mask": [
+              "0BBB",
+              "BBBB",
+              "BBBB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcrVeins06": {
+            "animation": "creep/details/swcrVeins06.def",
+            "mask": [
+              "B00BB0",
+              "BBBBB0",
+              "0BBBBB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcrVeins07": {
+            "animation": "creep/details/swcrVeins07.def",
+            "mask": [
+              "0BB00",
+              "BBBBB",
+              "BBBBB",
+              "0BBB0"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcrVeins08": {
+            "animation": "creep/details/swcrVeins08.def",
+            "mask": [
+              "0BB0000",
+              "BBBBBB0",
+              "BBBBBBB",
+              "0BBBBBB",
+              "BBB0BBB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "swcrRemains": {
+    "name": "Remains",
+    "handler": "static",
+    "types": {
+      "object": {
+        "name": "Remains",
+        "templates": {
+          "swcrRemains01": {
+            "animation": "creep/details/swcrRemains01.def",
+            "mask": [
+              "BB"
+            ],
+            "allowedTerrains": []
+          },
+          "swcrRemains02": {
+            "animation": "creep/details/swcrRemains02.def",
+            "mask": [
+              "BB"
+            ],
+            "allowedTerrains": []
+          },
+          "swcrRemains03": {
+            "animation": "creep/details/swcrRemains03.def",
+            "mask": [
+              "BB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcrRemains04": {
+            "animation": "creep/details/swcrRemains04.def",
+            "mask": [
+              "BB"
+            ],
+            "allowedTerrains": []
+          },
+          "swcrRemains05": {
+            "animation": "creep/details/swcrRemains05.def",
+            "mask": [
+              "B"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcrRemains06": {
+            "animation": "creep/details/swcrRemains06.def",
+            "mask": [
+              "BB"
+            ],
+            "allowedTerrains": []
+          },
+          "swcrRemains07": {
+            "animation": "creep/details/swcrRemains07.def",
+            "mask": [
+              "BB"
+            ],
+            "allowedTerrains": []
+          },
+          "swcrRemains08": {
+            "animation": "creep/details/swcrRemains08.def",
+            "mask": [
+              "BB"
+            ],
+            "allowedTerrains": []
+          }
+        }
+      }
+    }
+  },
+  "swcrSpores": {
+    "name": "Spore growths",
+    "handler": "static",
+    "types": {
+      "object": {
+        "name": "Spore growths",
+        "templates": {
+          "swcrSpores01": {
+            "animation": "creep/details/swcrSpores01.def",
+            "mask": [
+              "B"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcrSpores02": {
+            "animation": "creep/details/swcrSpores02.def",
+            "mask": [
+              "BB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcrSpores03": {
+            "animation": "creep/details/swcrSpores03.def",
+            "mask": [
+              "BB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcrSpores04": {
+            "animation": "creep/details/swcrSpores04.def",
+            "mask": [
+              "BB",
+              "BB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcrSpores05": {
+            "animation": "creep/details/swcrSpores05.def",
+            "mask": [
+              "00",
+              "BB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcrSpores06": {
+            "animation": "creep/details/swcrSpores06.def",
+            "mask": [
+              "BB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcrSpores07": {
+            "animation": "creep/details/swcrSpores07.def",
+            "mask": [
+              "BB0",
+              "BBB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcrSpores08": {
+            "animation": "creep/details/swcrSpores08.def",
+            "mask": [
+              "BBB",
+              "BBB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcrSpores09": {
+            "animation": "creep/details/swcrSpores09.def",
+            "mask": [
+              "BBB",
+              "BBB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcrSpores10": {
+            "animation": "creep/details/swcrSpores10.def",
+            "mask": [
+              "BBB",
+              "BBB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "swcrChitin": {
+    "name": "Chitin remains",
+    "handler": "static",
+    "types": {
+      "object": {
+        "templates": {
+          "swcrChitin01": {
+            "animation": "creep/details/swcrChitin01.def",
+            "mask": [
+              "BB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcrChitin02": {
+            "animation": "creep/details/swcrChitin02.def",
+            "mask": [
+              "B"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcrChitin03": {
+            "animation": "creep/details/swcrChitin03.def",
+            "mask": [
+              "BB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

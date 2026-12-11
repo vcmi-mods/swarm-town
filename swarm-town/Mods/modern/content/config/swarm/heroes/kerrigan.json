@@ -1,0 +1,68 @@
+{
+  "kerrigan": {
+    "class": "queen",
+    "female": true,
+    "texts": {
+      "name": "Sarah Kerrigan",
+      "biography": "Sarah Kerrigan unites countless broods, turning conquered lands and tribute into the Swarm's strength.",
+      "specialty": {
+        "name": "Queen Mark",
+        "tooltip": "Queen Mark",
+        "description": "Direct spell damage marks one enemy for 2 rounds: +15% damage from Swarm attacks. A new hit moves the mark."
+      }
+    },
+    "images": {
+      "specialtySmall": "swarm/heroAbilities/mark-small.png",
+      "specialtyLarge": "swarm/heroAbilities/mark-large.png",
+      "large": "swarm/heroes/kerrigan/portrait-large.png",
+      "small": "swarm/heroes/kerrigan/portrait-small.png"
+    },
+    "spellbook": [
+      "viewEarth"
+    ],
+    "army": [
+      {
+        "creature": "zergling1",
+        "min": 10,
+        "max": 15
+      },
+      {
+        "creature": "roach1",
+        "min": 6,
+        "max": 9
+      },
+      {
+        "creature": "hydralisk1",
+        "min": 4,
+        "max": 6
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "wisdom"
+      },
+      {
+        "level": "basic",
+        "skill": "estates"
+      }
+    ],
+    "specialty": {
+      "bonuses": {
+        "uniqueSkill": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "swarm-town.modern:swHeroKerriganSpecialty",
+          "val": 1,
+          "icon": "swarm/heroAbilities/mark-bonus.png",
+          "stacking": "swarmHeroes.specialty.kerrigan",
+          "limiters": [
+            {
+              "type": "FACTION_LIMITER",
+              "faction": "swarm-town.modern:swarm"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

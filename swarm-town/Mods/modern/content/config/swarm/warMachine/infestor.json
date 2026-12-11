@@ -1,0 +1,192 @@
+{
+  "infestor": {
+    "name": {
+      "plural": "Infestors",
+      "singular": "Infestor"
+    },
+    "faction": "swarm",
+    "level": 5,
+    "aiValue": 650,
+    "special": true,
+    "attack": 10,
+    "cost": {
+      "gold": 3500
+    },
+    "damage": {
+      "min": 2,
+      "max": 3
+    },
+    "defense": 10,
+    "fightValue": 600,
+    "graphics": {
+      "animation": "swarm/battle/infestor",
+      "iconSmall": "swarm/iconsSmall/infestors.png",
+      "iconLarge": "swarm/iconsBig/infestorl.png",
+      "map": "swarm/map/AVWTANK.def",
+      "timeBetweenFidgets": 1,
+      "animationTime": {
+        "walk": 1.0,
+        "idle": 10.0,
+        "attack": 1.0
+      },
+      "missile": {
+        "projectile": "swarm/battle/projectile/infestorSporeShot",
+        "attackClimaxFrame": 4,
+        "offset": {
+          "lowerX": 62,
+          "lowerY": -93,
+          "middleX": 62,
+          "middleY": -93,
+          "upperX": 62,
+          "upperY": -93
+        },
+        "frameAngles": [
+          90,
+          67.5,
+          45,
+          22.5,
+          0,
+          -22.5,
+          -45,
+          -67.5,
+          -90
+        ]
+      }
+    },
+    "doubleWide": true,
+    "growth": 0,
+    "hitPoints": 250,
+    "shots": 24,
+    "sound": {
+      "killed": "swarm/brutalisk_killed.wav",
+      "shoot": "swarm/Infestor_shoot.wav",
+      "wince": "swarm/Infestor_wince.wav"
+    },
+    "speed": 0,
+    "abilities": {
+      "shooter": {
+        "type": "SHOOTER"
+      },
+      "fireball": {
+        "type": "SPELL_AFTER_ATTACK",
+        "subtype": "swarm-town.modern:fungal",
+        "val": 100,
+        "icon": "swarm/heroAbilities/fungal-bonus.png",
+        "description": "Fungal Infestation: hits reduce maximum HP of living enemies on the target hex and adjacent hexes by 10% for 3 rounds.",
+        "addInfo": [
+          1,
+          1
+        ]
+      },
+      "warmachine": {
+        "type": "SIEGE_WEAPON"
+      },
+      "noRetaliation": {
+        "val": 0,
+        "type": "NO_RETALIATION"
+      },
+      "cpuControlledCannon": {
+        "hidden": true,
+        "type": "CPU_CONTROLLED"
+      },
+      "heroAttackDamage": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "core:ballistaDamage",
+        "val": 1,
+        "hidden": true
+      }
+    },
+    "stackExperience": [
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "attack"
+        },
+        "values": [
+          1,
+          1,
+          2,
+          3,
+          4,
+          5,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "defence"
+        },
+        "values": [
+          1,
+          2,
+          3,
+          3,
+          4,
+          5,
+          6,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          4,
+          5,
+          6,
+          7,
+          7
+        ]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [
+          0,
+          1,
+          2,
+          3,
+          3,
+          4,
+          5,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "bonus": {
+          "valueType": "PERCENT_TO_BASE",
+          "type": "STACK_HEALTH"
+        },
+        "values": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45,
+          50
+        ]
+      }
+    ]
+  }
+}

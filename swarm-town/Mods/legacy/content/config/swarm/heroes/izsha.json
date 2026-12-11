@@ -1,0 +1,59 @@
+{
+	"izsha" : {
+		"class" : "queen",
+		"female" : false,
+
+		"texts" : {
+			"name" : "Ihan",
+			"biography" : "undetermined",
+			"specialty" : {
+				"description" : "Increases kingdom's income by 1 crystal per day",
+				"tooltip" : "+1 Crystal each day",
+				"name" : "+1 Crystals"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "swarm/heroes/izsha/spec-small.png",
+			"specialtyLarge" : "swarm/heroes/izsha/spec-large.png",
+			"large" : "swarm/heroes/izsha/portrait-large.png",
+			"small" : "swarm/heroes/izsha/portrait-small.png"
+		},
+		"army" : [
+			{
+				"creature" : "zergling1",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "roach1",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "hydralisk1",
+				"min" : 4,
+				"max" : 6
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "wisdom"
+			},
+			{
+				"level" : "basic",
+				"skill" : "eagleEye"
+			}
+		],
+
+		"specialty" : {
+			"bonuses" : {
+				"crystal" : {
+					"subtype" : "crystal",
+					"type" : "GENERATE_RESOURCE",
+					"val" : 1
+				}
+			}
+		}
+	}
+}

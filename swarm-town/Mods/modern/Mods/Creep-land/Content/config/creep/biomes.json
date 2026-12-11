@@ -1,0 +1,86 @@
+{
+  "swcr_mountains": {
+    "biome": {
+      "terrain": "creep",
+      "objectType": "mountain"
+    },
+    "templates": [
+      "swcr_mountain_00",
+      "swcr_mountain_01",
+      "swcr_mountain_02",
+      "swcr_mountain_03",
+      "swcr_mountain_04",
+      "swcr_mountain_05"
+    ]
+  },
+  "swcr_tree": {
+    "biome": {
+      "terrain": "creep",
+      "objectType": "tree"
+    },
+    "templates": [
+      "creLanDeaVeg00",
+      "creLanDeaVeg01",
+      "creLanDeaVeg02",
+      "creLanDeaVeg03",
+      "creLanDeaVeg04",
+      "creLanDeaVeg05",
+      "creLanDeaVeg06",
+      "creLanDeaVeg07",
+      "creLanDeaVeg08",
+      "creLanDeaVeg09"
+    ]
+  },
+  "swcr_plant": {
+    "biome": {
+      "terrain": "creep",
+      "objectType": "plant"
+    },
+    "templates": [
+      "creLanShr00",
+      "creLanShr01",
+      "creLanShr02",
+      "creLanShr03",
+      "creLanShr04",
+      "creLanShr05",
+      "creLanShr06",
+      "creLanShr07",
+      "creLanShr08",
+      "creLanShr09",
+      "swcrVeins01",
+      "swcrVeins02",
+      "swcrSpores01",
+      "swcrSpores02",
+      "swcrSpores03",
+      "swcrSpores04",
+      "swcrSpores05",
+      "swcrSpores06",
+      "swcrSpores07",
+      "swcrSpores08",
+      "swcrSpores09",
+      "swcrSpores10",
+      "swcrChitin01",
+      "swcrChitin02",
+      "swcrChitin03",
+      "swcrRemains03",
+      "swcrRemains05",
+      "swcrVeins03",
+      "swcrVeins04",
+      "swcrVeins05",
+      "swcrVeins06",
+      "swcrVeins07",
+      "swcrVeins08"
+    ]
+  },
+  "swcr_lakes": {
+    "biome": {
+      "terrain": "creep",
+      "objectType": "lake"
+    },
+    "templates": [
+      "swcrCreepLake01",
+      "swcrCreepLake02",
+      "swcrCreepLake03"
+    ]
+  }
+}

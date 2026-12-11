@@ -1,0 +1,57 @@
+{
+	"wertex" : {
+		"class" : "overseer",
+		"female" : true,
+		"texts" : {
+			"name" : "Wertex",
+			"biography" : "undetermined",
+			"specialty" : {
+				"description" : "Increases Speed of any Zerglings or Winged Zerglings by 1 and their Attack and Defense skills by 5% for every level (rounded up)",
+				"tooltip" : "Creature Bonus: Zerglings",
+				"name" : "Zerglings"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "swarm/heroes/wertex/spec-small.png",
+			"specialtyLarge" : "swarm/heroes/wertex/spec-large.png",
+			"large" : "swarm/heroes/wertex/portrait-large.png",
+			"small" : "swarm/heroes/wertex/portrait-small.png"
+		},
+
+		"spellbook" : [
+			"haste"
+		],
+		"army" : [
+			{
+				"creature" : "zergling1",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "zergling1",
+				"min" : 8,
+				"max" : 9
+			},
+			{
+				"creature" : "zergling1",
+				"min" : 4,
+				"max" : 6
+			}
+		],
+
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "luck"
+			},
+			{
+				"level" : "basic",
+				"skill" : "armorer"
+			}
+		],
+
+		"specialty" : {
+			"creature" : "zergling1"
+		}
+	}
+}

@@ -1,0 +1,194 @@
+{
+  "images": [
+    {
+      "group": 0,
+      "frame": 0,
+      "file": "ultmap01.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 1,
+      "file": "ultmap01.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 2,
+      "file": "ultmap01.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 3,
+      "file": "ultmap01.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 4,
+      "file": "ultmap03.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 5,
+      "file": "ultmap05.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 6,
+      "file": "ultmap07.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 7,
+      "file": "ultmap09.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 8,
+      "file": "ultmap11.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 9,
+      "file": "ultmap13.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 10,
+      "file": "ultmap15.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 11,
+      "file": "ultmap17.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 12,
+      "file": "ultmap19.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 13,
+      "file": "ultmap21.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 14,
+      "file": "ultmap23.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 15,
+      "file": "ultmap25.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 16,
+      "file": "ultmap27.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 17,
+      "file": "ultmap29.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 18,
+      "file": "ultmap31.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 19,
+      "file": "ultmap33.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 20,
+      "file": "ultmap35.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 21,
+      "file": "ultmap37.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 22,
+      "file": "ultmap01.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 23,
+      "file": "ultmap01.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 24,
+      "file": "ultmap01.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 25,
+      "file": "ultmap01.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 26,
+      "file": "ultmap01.png",
+      "generateShadow": 2,
+      "generateOverlay": 1
+    }
+  ],
+  "basepath": "swarm/map/ultralisk1map/"
+}

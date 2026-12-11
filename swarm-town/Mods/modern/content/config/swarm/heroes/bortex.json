@@ -1,0 +1,51 @@
+{
+  "bortex": {
+    "class": "overseer",
+    "female": false,
+    "texts": {
+      "name": "Bortex",
+      "biography": "Bortex leads the Swarm's heaviest beasts, breaking enemy lines by brute force.",
+      "specialty": {
+        "description": "{Brutalisks and Hunterlings}\n\n+1 Speed. Attack and Defense increase with hero level.",
+        "tooltip": "Creature Bonus: Brutalisks",
+        "name": "Brutalisks"
+      }
+    },
+    "images": {
+      "specialtySmall": "swarm/heroes/bortex/spec-small.png",
+      "specialtyLarge": "swarm/heroes/bortex/spec-large.png",
+      "large": "swarm/heroes/bortex/portrait-large.png",
+      "small": "swarm/heroes/bortex/portrait-small.png"
+    },
+    "army": [
+      {
+        "creature": "zergling1",
+        "min": 10,
+        "max": 15
+      },
+      {
+        "creature": "roach1",
+        "min": 6,
+        "max": 9
+      },
+      {
+        "creature": "hydralisk1",
+        "min": 4,
+        "max": 6
+      }
+    ],
+    "skills": [
+      {
+        "skill": "offence",
+        "level": "basic"
+      },
+      {
+        "skill": "ballistics",
+        "level": "basic"
+      }
+    ],
+    "specialty": {
+      "creature": "brutalisk1"
+    }
+  }
+}

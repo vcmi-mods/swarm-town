@@ -1,0 +1,16 @@
+{
+  "swBileVisual": {
+    "implements": "spellEffect",
+    "script": "swarmCreatures/bileVisual",
+    "patches": [],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "type": {},
+        "optional": {},
+        "indirect": {}
+      },
+      "additionalProperties": false
+    }
+  }
+}

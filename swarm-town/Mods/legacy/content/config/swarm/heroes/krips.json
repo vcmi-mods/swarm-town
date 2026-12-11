@@ -1,0 +1,51 @@
+{
+	"Krips" : {
+		"class" : "overseer",
+		"female" : false,
+		"texts" : {
+			"name" : "Krips",
+			"biography" : "undetermined.",
+			"specialty" : {
+				"description" : "Receives a 5% per level bonus to Armorer skill.",
+				"tooltip" : "Secondary Skill Bonus: Armorer",
+				"name" : "Armorer"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "swarm/heroes/Krips/spec-small.png",
+			"specialtyLarge" : "swarm/heroes/Krips/spec-large.png",
+			"large" : "swarm/heroes/Krips/portrait-large.png",
+			"small" : "swarm/heroes/Krips/portrait-small.png"
+		},
+		"army" : [
+			{
+				"creature" : "zergling1",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "roach1",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "hydralisk1",
+				"min" : 4,
+				"max" : 6
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "armorer"
+			},
+			{
+				"level" : "basic",
+				"skill" : "tactics"
+			}
+		],
+		"specialty" : {
+			"secondary" : "armorer"
+		}
+	}
+}

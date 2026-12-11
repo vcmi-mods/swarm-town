@@ -1,0 +1,54 @@
+{
+	"trokin" : {
+		"class" : "overseer",
+		"female" : false,
+
+		"texts" : {
+			"name" : "Trokin",
+			"biography" : "undetermined",
+			"specialty" : {
+				"description" : "Increases the Attack and Defence of any Mutalisk or Primal Mutaliskss for each level attained after 4th level.",
+				"tooltip" : "Creature Bonus: Mutalisk",
+				"name" : "Mutalisk"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "swarm/heroes/trokin/spec-small.png",
+			"specialtyLarge" : "swarm/heroes/trokin/spec-large.png",
+			"large" : "swarm/heroes/trokin/portrait-large.png",
+			"small" : "swarm/heroes/trokin/portrait-small.png"
+		},
+
+		"army" : [
+			{
+				"creature" : "mutalisk1",
+				"min" : 1,
+				"max" : 4
+			},
+			{
+				"creature" : "mutalisk1",
+				"min" : 1,
+				"max" : 3
+			},
+			{
+				"creature" : "mutalisk1",
+				"min" : 1,
+				"max" : 2
+			}
+		],
+
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "pathfinding"
+			},
+			{
+				"level" : "basic",
+				"skill" : "offence"
+			}
+		],
+		"specialty" : {
+			"creature" : "mutalisk1"
+		}
+	}
+}

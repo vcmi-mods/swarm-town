@@ -1,0 +1,45 @@
+{
+  "swNeurotoxin": {
+    "implements": "battleEvent",
+    "script": "swarmCreatures/neurotoxin",
+    "patches": [],
+    "priority": 100,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "description": "Neurotoxin: living enemies deal ${val}% less retaliation damage for 2 rounds. Does not stack."
+  },
+  "swNeurotoxinStatus": {
+    "implements": "battleEvent",
+    "script": "swarmCreatures/neurotoxin",
+    "patches": [],
+    "priority": 100,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "description": "Neurotoxin: retaliation damage reduced by ${val}%. Normal attacks and shots are unaffected."
+  },
+  "swNeurotoxinCounter": {
+    "implements": "battleEvent",
+    "script": "swarmCreatures/neuroCounter",
+    "patches": [],
+    "priority": 100,
+    "schema": {
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "Neurotoxin retaliation damage state"
+  }
+}

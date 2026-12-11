@@ -1,0 +1,18 @@
+{
+  "swcrCreepRiver": {
+    "text": "Creep river",
+    "shortIdentifier": "rc",
+    "tilesFilename": "creep/rivers/swcrRiver",
+    "delta": "creep/rivers/swcrDelta",
+    "paletteAnimation": [
+      {
+        "start": 183,
+        "length": 12
+      },
+      {
+        "start": 195,
+        "length": 6
+      }
+    ]
+  }
+}

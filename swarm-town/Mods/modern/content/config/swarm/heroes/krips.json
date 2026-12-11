@@ -1,0 +1,68 @@
+{
+  "Krips": {
+    "class": "overseer",
+    "female": false,
+    "texts": {
+      "name": "Krips",
+      "biography": "Krips studies enemy weaknesses and trains disciplined broods to endure their fiercest attacks.",
+      "specialty": {
+        "name": "Adaptive Carapace",
+        "tooltip": "Adaptive Carapace",
+        "description": "After its first physical hit, each Swarm stack takes 12% less damage from that attack type for the battle."
+      }
+    },
+    "images": {
+      "specialtySmall": "swarm/heroAbilities/adapt-small.png",
+      "specialtyLarge": "swarm/heroAbilities/adapt-large.png",
+      "large": "swarm/heroes/krips/portrait-large.png",
+      "small": "swarm/heroes/krips/portrait-small.png"
+    },
+    "army": [
+      {
+        "creature": "zergling1",
+        "min": 10,
+        "max": 15
+      },
+      {
+        "creature": "roach1",
+        "min": 6,
+        "max": 9
+      },
+      {
+        "creature": "hydralisk1",
+        "min": 4,
+        "max": 6
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "armorer"
+      },
+      {
+        "level": "basic",
+        "skill": "tactics"
+      }
+    ],
+    "specialty": {
+      "bonuses": {
+        "uniqueSkill": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "swarm-town.modern:swHeroKripsSpecialty",
+          "val": 1,
+          "icon": "swarm/heroAbilities/adapt-bonus.png",
+          "stacking": "swarmHeroes.specialty.Krips",
+          "addInfo": {
+            "mode": "adapt"
+          },
+          "limiters": [
+            {
+              "type": "FACTION_LIMITER",
+              "faction": "swarm-town.modern:swarm"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

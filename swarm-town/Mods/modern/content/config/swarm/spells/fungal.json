@@ -1,0 +1,191 @@
+{
+  "fungal": {
+    "animation": {
+      "hit": [
+        "swarm/spells/infestorSporeBurst"
+      ],
+      "affect": [
+        {
+          "defName": "swarm/spells/toxinHaze",
+          "verticalPosition": "bottom",
+          "transparency": 0.12
+        },
+        {
+          "defName": "swarm/spells/toxinMist",
+          "verticalPosition": "bottom",
+          "transparency": 0.27
+        },
+        {
+          "defName": "swarm/spells/toxinFold",
+          "verticalPosition": "bottom",
+          "transparency": 0.49
+        },
+        {
+          "defName": "swarm/spells/fungalInfestation",
+          "verticalPosition": "bottom",
+          "transparency": 0.78
+        }
+      ]
+    },
+    "flags": {
+      "negative": true,
+      "special": true
+    },
+    "defaultGainChance": 0,
+    "graphics": {
+      "iconEffect": "swarm/heroAbilities/fungal-effect.png",
+      "iconScenarioBonus": "swarm/heroAbilities/fungal-scenario.png",
+      "iconScroll": "swarm/heroAbilities/fungal-scroll.png",
+      "iconImmune": "swarm/heroAbilities/fungal-bonus.png",
+      "iconBook": "swarm/heroAbilities/fungal-book.png"
+    },
+    "level": 0,
+    "levels": {
+      "base": {
+        "range": "0,1",
+        "targetModifier": {
+          "smart": true
+        },
+        "power": 0,
+        "battleEffects": {
+          "timed": {
+            "type": "swarm-town.modern:swToxinHealth",
+            "bonus": {
+              "stackHealth": {
+                "type": "STACK_HEALTH",
+                "val": -10,
+                "valueType": "PERCENT_TO_ALL",
+                "duration": "N_TURNS",
+                "turns": 3,
+                "stacking": "swarm-town.modern:toxinHealth",
+                "icon": "swarm/heroAbilities/fungal-bonus.png"
+              }
+            }
+          }
+        }
+      },
+      "advanced": {
+        "range": "0,1",
+        "targetModifier": {
+          "smart": true
+        },
+        "cost": 1,
+        "description": "{Fungal}\n\nLiving enemies on the target hex and adjacent hexes lose 10% maximum HP for 3 rounds. Hits refresh the duration; only the stronger of Fungal and Toxic Aura applies.",
+        "power": 0,
+        "battleEffects": {
+          "timed": {
+            "type": "swarm-town.modern:swToxinHealth",
+            "bonus": {
+              "stackHealth": {
+                "type": "STACK_HEALTH",
+                "val": -10,
+                "valueType": "PERCENT_TO_ALL",
+                "duration": "N_TURNS",
+                "turns": 3,
+                "stacking": "swarm-town.modern:toxinHealth",
+                "icon": "swarm/heroAbilities/fungal-bonus.png"
+              }
+            }
+          }
+        }
+      },
+      "expert": {
+        "range": "0,1",
+        "targetModifier": {
+          "smart": true
+        },
+        "cost": 1,
+        "description": "{Fungal}\n\nLiving enemies on the target hex and adjacent hexes lose 10% maximum HP for 3 rounds. Hits refresh the duration; only the stronger of Fungal and Toxic Aura applies.",
+        "power": 0,
+        "battleEffects": {
+          "timed": {
+            "type": "swarm-town.modern:swToxinHealth",
+            "bonus": {
+              "stackHealth": {
+                "type": "STACK_HEALTH",
+                "val": -10,
+                "valueType": "PERCENT_TO_ALL",
+                "duration": "N_TURNS",
+                "turns": 3,
+                "stacking": "swarm-town.modern:toxinHealth",
+                "icon": "swarm/heroAbilities/fungal-bonus.png"
+              }
+            }
+          }
+        }
+      },
+      "none": {
+        "range": "0,1",
+        "targetModifier": {
+          "smart": true
+        },
+        "description": "{Fungal}\n\nLiving enemies on the target hex and adjacent hexes lose 10% maximum HP for 3 rounds. Hits refresh the duration; only the stronger of Fungal and Toxic Aura applies.",
+        "cost": 1,
+        "power": 0,
+        "battleEffects": {
+          "timed": {
+            "type": "swarm-town.modern:swToxinHealth",
+            "bonus": {
+              "stackHealth": {
+                "type": "STACK_HEALTH",
+                "val": -10,
+                "valueType": "PERCENT_TO_ALL",
+                "duration": "N_TURNS",
+                "turns": 3,
+                "stacking": "swarm-town.modern:toxinHealth",
+                "icon": "swarm/heroAbilities/fungal-bonus.png"
+              }
+            }
+          }
+        }
+      },
+      "basic": {
+        "range": "0,1",
+        "targetModifier": {
+          "smart": true
+        },
+        "description": "{Fungal}\n\nLiving enemies on the target hex and adjacent hexes lose 10% maximum HP for 3 rounds. Hits refresh the duration; only the stronger of Fungal and Toxic Aura applies.",
+        "cost": 1,
+        "power": 0,
+        "battleEffects": {
+          "timed": {
+            "type": "swarm-town.modern:swToxinHealth",
+            "bonus": {
+              "stackHealth": {
+                "type": "STACK_HEALTH",
+                "val": -10,
+                "valueType": "PERCENT_TO_ALL",
+                "duration": "N_TURNS",
+                "turns": 3,
+                "stacking": "swarm-town.modern:toxinHealth",
+                "icon": "swarm/heroAbilities/fungal-bonus.png"
+              }
+            }
+          }
+        }
+      }
+    },
+    "name": "Fungal",
+    "power": 0,
+    "school": {
+      "air": false,
+      "earth": false,
+      "fire": false,
+      "water": false
+    },
+    "sounds": {
+      "cast": "POISON"
+    },
+    "targetCondition": {
+      "noneOf": {
+        "bonus.NON_LIVING": "absolute",
+        "bonus.MECHANICAL": "absolute",
+        "bonus.SIEGE_WEAPON": "absolute",
+        "bonus.UNDEAD": "absolute",
+        "bonus.GARGOYLE": "absolute"
+      }
+    },
+    "targetType": "LOCATION",
+    "type": "combat"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "izsha": {
+    "class": "queen",
+    "female": true,
+    "texts": {
+      "name": "Zhariss",
+      "biography": "Zhariss links her broods so strong organisms can shield the weakened.",
+      "specialty": {
+        "name": "Synaptic Node",
+        "tooltip": "Synaptic Node",
+        "description": "For 2 rounds, one Swarm stack takes 20% less attack/direct-spell damage; its donor loses 1 HP per 4 HP actually taken. One link, 8 mana."
+      }
+    },
+    "images": {
+      "specialtySmall": "swarm/heroAbilities/link-small.png",
+      "specialtyLarge": "swarm/heroAbilities/link-large.png",
+      "large": "swarm/heroes/izsha/portrait-large.png",
+      "small": "swarm/heroes/izsha/portrait-small.png"
+    },
+    "army": [
+      {
+        "creature": "zergling1",
+        "min": 10,
+        "max": 15
+      },
+      {
+        "creature": "roach1",
+        "min": 6,
+        "max": 9
+      },
+      {
+        "creature": "hydralisk1",
+        "min": 4,
+        "max": 6
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "wisdom"
+      },
+      {
+        "level": "basic",
+        "skill": "eagleEye"
+      }
+    ],
+    "specialty": {
+      "bonuses": {
+        "uniqueSkill": {
+          "type": "SPELL",
+          "subtype": "swHeroLink",
+          "val": 3
+        }
+      }
+    },
+    "spellbook": [
+      "shield"
+    ]
+  }
+}

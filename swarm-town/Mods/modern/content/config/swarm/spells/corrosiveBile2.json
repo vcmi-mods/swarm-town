@@ -1,0 +1,109 @@
+{
+  "corrosiveBile2": {
+    "type": "combat",
+    "targetCondition": {},
+    "name": "Dissolving Bile",
+    "school": {
+      "air": false,
+      "earth": false,
+      "fire": false,
+      "water": false
+    },
+    "level": 0,
+    "power": 1,
+    "defaultGainChance": 0,
+    "animation": {
+      "hit": [
+        {
+          "defName": "swarm/spells/unique/bile2",
+          "verticalPosition": "bottom"
+        }
+      ],
+      "projectile": [
+        {
+          "minimumAngle": 0,
+          "defName": "swarm/spells/unique/bile2fly0"
+        },
+        {
+          "minimumAngle": 0.6,
+          "defName": "swarm/spells/unique/bile2fly1"
+        },
+        {
+          "minimumAngle": 0.9,
+          "defName": "swarm/spells/unique/bile2fly2"
+        },
+        {
+          "minimumAngle": 1.2,
+          "defName": "swarm/spells/unique/bile2fly3"
+        },
+        {
+          "minimumAngle": 1.5,
+          "defName": "swarm/spells/unique/bile2fly4"
+        }
+      ]
+    },
+    "flags": {
+      "indifferent": true,
+      "special": true
+    },
+    "graphics": {
+      "iconEffect": "swarm/spells/corrosiveBile2Effect.png",
+      "iconScenarioBonus": "swarm/heroAbilities/corrosiveBile2-scenario.png",
+      "iconScroll": "swarm/heroAbilities/corrosiveBile2-scroll.png",
+      "iconImmune": "swarm/abilities/native/dissolvingBile.png",
+      "iconBook": "swarm/heroAbilities/corrosiveBile2-book.png"
+    },
+    "sounds": {
+      "cast": "swarm/CorrosiveBileHit.wav"
+    },
+    "targetType": "OBSTACLE",
+    "levels": {
+      "base": {
+        "range": "0",
+        "battleEffects": {
+          "removeObstacle": {
+            "optional": false,
+            "type": "core:removeObstacle",
+            "removeSpells": [
+              "core:forceField"
+            ]
+          }
+        }
+      },
+      "advanced": {
+        "battleEffects": {
+          "removeObstacle": {
+            "removeSpells": [
+              "core:forceField"
+            ]
+          }
+        },
+        "cost": 1,
+        "description": "{Dissolving Bile}\n\nDissolves a Force Field at the selected location. Shares two casts per battle with Corrosive Bile.",
+        "power": 1
+      },
+      "expert": {
+        "battleEffects": {
+          "removeObstacle": {
+            "removeSpells": [
+              "core:forceField"
+            ]
+          }
+        },
+        "cost": 1,
+        "description": "{Dissolving Bile}\n\nDissolves a Force Field at the selected location. Shares two casts per battle with Corrosive Bile.",
+        "power": 1
+      },
+      "none": {
+        "description": "{Dissolving Bile}\n\nDissolves a Force Field at the selected location. Shares two casts per battle with Corrosive Bile.",
+        "cost": 1,
+        "power": 1
+      },
+      "basic": {
+        "description": "{Dissolving Bile}\n\nDissolves a Force Field at the selected location. Shares two casts per battle with Corrosive Bile.",
+        "cost": 1,
+        "power": 1
+      }
+    }
+  }
+}

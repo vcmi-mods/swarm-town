@@ -1,0 +1,161 @@
+{
+  "hunterling2": {
+    "name": {
+      "plural": "Hunterlings",
+      "singular": "Hunterling"
+    },
+    "advMapAmount": {
+      "max": 8,
+      "min": 3
+    },
+    "faction": "swarm",
+    "aiValue": 6900,
+    "attack": 23,
+    "doubleWide": true,
+    "cost": {
+      "gold": 3600,
+      "crystal": 2
+    },
+    "damage": {
+      "max": 50,
+      "min": 35
+    },
+    "defense": 22,
+    "fightValue": 4860,
+    "graphics": {
+      "animation": "swarm/battle/hunterling2",
+      "animationTime": {
+        "attack": 1,
+        "idle": 10,
+        "walk": 0.8
+      },
+      "map": "swarm/map/hunterling2mini",
+      "iconSmall": "swarm/iconsSmall/hunterling2s.png",
+      "iconLarge": "swarm/iconsBig/hunterling2l.png",
+      "timeBetweenFidgets": 1
+    },
+    "growth": 1,
+    "hitPoints": 250,
+    "level": 7,
+    "sound": {
+      "attack": "swarm/brutalisk_attack.wav",
+      "defend": "swarm/brutalisk_defend.wav",
+      "killed": "swarm/brutalisk_killed.wav",
+      "move": "swarm/hunterling_move.wav",
+      "wince": "swarm/brutalisk_wince.wav"
+    },
+    "speed": 15,
+    "abilities": {
+      "flying": {
+        "type": "FLYING",
+        "icon": "swarm/abilities/native/flying.png"
+      },
+      "KING_1": {
+        "type": "KING",
+        "val": 0,
+        "hidden": true
+      },
+      "strikeAndReturn": {
+        "type": "RETURN_AFTER_STRIKE",
+        "icon": "swarm/abilities/native/returnAfterStrike.png"
+      },
+      "psionicCarapace": {
+        "type": "MAGIC_RESISTANCE",
+        "val": 20,
+        "description": "Psionic carapace: 20% chance to resist hostile spells.",
+        "icon": "swarm/abilities/native/psionicCarapace.png"
+      }
+    },
+    "stackExperience": [
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "attack"
+        },
+        "values": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "defence"
+        },
+        "values": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          4
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACK_HEALTH"
+        },
+        "values": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45,
+          50
+        ]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      }
+    ]
+  }
+}

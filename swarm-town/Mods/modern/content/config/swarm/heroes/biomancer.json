@@ -1,0 +1,48 @@
+{
+  "biomancer": {
+    "class": "overseer",
+    "female": false,
+    "texts": {
+      "name": "Korvex",
+      "biography": "Korvex breeds new zerglings from fallen enemies. No biomass is wasted.",
+      "specialty": {
+        "name": "Biomass",
+        "tooltip": "Biomass: +5% effectiveness per hero level.",
+        "description": "Increases Biomass effectiveness by 5% per hero level, using the standard secondary skill specialty rules."
+      }
+    },
+    "images": {
+      "large": "swarm/heroes/biomancer/portrait-large.png",
+      "small": "swarm/heroes/biomancer/portrait-small.png",
+      "specialtyLarge": "swarm/heroes/biomancer/spec-large.png",
+      "specialtySmall": "swarm/heroes/biomancer/spec-small.png"
+    },
+    "army": [
+      {
+        "creature": "zergling1",
+        "min": 10,
+        "max": 15
+      },
+      {
+        "creature": "roach1",
+        "min": 6,
+        "max": 9
+      },
+      {
+        "creature": "hydralisk1",
+        "min": 4,
+        "max": 6
+      }
+    ],
+    "skills": [
+      {
+        "skill": "biomass",
+        "level": "advanced"
+      }
+    ],
+    "specialty": {
+      "secondary": "biomass",
+      "stepSize": 5
+    }
+  }
+}

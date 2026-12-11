@@ -1,0 +1,51 @@
+{
+  "coreks": {
+    "class": "overseer",
+    "female": false,
+    "texts": {
+      "name": "Coreks",
+      "biography": "Coreks earned his name in tunnel wars, driving roaches and ravagers through enemy fortifications.",
+      "specialty": {
+        "description": "{Roaches and Ravagers}\n\n+1 Speed. Attack and Defense increase with hero level.",
+        "tooltip": "Creature Bonus: Roaches",
+        "name": "Roaches"
+      }
+    },
+    "images": {
+      "specialtySmall": "swarm/heroes/coreks/spec-small.png",
+      "specialtyLarge": "swarm/heroes/coreks/spec-large.png",
+      "large": "swarm/heroes/coreks/source-v2-large.png",
+      "small": "swarm/heroes/coreks/source-v2-small.png"
+    },
+    "army": [
+      {
+        "creature": "roach1",
+        "min": 4,
+        "max": 9
+      },
+      {
+        "creature": "roach1",
+        "min": 4,
+        "max": 7
+      },
+      {
+        "creature": "roach1",
+        "min": 4,
+        "max": 6
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "offence"
+      },
+      {
+        "level": "basic",
+        "skill": "tactics"
+      }
+    ],
+    "specialty": {
+      "creature": "roach1"
+    }
+  }
+}

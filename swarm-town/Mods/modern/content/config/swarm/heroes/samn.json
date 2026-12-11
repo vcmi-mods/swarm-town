@@ -1,0 +1,51 @@
+{
+  "samn": {
+    "class": "overseer",
+    "female": false,
+    "texts": {
+      "name": "Samn",
+      "biography": "Samn leads hydralisk broods trained to cut down their prey before it closes the distance.",
+      "specialty": {
+        "description": "{Hydralisks and their upgrades}\n\n+1 Speed. Attack and Defense increase with hero level.",
+        "tooltip": "Creature Bonus: Hydralisks",
+        "name": "Hydralisks"
+      }
+    },
+    "images": {
+      "specialtySmall": "swarm/heroes/samn/spec-small.png",
+      "specialtyLarge": "swarm/heroes/samn/spec-large.png",
+      "large": "swarm/heroes/samn/portrait-large.png",
+      "small": "swarm/heroes/samn/portrait-small.png"
+    },
+    "army": [
+      {
+        "creature": "zergling1",
+        "min": 10,
+        "max": 15
+      },
+      {
+        "creature": "roach1",
+        "min": 6,
+        "max": 9
+      },
+      {
+        "creature": "hydralisk1",
+        "min": 4,
+        "max": 6
+      }
+    ],
+    "skills": [
+      {
+        "skill": "archery",
+        "level": "basic"
+      },
+      {
+        "skill": "pathfinding",
+        "level": "basic"
+      }
+    ],
+    "specialty": {
+      "creature": "hydralisk1"
+    }
+  }
+}

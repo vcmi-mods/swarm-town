@@ -1,0 +1,76 @@
+{
+  "core:mountain": {
+    "types": {
+      "object": {
+        "templates": {
+          "swcr_mountain_00": {
+            "animation": "creep/mountains/swcrMountain00.def",
+            "mask": [
+              "0BBBBB",
+              "BBBBBB",
+              "BBBBBB",
+              "BBBBB0"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcr_mountain_01": {
+            "animation": "creep/mountains/swcrMountain01.def",
+            "mask": [
+              "BBBBB0",
+              "BBBBBB",
+              "BBBBBB",
+              "0BBBBB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcr_mountain_02": {
+            "animation": "creep/mountains/swcrMountain02.def",
+            "mask": [
+              "0BBB",
+              "BBBB",
+              "BBBB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcr_mountain_03": {
+            "animation": "creep/mountains/swcrMountain03.def",
+            "mask": [
+              "0BBB",
+              "BBBB",
+              "0BBB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcr_mountain_04": {
+            "animation": "creep/mountains/swcrMountain04.def",
+            "mask": [
+              "0BBB",
+              "BBBB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          },
+          "swcr_mountain_05": {
+            "animation": "creep/mountains/swcrMountain05.def",
+            "mask": [
+              "BBBB",
+              "0BBB"
+            ],
+            "allowedTerrains": [
+              "creep"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

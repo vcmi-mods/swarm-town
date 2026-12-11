@@ -1,0 +1,10 @@
+{
+	"images" : [
+		{
+			"group" : 0,
+			"frame" : 0,
+			"file" : "dwel6ultra.png"
+		}
+	],
+	"basepath" : "swarm/adventure-map/dwel6ultra/"
+}

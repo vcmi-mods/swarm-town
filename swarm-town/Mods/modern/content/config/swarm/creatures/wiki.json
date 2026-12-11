@@ -1,0 +1,56 @@
+{
+  "kerrigan1": {
+    "description": "{green|Queen of Blades}\n\n{gold|Special abilities.}\n\nModern commander, not a town recruit. 5% Magic Resistance and one Advanced Cure cast, with 30 specific healing power. Uses commander progression rather than ordinary stack experience."
+  },
+  "zergling1": {
+    "description": "{green|Zergling}\n\n{gold|Special abilities.}\n\nSwarm Pounce: +3% damage per hex travelled. Regenerates 40% of maximum HP on the wounded top creature each round; no resurrection.\n\n{gold|Stack experience - Carapace.}\nAt rank 10: +2 Attack, +3 Defense, +1 HP. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "zergling2": {
+    "description": "{green|Winged Zergling}\n\n{gold|Special abilities.}\n\nSwarm Pounce: +5% damage per hex travelled. Regenerates 50% of maximum HP on the wounded top creature each round; no resurrection. Pack Strength: +1% attack damage per 10 living Winged Zerglings, up to 20%.\n\n{gold|Stack experience - Assault.}\nAt rank 10: +3 Attack, +2 Defense, +1 HP. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "roach1": {
+    "description": "{green|Roach}\n\n{gold|Special abilities.}\n\nArmored Carapace: reduces ranged attack damage by 15%.\n\n{gold|Stack experience - Carapace.}\nAt rank 10: +2 Attack, +3 Defense, +4 HP. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "ravager2": {
+    "description": "{green|Ravager}\n\n{gold|Special abilities.}\n\nShooter. Armored Carapace reduces ranged attack damage by 15%. Corrosive Bile deals 5 damage per Ravager to the target and adjacent hexes, including allies. Dissolving Bile removes a Force Field. Both spells share two casts per battle.\n\n{gold|Stack experience - Assault.}\nAt rank 10: +3 Attack, +2 Defense, +4 HP. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "hydralisk1": {
+    "description": "{green|Hydralisk}\n\n{gold|Special abilities.}\n\nShooter with no melee penalty. Neurotoxin: living enemies deal 15% less retaliation damage for two rounds. Does not stack.\n\n{gold|Stack experience - Carapace.}\nAt rank 10: +3 Attack, +4 Defense, +4 HP, +1/+1 minimum/maximum damage. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "hydralisk2": {
+    "description": "{green|Primal Hydralisk}\n\n{gold|Special abilities.}\n\nShooter with no melee penalty. Neurotoxin: living enemies deal 25% less retaliation damage for two rounds. Does not stack.\n\n{gold|Stack experience - Assault.}\nAt rank 10: +4 Attack, +3 Defense, +4 HP, +1/+2 minimum/maximum damage. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "mutalisk1": {
+    "description": "{green|Mutalisk}\n\n{gold|Special abilities.}\n\nFlying creature. Reactive Wings: one additional retaliation per round.\n\n{gold|Stack experience - Carapace.}\nAt rank 10: +3 Attack, +4 Defense, +8 HP, +1/+1 minimum/maximum damage. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "mutalisk2": {
+    "description": "{green|Primal Mutalisk}\n\n{gold|Special abilities.}\n\nFlying creature. Reactive Wings: two additional retaliations per round.\n\n{gold|Stack experience - Assault.}\nAt rank 10: +4 Attack, +3 Defense, +7 HP, +1/+2 minimum/maximum damage. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "queen1": {
+    "description": "{green|Queen}\n\n{gold|Special abilities.}\n\nTransfusion: casts basic Cure once per battle, restoring up to 25 HP per Queen without resurrection.\n\n{gold|Stack experience - Carapace.}\nAt rank 10: +3 Attack, +4 Defense, +14 HP, +1/+1 minimum/maximum damage. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "queen2": {
+    "description": "{green|Primal Queen}\n\n{gold|Special abilities.}\n\nTransfusion restores up to 50 HP per Primal Queen without resurrection. Brood Shroud: +1 speed and 15% less attack damage for three rounds. Shares two casts with Cure. Regeneration Aura: adjacent living allies heal 25% of top-creature maximum HP per round; no resurrection, strongest regeneration applies.\n\n{gold|Stack experience - Assault.}\nAt rank 10: +4 Attack, +3 Defense, +13 HP, +1/+2 minimum/maximum damage. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "brutalisk1": {
+    "description": "{green|Brutalisk}\n\n{gold|Special abilities.}\n\nTeleporting movement. Psionic Carapace: 15% chance to resist hostile spells. King ability: susceptible to relevant Slayer effects.\n\n{gold|Stack experience - Carapace.}\nAt rank 10: +4 Attack, +5 Defense, +45 HP, +2/+2 minimum/maximum damage. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "hunterling2": {
+    "description": "{green|Hunterling}\n\n{gold|Special abilities.}\n\nFlying creature. Returns to its starting hex after attacking. Psionic Carapace: 20% chance to resist hostile spells. King ability: susceptible to relevant Slayer effects.\n\n{gold|Stack experience - Assault.}\nAt rank 10: +5 Attack, +4 Defense, +50 HP, +2/+3 minimum/maximum damage. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "ultralisk1": {
+    "description": "{green|Ultralisk}\n\n{gold|Special abilities.}\n\nImmune to Bind. Titan Plates reduce melee attack damage by 10%.\n\n{gold|Stack experience - Carapace.}\nAt rank 10: +4 Attack, +5 Defense, +23 HP, +2/+2 minimum/maximum damage. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "ultralisk2": {
+    "description": "{green|Noxious Ultralisk}\n\n{gold|Special abilities.}\n\nImmune to Bind. Titan Plates reduce melee attack damage by 15%. Toxic Aura: adjacent living enemies lose 5% maximum HP for three rounds; does not stack.\n\n{gold|Stack experience - Assault.}\nAt rank 10: +5 Attack, +4 Defense, +20 HP, +2/+3 minimum/maximum damage. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "infestor": {
+    "description": "{green|Infestor}\n\n{gold|Special abilities.}\n\nWar machine sold by the Modern blacksmith. Automatically fires unless controlled through Artillery. Fungal Infestation: hits reduce maximum HP of living enemies on the target and adjacent hexes by 10% for three rounds. Does not stack. Original experience progression retained."
+  },
+  "swcrAberration": {
+    "description": "{green|Aberration}\n\n{gold|Special abilities.}\n\nRending Limbs ignore 25% of enemy defense. Melee attacks have a 20% chance to cast basic Weakness for three rounds. Recruited from Aberration Nest.\n\n{gold|Stack experience - Independent.}\nAt rank 10: +3 Attack, +4 Defense, +14 HP, +1/+1 minimum/maximum damage. Active with the Stack Experience module. No new special abilities are unlocked."
+  },
+  "swarmTurret": {
+    "description": "{green|Spore Tower}\n\n{gold|Special abilities.}\n\nSiege tower. Shooter with no melee penalty. Nerve Spines: 15% chance after a shot to inflict basic Slow for two rounds. Not a recruitable army stack."
+  }
+}

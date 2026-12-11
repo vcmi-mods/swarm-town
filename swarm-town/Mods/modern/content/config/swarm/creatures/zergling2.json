@@ -1,0 +1,126 @@
+{
+  "zergling2": {
+    "name": {
+      "plural": "Winged Zerglings",
+      "singular": "Winged Zergling"
+    },
+    "advMapAmount": {
+      "max": 20,
+      "min": 12
+    },
+    "faction": "swarm",
+    "horde": 10,
+    "aiValue": 100,
+    "attack": 3,
+    "hasDoubleWeek": true,
+    "cost": {
+      "gold": 55
+    },
+    "damage": {
+      "max": 3,
+      "min": 1
+    },
+    "defense": 2,
+    "fightValue": 85,
+    "graphics": {
+      "animation": "swarm/battle/zergling2",
+      "animationTime": {
+        "attack": 1,
+        "idle": 10,
+        "walk": 1
+      },
+      "map": "swarm/map/zergling2map",
+      "iconSmall": "swarm/iconsSmall/zergling2s.png",
+      "iconLarge": "swarm/iconsBig/zergling2l.png",
+      "timeBetweenFidgets": 1
+    },
+    "growth": 20,
+    "hitPoints": 6,
+    "level": 1,
+    "sound": {
+      "attack": "swarm/zergling_attack.wav",
+      "defend": "swarm/zergling_defend.wav",
+      "killed": "swarm/zergling_death.wav",
+      "move": "swarm/zergling_move.wav",
+      "wince": "swarm/zergling_wince.wav"
+    },
+    "speed": 9,
+    "abilities": {
+      "regenerates": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "swarm-town.modern:swRaptorRegrowth",
+        "val": 1,
+        "description": "Pack strength: +1% attack damage per 10 living Winged Zerglings, up to +20%. Recalculated from the current stack size.",
+        "icon": "swarm/abilities/native/packStrength.png"
+      },
+      "swarmPounce": {
+        "type": "JOUSTING",
+        "val": 5,
+        "description": "Swarm pounce: +5% damage per hex travelled.",
+        "icon": "swarm/abilities/native/swarmPounce.png"
+      },
+      "percentRegeneration": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "val": 50,
+        "description": "Regeneration: 50% max HP each round. Heals the wounded top creature; no resurrection.",
+        "icon": "swarm/abilities/native/chitinHealing.png",
+        "subtype": "swarm-town.modern:swChitinRegeneration"
+      }
+    },
+    "stackExperience": [
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "attack"
+        },
+        "values": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "defence"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACK_HEALTH"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "overmindEye": {
+    "type": [
+      "HERO"
+    ],
+    "class": "MINOR",
+    "slot": "HEAD",
+    "value": 4000,
+    "text": {
+      "name": "Eye of the Overmind",
+      "description": "{Eye of the Overmind}\n\nKnowledge +3. Increases the base effectiveness of a Swarm hero’s Biomass skill by 20%. Part of the Heart of the Overmind.",
+      "event": "Among the remains of a strange creature, you discover the Eye of the Overmind."
+    },
+    "graphics": {
+      "image": "swarm/artifacts/overmindEye.png",
+      "scenarioBonus": "swarm/artifacts/overmindEyeLarge.png",
+      "map": "swarm/artifacts/overmindEye.def"
+    },
+    "bonuses": {
+      "knowledge": {
+        "type": "PRIMARY_SKILL",
+        "subtype": "knowledge",
+        "val": 3,
+        "valueType": "ADDITIVE_VALUE"
+      },
+      "biomass": {
+        "type": "UNDEAD_RAISE_PERCENTAGE",
+        "val": 20,
+        "valueType": "PERCENT_TO_TARGET_TYPE",
+        "targetSourceType": "SECONDARY_SKILL",
+        "targetSourceID": "swarm-town.modern:biomass",
+        "limiters": [
+          {
+            "type": "FACTION_LIMITER",
+            "faction": "swarm-town.modern:swarm"
+          },
+          {
+            "type": "HAS_ANOTHER_BONUS_LIMITER",
+            "bonusType": "IMPROVED_NECROMANCY",
+            "bonusSubtype": "swarm-town.modern:zergling1"
+          }
+        ]
+      }
+    }
+  },
+  "progenitorCarapace": {
+    "type": [
+      "HERO"
+    ],
+    "class": "MINOR",
+    "slot": "TORSO",
+    "value": 4000,
+    "text": {
+      "name": "Progenitor Carapace",
+      "description": "{Progenitor Carapace}\n\nDefense +4. Increases the base effectiveness of a Swarm hero’s Biomass skill by 20%. Part of the Heart of the Overmind.",
+      "event": "Among the remains of a strange creature, you discover the Progenitor Carapace."
+    },
+    "graphics": {
+      "image": "swarm/artifacts/progenitorCarapace.png",
+      "scenarioBonus": "swarm/artifacts/progenitorCarapaceLarge.png",
+      "map": "swarm/artifacts/progenitorCarapace.def"
+    },
+    "bonuses": {
+      "defence": {
+        "type": "PRIMARY_SKILL",
+        "subtype": "defence",
+        "val": 4,
+        "valueType": "ADDITIVE_VALUE"
+      },
+      "biomass": {
+        "type": "UNDEAD_RAISE_PERCENTAGE",
+        "val": 20,
+        "valueType": "PERCENT_TO_TARGET_TYPE",
+        "targetSourceType": "SECONDARY_SKILL",
+        "targetSourceID": "swarm-town.modern:biomass",
+        "limiters": [
+          {
+            "type": "FACTION_LIMITER",
+            "faction": "swarm-town.modern:swarm"
+          },
+          {
+            "type": "HAS_ANOTHER_BONUS_LIMITER",
+            "bonusType": "IMPROVED_NECROMANCY",
+            "bonusSubtype": "swarm-town.modern:zergling1"
+          }
+        ]
+      }
+    }
+  },
+  "devourerClaw": {
+    "type": [
+      "HERO"
+    ],
+    "class": "MINOR",
+    "slot": "RIGHT_HAND",
+    "value": 4000,
+    "text": {
+      "name": "Devourer Claw",
+      "description": "{Devourer Claw}\n\nAttack +4. Increases the base effectiveness of a Swarm hero’s Biomass skill by 20%. Part of the Heart of the Overmind.",
+      "event": "Among the remains of a strange creature, you discover the Devourer Claw."
+    },
+    "graphics": {
+      "image": "swarm/artifacts/devourerClaw.png",
+      "scenarioBonus": "swarm/artifacts/devourerClawLarge.png",
+      "map": "swarm/artifacts/devourerClaw.def"
+    },
+    "bonuses": {
+      "attack": {
+        "type": "PRIMARY_SKILL",
+        "subtype": "attack",
+        "val": 4,
+        "valueType": "ADDITIVE_VALUE"
+      },
+      "biomass": {
+        "type": "UNDEAD_RAISE_PERCENTAGE",
+        "val": 20,
+        "valueType": "PERCENT_TO_TARGET_TYPE",
+        "targetSourceType": "SECONDARY_SKILL",
+        "targetSourceID": "swarm-town.modern:biomass",
+        "limiters": [
+          {
+            "type": "FACTION_LIMITER",
+            "faction": "swarm-town.modern:swarm"
+          },
+          {
+            "type": "HAS_ANOTHER_BONUS_LIMITER",
+            "bonusType": "IMPROVED_NECROMANCY",
+            "bonusSubtype": "swarm-town.modern:zergling1"
+          }
+        ]
+      }
+    }
+  },
+  "evolutionCore": {
+    "type": [
+      "HERO"
+    ],
+    "class": "MINOR",
+    "slot": "NECK",
+    "value": 4000,
+    "text": {
+      "name": "Evolution Core",
+      "description": "{Evolution Core}\n\nSpell Power +3. Increases the base effectiveness of a Swarm hero’s Biomass skill by 20%. Part of the Heart of the Overmind.",
+      "event": "Among the remains of a strange creature, you discover the Evolution Core."
+    },
+    "graphics": {
+      "image": "swarm/artifacts/evolutionCore.png",
+      "scenarioBonus": "swarm/artifacts/evolutionCoreLarge.png",
+      "map": "swarm/artifacts/evolutionCore.def"
+    },
+    "bonuses": {
+      "spellpower": {
+        "type": "PRIMARY_SKILL",
+        "subtype": "spellpower",
+        "val": 3,
+        "valueType": "ADDITIVE_VALUE"
+      },
+      "biomass": {
+        "type": "UNDEAD_RAISE_PERCENTAGE",
+        "val": 20,
+        "valueType": "PERCENT_TO_TARGET_TYPE",
+        "targetSourceType": "SECONDARY_SKILL",
+        "targetSourceID": "swarm-town.modern:biomass",
+        "limiters": [
+          {
+            "type": "FACTION_LIMITER",
+            "faction": "swarm-town.modern:swarm"
+          },
+          {
+            "type": "HAS_ANOTHER_BONUS_LIMITER",
+            "bonusType": "IMPROVED_NECROMANCY",
+            "bonusSubtype": "swarm-town.modern:zergling1"
+          }
+        ]
+      }
+    }
+  },
+  "overmindHeart": {
+    "type": [
+      "HERO"
+    ],
+    "class": "RELIC",
+    "slot": "TORSO",
+    "value": 20000,
+    "text": {
+      "name": "Heart of the Overmind",
+      "description": "{Heart of the Overmind}\n\nEach of the five components adds 20% to the base effectiveness of a Swarm hero’s Biomass skill. Together they double it to 10%, 20% or 30% at Basic, Advanced or Expert level. All creatures in the bearer’s army gain +2 Speed. Each original enemy troop destroyed grants surviving creatures in the bearer’s army +2 Attack and Defense until the end of combat (once per enemy troop; excludes clones, summoned units and war machines). The Cape of the Swarm reduces melee and ranged attack damage taken by the bearer's creatures by 20%.\n\nCombine the Eye of the Overmind, Progenitor Carapace, Devourer Claw, Evolution Core and Cape of the Swarm.",
+      "event": "The five Swarm relics unite to form the Heart of the Overmind."
+    },
+    "graphics": {
+      "image": "swarm/artifacts/overmindHeart.png",
+      "scenarioBonus": "swarm/artifacts/overmindHeartLarge.png",
+      "map": "swarm/artifacts/overmindHeart.def"
+    },
+    "bonuses": {
+      "swarmSpeed": {
+        "type": "STACKS_SPEED",
+        "val": 2,
+        "valueType": "ADDITIVE_VALUE",
+        "limiters": [
+          "CREATURES_ONLY"
+        ]
+      },
+      "swarmAdaptation": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "swarm-town.modern:overmindHeartTrigger",
+        "val": 1,
+        "limiters": [
+          "CREATURES_ONLY"
+        ],
+        "hidden": true
+      }
+    },
+    "components": [
+      "swarm-town.modern:overmindEye",
+      "swarm-town.modern:progenitorCarapace",
+      "swarm-town.modern:devourerClaw",
+      "swarm-town.modern:evolutionCore",
+      "swarm-town.modern:swarmMantle"
+    ]
+  },
+  "swarmMantle": {
+    "type": [
+      "HERO"
+    ],
+    "class": "MAJOR",
+    "slot": "SHOULDERS",
+    "value": 4000,
+    "text": {
+      "name": "Cape of the Swarm",
+      "description": "{Cape of the Swarm}\n\nThe creatures in the bearer's army take 20% less damage from melee and ranged attacks. Increases the base effectiveness of a Swarm hero’s Biomass skill by 20%. Part of the Heart of the Overmind.",
+      "event": "You discover the Cape of the Swarm in a hollow of living chitin."
+    },
+    "graphics": {
+      "image": "swarm/artifacts/swarmMantle.png",
+      "scenarioBonus": "swarm/artifacts/swarmMantleLarge.png",
+      "map": "swarm/artifacts/swarmMantle.def"
+    },
+    "bonuses": {
+      "rangedProtection": {
+        "type": "GENERAL_DAMAGE_REDUCTION",
+        "subtype": "damageTypeRanged",
+        "val": 20,
+        "valueType": "ADDITIVE_VALUE",
+        "limiters": [
+          "CREATURES_ONLY"
+        ]
+      },
+      "meleeProtection": {
+        "type": "GENERAL_DAMAGE_REDUCTION",
+        "subtype": "damageTypeMelee",
+        "val": 20,
+        "valueType": "ADDITIVE_VALUE",
+        "limiters": [
+          "CREATURES_ONLY"
+        ]
+      },
+      "biomass": {
+        "type": "UNDEAD_RAISE_PERCENTAGE",
+        "val": 20,
+        "valueType": "PERCENT_TO_TARGET_TYPE",
+        "targetSourceType": "SECONDARY_SKILL",
+        "targetSourceID": "swarm-town.modern:biomass",
+        "limiters": [
+          {
+            "type": "FACTION_LIMITER",
+            "faction": "swarm-town.modern:swarm"
+          },
+          {
+            "type": "HAS_ANOTHER_BONUS_LIMITER",
+            "bonusType": "IMPROVED_NECROMANCY",
+            "bonusSubtype": "swarm-town.modern:zergling1"
+          }
+        ]
+      }
+    }
+  }
+}

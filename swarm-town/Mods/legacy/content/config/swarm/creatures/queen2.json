@@ -1,0 +1,156 @@
+{
+  "queen2": {
+    "name": {
+      "plural": "Primal Queens",
+      "singular": "Primal Queen"
+    },
+    "advMapAmount": {
+      "max": 12,
+      "min": 8
+    },
+    "faction": "swarm",
+    "aiValue": 800,
+    "attack": 9,
+    "doubleWide": true,
+    "hasDoubleWeek": true,
+    "cost": {
+      "gold": 425
+    },
+    "damage": {
+      "max": 14,
+      "min": 10
+    },
+    "defense": 12,
+    "fightValue": 800,
+    "graphics": {
+      "animation": "swarm/battle/queen2",
+      "animationTime": {
+        "attack": 1,
+        "idle": 10,
+        "walk": 1
+      },
+      "map": "swarm/map/queen2mini",
+      "iconSmall": "swarm/iconsSmall/queen2s.png",
+      "iconLarge": "swarm/iconsBig/queen2l.png",
+      "timeBetweenFidgets": 1
+    },
+    "growth": 3,
+    "hitPoints": 65,
+    "level": 5,
+    "sound": {
+      "attack": "swarm/queen_attack.wav",
+      "defend": "swarm/queen_defend.wav",
+      "killed": "swarm/queen_killed.wav",
+      "move": "swarm/queen_move.wav",
+      "wince": "swarm/queen_wince.wav"
+    },
+    "speed": 5,
+    "abilities": {
+      "healLife": {
+        "type": "SPELLCASTER",
+        "subtype": "spell.cure",
+        "val": 2
+      },
+      "healPower": {
+        "type": "SPECIFIC_SPELL_POWER",
+        "subtype": "spell.cure",
+        "val": 50
+      },
+      "spellPoints": {
+        "type": "CASTS",
+        "val": 2
+      }
+    },
+    "stackExperience": [
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "attack"
+        },
+        "values": [
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          4
+        ]
+      },
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "defence"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACK_HEALTH"
+        },
+        "values": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          13
+        ]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ]
+      }
+    ]
+  }
+}

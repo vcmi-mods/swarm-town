@@ -1,0 +1,121 @@
+{
+  "biomass": {
+    "name": "Biomass",
+    "gainChance": {
+      "might": 0,
+      "magic": 0,
+      "swarm-town.modern:overseer": 10,
+      "swarm-town.modern:queen": 10
+    },
+    "specialty": [
+      "main"
+    ],
+    "tags": {
+      "bannedForWitchHut": true,
+      "bannedForUniversity": true,
+      "bannedForScholar": true
+    },
+    "basic": {
+      "description": "Allows Zerglings to be created from the biomass of slain enemies, equal to 5% of their number.",
+      "effects": {
+        "main": {
+          "type": "UNDEAD_RAISE_PERCENTAGE",
+          "valueType": "BASE_NUMBER",
+          "val": 5,
+          "limiters": [
+            {
+              "type": "FACTION_LIMITER",
+              "faction": "swarm-town.modern:swarm"
+            }
+          ]
+        },
+        "power": {
+          "type": "IMPROVED_NECROMANCY",
+          "subtype": "swarm-town.modern:zergling1",
+          "addInfo": 0,
+          "val": 1,
+          "limiters": [
+            {
+              "type": "FACTION_LIMITER",
+              "faction": "swarm-town.modern:swarm"
+            }
+          ]
+        }
+      },
+      "images": {
+        "small": "swarm/skills/biomass/centered-v3-basic-small.png",
+        "medium": "swarm/skills/biomass/centered-v3-basic-medium.png",
+        "large": "swarm/skills/biomass/centered-v3-basic-large.png",
+        "scenarioBonus": "swarm/skills/biomass/centered-v3-basic-scenarioBonus.png"
+      }
+    },
+    "advanced": {
+      "description": "Allows Zerglings to be created from the biomass of slain enemies, equal to 10% of their number.",
+      "effects": {
+        "main": {
+          "type": "UNDEAD_RAISE_PERCENTAGE",
+          "valueType": "BASE_NUMBER",
+          "val": 10,
+          "limiters": [
+            {
+              "type": "FACTION_LIMITER",
+              "faction": "swarm-town.modern:swarm"
+            }
+          ]
+        },
+        "power": {
+          "type": "IMPROVED_NECROMANCY",
+          "subtype": "swarm-town.modern:zergling1",
+          "addInfo": 0,
+          "val": 2,
+          "limiters": [
+            {
+              "type": "FACTION_LIMITER",
+              "faction": "swarm-town.modern:swarm"
+            }
+          ]
+        }
+      },
+      "images": {
+        "small": "swarm/skills/biomass/centered-v3-advanced-small.png",
+        "medium": "swarm/skills/biomass/centered-v3-advanced-medium.png",
+        "large": "swarm/skills/biomass/centered-v3-advanced-large.png",
+        "scenarioBonus": "swarm/skills/biomass/centered-v3-advanced-scenarioBonus.png"
+      }
+    },
+    "expert": {
+      "description": "Allows Zerglings to be created from the biomass of slain enemies, equal to 15% of their number.",
+      "effects": {
+        "main": {
+          "type": "UNDEAD_RAISE_PERCENTAGE",
+          "valueType": "BASE_NUMBER",
+          "val": 15,
+          "limiters": [
+            {
+              "type": "FACTION_LIMITER",
+              "faction": "swarm-town.modern:swarm"
+            }
+          ]
+        },
+        "power": {
+          "type": "IMPROVED_NECROMANCY",
+          "subtype": "swarm-town.modern:zergling1",
+          "addInfo": 0,
+          "val": 3,
+          "limiters": [
+            {
+              "type": "FACTION_LIMITER",
+              "faction": "swarm-town.modern:swarm"
+            }
+          ]
+        }
+      },
+      "images": {
+        "small": "swarm/skills/biomass/centered-v3-expert-small.png",
+        "medium": "swarm/skills/biomass/centered-v3-expert-medium.png",
+        "large": "swarm/skills/biomass/centered-v3-expert-large.png",
+        "scenarioBonus": "swarm/skills/biomass/centered-v3-expert-scenarioBonus.png"
+      }
+    }
+  }
+}

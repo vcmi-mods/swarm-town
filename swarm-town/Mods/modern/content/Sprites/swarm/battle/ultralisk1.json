@@ -1,0 +1,1671 @@
+{
+  "images": [
+    {
+      "group": 0,
+      "frame": 0,
+      "file": "ultmov06.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 1,
+      "file": "ultmov07.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 2,
+      "file": "ultmov08.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 3,
+      "file": "ultmov09.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 4,
+      "file": "ultmov10.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 5,
+      "file": "ultmov11.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 6,
+      "file": "ultmov12.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 7,
+      "file": "ultmov13.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 8,
+      "file": "ultmov14.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 9,
+      "file": "ultmov15.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 10,
+      "file": "ultmov16.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 11,
+      "file": "ultmov17.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 12,
+      "file": "ultmov18.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 0,
+      "frame": 13,
+      "file": "ultmov19.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 1,
+      "frame": 0,
+      "file": "ultmoo00.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 1,
+      "frame": 1,
+      "file": "ultmoo00.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 1,
+      "frame": 2,
+      "file": "ultmoo00.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 1,
+      "frame": 3,
+      "file": "ultmoo00.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 1,
+      "frame": 4,
+      "file": "ultmoo05.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 1,
+      "frame": 5,
+      "file": "ultmoo10.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 1,
+      "frame": 6,
+      "file": "ultmoo15.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 1,
+      "frame": 7,
+      "file": "ultmoo20.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 1,
+      "frame": 8,
+      "file": "ultmoo25.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 1,
+      "frame": 9,
+      "file": "ultmoo30.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 1,
+      "frame": 10,
+      "file": "ultmoo35.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 1,
+      "frame": 11,
+      "file": "ultmoo40.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 1,
+      "frame": 12,
+      "file": "ultmoo45.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 1,
+      "frame": 13,
+      "file": "ultmoo50.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 1,
+      "frame": 14,
+      "file": "ultmoo55.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 1,
+      "frame": 15,
+      "file": "ultmoo60.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 1,
+      "frame": 16,
+      "file": "ultmoo65.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 1,
+      "frame": 17,
+      "file": "ultmoo70.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 1,
+      "frame": 18,
+      "file": "ultmoo00.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 1,
+      "frame": 19,
+      "file": "ultmoo00.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 1,
+      "frame": 20,
+      "file": "ultmoo00.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 2,
+      "frame": 0,
+      "file": "ultsta02.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 2,
+      "frame": 1,
+      "file": "ultsta02.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 2,
+      "frame": 2,
+      "file": "ultsta02.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 2,
+      "frame": 3,
+      "file": "ultsta02.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 2,
+      "frame": 4,
+      "file": "ultsta03.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 2,
+      "frame": 5,
+      "file": "ultsta04.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 2,
+      "frame": 6,
+      "file": "ultsta05.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 2,
+      "frame": 7,
+      "file": "ultsta06.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 2,
+      "frame": 8,
+      "file": "ultsta07.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 2,
+      "frame": 9,
+      "file": "ultsta07.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 2,
+      "frame": 10,
+      "file": "ultsta06.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 2,
+      "frame": 11,
+      "file": "ultsta05.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 2,
+      "frame": 12,
+      "file": "ultsta04.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 2,
+      "frame": 13,
+      "file": "ultsta03.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 2,
+      "frame": 14,
+      "file": "ultsta02.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 2,
+      "frame": 15,
+      "file": "ultsta02.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 2,
+      "frame": 16,
+      "file": "ultsta02.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 2,
+      "frame": 17,
+      "file": "ultsta02.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 2,
+      "frame": 18,
+      "file": "ultsta02.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 3,
+      "frame": 0,
+      "file": "ulthit02.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 3,
+      "frame": 1,
+      "file": "ulthit03.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 3,
+      "frame": 2,
+      "file": "ulthit04.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 3,
+      "frame": 3,
+      "file": "ulthit05.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 3,
+      "frame": 4,
+      "file": "ulthit04.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 3,
+      "frame": 5,
+      "file": "ulthit03.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 3,
+      "frame": 6,
+      "file": "ulthit02.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 4,
+      "frame": 0,
+      "file": "ultdef12.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 4,
+      "frame": 1,
+      "file": "ultdef13.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 4,
+      "frame": 2,
+      "file": "ultdef14.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 4,
+      "frame": 3,
+      "file": "ultdef15.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 4,
+      "frame": 4,
+      "file": "ultdef16.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 4,
+      "frame": 5,
+      "file": "ultdef16.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 4,
+      "frame": 6,
+      "file": "ultdef14.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 4,
+      "frame": 7,
+      "file": "ultdef12.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 5,
+      "frame": 0,
+      "file": "ultdth07.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 5,
+      "frame": 1,
+      "file": "ultdth08.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 5,
+      "frame": 2,
+      "file": "ultdth09.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 5,
+      "frame": 3,
+      "file": "ultdth11.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 5,
+      "frame": 4,
+      "file": "ultdth13.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 5,
+      "frame": 5,
+      "file": "ultdth15.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 5,
+      "frame": 6,
+      "file": "ultdth17.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 5,
+      "frame": 7,
+      "file": "ultdth19.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 5,
+      "frame": 8,
+      "file": "ultdth21.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 5,
+      "frame": 9,
+      "file": "ultdth23.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 5,
+      "frame": 10,
+      "file": "ultdth25.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 5,
+      "frame": 11,
+      "file": "ultdth27.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 5,
+      "frame": 12,
+      "file": "ultdth29.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 5,
+      "frame": 13,
+      "file": "ultdth31.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 5,
+      "frame": 14,
+      "file": "ultdth33.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 5,
+      "frame": 15,
+      "file": "ultdth35.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 5,
+      "frame": 16,
+      "file": "ultdth37.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 5,
+      "frame": 17,
+      "file": "ultdth50.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 6,
+      "frame": 0,
+      "file": "ultdth07.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 6,
+      "frame": 1,
+      "file": "ultdth08.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 6,
+      "frame": 2,
+      "file": "ultdth09.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 6,
+      "frame": 3,
+      "file": "ultdth11.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 6,
+      "frame": 4,
+      "file": "ultdth13.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 6,
+      "frame": 5,
+      "file": "ultdth15.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 6,
+      "frame": 6,
+      "file": "ultdth17.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 6,
+      "frame": 7,
+      "file": "ultdth19.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 6,
+      "frame": 8,
+      "file": "ultdth21.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 6,
+      "frame": 9,
+      "file": "ultdth23.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 6,
+      "frame": 10,
+      "file": "ultdth25.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 6,
+      "frame": 11,
+      "file": "ultdth27.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 6,
+      "frame": 12,
+      "file": "ultdth29.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 6,
+      "frame": 13,
+      "file": "ultdth31.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 6,
+      "frame": 14,
+      "file": "ultdth33.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 6,
+      "frame": 15,
+      "file": "ultdth35.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 6,
+      "frame": 16,
+      "file": "ultdth37.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 6,
+      "frame": 17,
+      "file": "ultdth50.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 7,
+      "frame": 0,
+      "file": "ultralisk-t120.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 7,
+      "frame": 1,
+      "file": "ultralisk-t140.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 8,
+      "frame": 0,
+      "file": "ultralisk-t140.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 8,
+      "frame": 1,
+      "file": "ultralisk-t120.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 9,
+      "frame": 0,
+      "file": "ultralisk-t120.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 9,
+      "frame": 1,
+      "file": "ultralisk-t140.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 10,
+      "frame": 0,
+      "file": "ultralisk-t140.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 10,
+      "frame": 1,
+      "file": "ultralisk-t120.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 11,
+      "frame": 0,
+      "file": "ultralisk-t80.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 11,
+      "frame": 1,
+      "file": "ultatu00.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 11,
+      "frame": 2,
+      "file": "ultatu01.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 11,
+      "frame": 3,
+      "file": "ultatu02.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 11,
+      "frame": 4,
+      "file": "ultatu03.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 11,
+      "frame": 5,
+      "file": "ultatu04.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 11,
+      "frame": 6,
+      "file": "ultatu05.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 11,
+      "frame": 7,
+      "file": "ultatu06.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 11,
+      "frame": 8,
+      "file": "ultatu07.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 11,
+      "frame": 9,
+      "file": "ultatu08.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 11,
+      "frame": 10,
+      "file": "ultatu09.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 11,
+      "frame": 11,
+      "file": "ultatu10.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 11,
+      "frame": 12,
+      "file": "ultatu11.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 11,
+      "frame": 13,
+      "file": "ultatu12.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 11,
+      "frame": 14,
+      "file": "ultatu13.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 11,
+      "frame": 15,
+      "file": "ultatu15.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 11,
+      "frame": 16,
+      "file": "ultralisk-t80.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 12,
+      "frame": 0,
+      "file": "ultats04.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 12,
+      "frame": 1,
+      "file": "ultats12.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 12,
+      "frame": 2,
+      "file": "ultats14.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 12,
+      "frame": 3,
+      "file": "ultats16.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 12,
+      "frame": 4,
+      "file": "ultats19.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 12,
+      "frame": 5,
+      "file": "ultats21.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 12,
+      "frame": 6,
+      "file": "ultats23.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 12,
+      "frame": 7,
+      "file": "ultats25.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 12,
+      "frame": 8,
+      "file": "ultats27.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 12,
+      "frame": 9,
+      "file": "ultats29.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 12,
+      "frame": 10,
+      "file": "ultats31.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 12,
+      "frame": 11,
+      "file": "ultats33.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 12,
+      "frame": 12,
+      "file": "ultats35.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 12,
+      "frame": 13,
+      "file": "ultats37.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 12,
+      "frame": 14,
+      "file": "ultats39.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 12,
+      "frame": 15,
+      "file": "ultats41.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 13,
+      "frame": 0,
+      "file": "ultralisk-t120.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 13,
+      "frame": 1,
+      "file": "ultatd02.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 13,
+      "frame": 2,
+      "file": "ultatd03.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 13,
+      "frame": 3,
+      "file": "ultatd04.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 13,
+      "frame": 4,
+      "file": "ultatd05.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 13,
+      "frame": 5,
+      "file": "ultatd06.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 13,
+      "frame": 6,
+      "file": "ultatd07.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 13,
+      "frame": 7,
+      "file": "ultatd08.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 13,
+      "frame": 8,
+      "file": "ultatd09.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 13,
+      "frame": 9,
+      "file": "ultatd10.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 13,
+      "frame": 10,
+      "file": "ultatd11.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 13,
+      "frame": 11,
+      "file": "ultatd12.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 13,
+      "frame": 12,
+      "file": "ultatd13.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 13,
+      "frame": 13,
+      "file": "ultatd14.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 13,
+      "frame": 14,
+      "file": "ultatd15.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 13,
+      "frame": 15,
+      "file": "ultatd16.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 13,
+      "frame": 16,
+      "file": "ultatd17.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 13,
+      "frame": 17,
+      "file": "ultralisk-t120.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 0,
+      "file": "ultralisk-t80.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 1,
+      "file": "ultsup02.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 2,
+      "file": "ultsup03.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 3,
+      "file": "ultsup04.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 4,
+      "file": "ultsup05.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 5,
+      "file": "ultsup06.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 6,
+      "file": "ultsup07.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 7,
+      "file": "ultsup08.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 8,
+      "file": "ultsup09.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 9,
+      "file": "ultsup10.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 10,
+      "file": "ultsup11.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 11,
+      "file": "ultsup12.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 12,
+      "file": "ultsup13.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 13,
+      "file": "ultsup14.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 14,
+      "file": "ultsup15.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 15,
+      "file": "ultsup17.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 16,
+      "file": "ultsup18.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 17,
+      "file": "ultsup20.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 18,
+      "file": "ultsup21.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 19,
+      "file": "ultsup22.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 20,
+      "file": "ultsup23.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 21,
+      "file": "ultsup24.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 22,
+      "file": "ultsup25.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 23,
+      "file": "ultsup27.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 17,
+      "frame": 24,
+      "file": "ultralisk-t80.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 0,
+      "file": "ultsst02.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 1,
+      "file": "ultsst04.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 2,
+      "file": "ultsst05.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 3,
+      "file": "ultsst06.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 4,
+      "file": "ultsst07.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 5,
+      "file": "ultsst08.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 6,
+      "file": "ultsst09.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 7,
+      "file": "ultsst10.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 8,
+      "file": "ultsst11.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 9,
+      "file": "ultsst12.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 10,
+      "file": "ultsst13.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 11,
+      "file": "ultsst14.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 12,
+      "file": "ultsst15.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 13,
+      "file": "ultsst17.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 14,
+      "file": "ultsst18.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 15,
+      "file": "ultsst19.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 16,
+      "file": "ultsst20.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 17,
+      "file": "ultsst21.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 18,
+      "file": "ultsst22.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 19,
+      "file": "ultsst23.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 20,
+      "file": "ultsst24.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 21,
+      "file": "ultsst25.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 22,
+      "file": "ultsst26.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 18,
+      "frame": 23,
+      "file": "ultsst27.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 0,
+      "file": "ultralisk-t120.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 1,
+      "file": "ultsdo03.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 2,
+      "file": "ultsdo04.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 3,
+      "file": "ultsdo05.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 4,
+      "file": "ultsdo06.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 5,
+      "file": "ultsdo07.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 6,
+      "file": "ultsdo08.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 7,
+      "file": "ultsdo09.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 8,
+      "file": "ultsdo10.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 9,
+      "file": "ultsdo11.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 10,
+      "file": "ultsdo12.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 11,
+      "file": "ultsdo13.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 12,
+      "file": "ultsdo14.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 13,
+      "file": "ultsdo15.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 14,
+      "file": "ultsdo17.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 15,
+      "file": "ultsdo19.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 16,
+      "file": "ultsdo20.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 17,
+      "file": "ultsdo21.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 18,
+      "file": "ultsdo23.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 19,
+      "file": "ultsdo24.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 20,
+      "file": "ultsdo25.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 21,
+      "file": "ultsdo26.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 22,
+      "file": "ultsdo27.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 23,
+      "file": "ultsdo28.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    },
+    {
+      "group": 19,
+      "frame": 24,
+      "file": "ultralisk-t120.png",
+      "generateShadow": 1,
+      "generateOverlay": 1
+    }
+  ],
+  "basepath": "swarm/battle/ultralisk1/"
+}

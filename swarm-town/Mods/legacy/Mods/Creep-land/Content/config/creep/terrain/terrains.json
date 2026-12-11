@@ -1,0 +1,37 @@
+{
+	"creep" : {
+		"text" : "Creep",
+		"moveCost" : 175,
+		"minimapUnblocked" : [
+			68,
+			52,
+			64
+		],
+		"minimapBlocked" : [
+			134,
+			102,
+			126
+		],
+		"music" : [
+			"Dirt.mp3"
+		],
+		"tiles" : "creep/terrain/creep",
+		"type" : [],
+		"allowedLayers" : [
+			"surface",
+			"unknown"
+		],
+		"grailRumor" : "in a creepy land",
+		"shortIdentifier" : "cr",
+		"terrainViewPatterns" : "grass",
+		"river" : "waterRiver",
+		//		"rockTerrain":"rock",
+		"battleFields" : [
+			"dirt_birches",
+			"dirt_hills",
+			"dirt_pines"
+		],
+		"horseSound" : "horse04",
+		"horseSoundPenalty" : "horse24"
+	}
+}

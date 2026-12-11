@@ -1,0 +1,122 @@
+{
+  "zergling1": {
+    "name": {
+      "plural": "Zerglings",
+      "singular": "Zergling"
+    },
+    "advMapAmount": {
+      "max": 25,
+      "min": 12
+    },
+    "faction": "swarm",
+    "horde": 10,
+    "aiValue": 75,
+    "attack": 2,
+    "hasDoubleWeek": true,
+    "cost": {
+      "gold": 35
+    },
+    "damage": {
+      "max": 2,
+      "min": 1
+    },
+    "defense": 2,
+    "fightValue": 65,
+    "graphics": {
+      "animation": "swarm/battle/zergling1",
+      "animationTime": {
+        "attack": 1,
+        "idle": 10,
+        "walk": 1
+      },
+      "map": "swarm/map/zergling1map",
+      "iconSmall": "swarm/iconsSmall/zergling1s.png",
+      "iconLarge": "swarm/iconsBig/zergling1l.png",
+      "timeBetweenFidgets": 1
+    },
+    "growth": 20,
+    "hitPoints": 5,
+    "level": 1,
+    "upgrades": [
+      "zergling2"
+    ],
+    "sound": {
+      "attack": "swarm/zergling_attack.wav",
+      "defend": "swarm/zergling_defend.wav",
+      "killed": "swarm/zergling_death.wav",
+      "move": "swarm/zergling_move.wav",
+      "wince": "swarm/zergling_wince.wav"
+    },
+    "speed": 7,
+    "abilities": {
+      "swarmPounce": {
+        "type": "JOUSTING",
+        "val": 3,
+        "description": "Swarm pounce: +3% damage per hex travelled.",
+        "icon": "swarm/abilities/native/swarmPounce.png"
+      },
+      "percentRegeneration": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "val": 40,
+        "description": "Regeneration: 40% max HP each round. Heals the wounded top creature; no resurrection.",
+        "icon": "swarm/abilities/native/chitinHealing.png",
+        "subtype": "swarm-town.modern:swChitinRegeneration"
+      }
+    },
+    "stackExperience": [
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "attack"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "defence"
+        },
+        "values": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACK_HEALTH"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  }
+}

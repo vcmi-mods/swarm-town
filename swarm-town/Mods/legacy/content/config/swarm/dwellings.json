@@ -1,0 +1,135 @@
+{
+	"core:creatureGeneratorCommon" : {
+		"types" : {
+			"swSpawningPool" : {
+				"name" : "Spawning Pool",
+				"creatures" : [
+					[
+						"zergling1"
+					]
+				],
+				"templates" : {
+					"default" : {
+						"animation" : "swarm/adventure-map/dwellings-1",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			},
+			"swSporeColony" : {
+				"name" : "Roach Warren",
+				"creatures" : [
+					[
+						"roach1"
+					]
+				],
+				"templates" : {
+					"default" : {
+						"animation" : "swarm/adventure-map/dwellings-2",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VVA"
+						]
+					}
+				}
+			},
+			"swHydraliskDen" : {
+				"name" : "Hydralisk Den",
+				"creatures" : [
+					[
+						"hydralisk1"
+					]
+				],
+				"templates" : {
+					"default" : {
+						"animation" : "swarm/adventure-map/dwellings-3",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			},
+			"swEvolutionChamber" : {
+				"name" : "Spire",
+				"creatures" : [
+					[
+						"mutalisk1"
+					]
+				],
+				"templates" : {
+					"default" : {
+						"animation" : "swarm/adventure-map/dwellings-4",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			},
+			"swQueensLair" : {
+				"name" : "Queens Lair",
+				"creatures" : [
+					[
+						"queen1"
+					]
+				],
+				"guards" : true,
+				"templates" : {
+					"default" : {
+						"animation" : "swarm/adventure-map/dwellings-5",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VVA"
+						]
+					}
+				}
+			},
+			"swDefilerMound" : {
+				"name" : "Brutalisk Cavern",
+				"creatures" : [
+					[
+						"brutalisk1"
+					]
+				],
+				"guards" : true,
+				"templates" : {
+					"default" : {
+						"animation" : "swarm/adventure-map/dwellings-6.def",
+						"mask" : [
+							"VVV",
+							"VBB",
+							"VAB"
+						]
+					}
+				}
+			},
+			"swUltraliskCavern" : {
+				"name" : "Egg",
+				"creatures" : [
+					[
+						"kerrigan1"
+					]
+				],
+				"guards" : true,
+				"templates" : {
+					"default" : {
+						"animation" : "swarm/adventure-map/dwellings-7",
+						"mask" : [
+							"VVV",
+							"VBV",
+							"VBA"
+						]
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,181 @@
+{
+  "queen2": {
+    "name": {
+      "plural": "Primal Queens",
+      "singular": "Primal Queen"
+    },
+    "advMapAmount": {
+      "max": 12,
+      "min": 8
+    },
+    "faction": "swarm",
+    "aiValue": 850,
+    "attack": 9,
+    "doubleWide": true,
+    "hasDoubleWeek": true,
+    "cost": {
+      "gold": 450
+    },
+    "damage": {
+      "max": 14,
+      "min": 10
+    },
+    "defense": 12,
+    "fightValue": 850,
+    "graphics": {
+      "animation": "swarm/battle/queen2",
+      "animationTime": {
+        "attack": 1,
+        "idle": 10,
+        "walk": 1
+      },
+      "map": "swarm/map/queen2mini",
+      "iconSmall": "swarm/iconsSmall/queen2s.png",
+      "iconLarge": "swarm/iconsBig/queen2l.png",
+      "timeBetweenFidgets": 1
+    },
+    "growth": 3,
+    "hitPoints": 65,
+    "level": 5,
+    "sound": {
+      "attack": "swarm/queen_attack.wav",
+      "defend": "swarm/queen_defend.wav",
+      "killed": "swarm/queen_killed.wav",
+      "move": "swarm/queen_move.wav",
+      "wince": "swarm/queen_wince.wav"
+    },
+    "speed": 5,
+    "abilities": {
+      "healLife": {
+        "type": "SPELLCASTER",
+        "subtype": "core:cure",
+        "val": 2,
+        "icon": "swarm/abilities/native/transfusion.png",
+        "description": "Transfusion: up to 50 HP per Primal Queen, without resurrection. Shares two casts with Brood Shroud."
+      },
+      "healPower": {
+        "type": "SPECIFIC_SPELL_POWER",
+        "subtype": "core:cure",
+        "val": 50,
+        "hidden": true
+      },
+      "spellPoints": {
+        "type": "CASTS",
+        "val": 2,
+        "hidden": true
+      },
+      "broodShroud": {
+        "type": "SPELLCASTER",
+        "subtype": "swarm-town.modern:swarmBroodShroud",
+        "val": 1,
+        "description": "Brood Shroud: +1 speed and 15% less attack damage for 3 rounds. Shares two casts with Cure.",
+        "icon": "swarm/abilities/native/broodShroud.png"
+      },
+      "broodDuration": {
+        "type": "CREATURE_ENCHANT_POWER",
+        "val": 3,
+        "hidden": true
+      },
+      "regenerationAura": {
+        "type": "BATTLE_EVENT_TRIGGER",
+        "subtype": "swBroodRegeneration",
+        "val": 25,
+        "stacking": "swarmCreatures.broodAura",
+        "icon": "swarm/abilities/broodRegeneration-bonus.png",
+        "description": "Regeneration Aura: adjacent living allies heal 25% top-creature maximum HP per round. No resurrection; strongest regeneration applies."
+      }
+    },
+    "description": "Brood Shroud: an allied living stack gains +1 speed and takes 15% less attack damage for 3 rounds. Shares two casts with Cure.",
+    "stackExperience": [
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "attack"
+        },
+        "values": [
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          4
+        ]
+      },
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "defence"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACK_HEALTH"
+        },
+        "values": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          13
+        ]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ]
+      }
+    ]
+  }
+}

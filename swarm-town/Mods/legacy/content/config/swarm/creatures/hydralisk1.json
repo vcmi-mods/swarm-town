@@ -1,0 +1,179 @@
+{
+  "hydralisk1": {
+    "name": {
+      "plural": "Hydralisks",
+      "singular": "Hydralisk"
+    },
+    "advMapAmount": {
+      "max": 30,
+      "min": 16
+    },
+    "faction": "swarm",
+    "aiValue": 230,
+    "attack": 9,
+    "hasDoubleWeek": true,
+    "cost": {
+      "gold": 200
+    },
+    "damage": {
+      "max": 5,
+      "min": 3
+    },
+    "defense": 5,
+    "fightValue": 230,
+    "graphics": {
+      "animation": "swarm/battle/hydralisk1.def",
+      "animationTime": {
+        "attack": 1,
+        "idle": 10,
+        "walk": 1
+      },
+      "map": "swarm/map/hydralisk1mini.def",
+      "iconSmall": "swarm/iconsSmall/hydralisk1s.png",
+      "iconLarge": "swarm/iconsBig/hydralisk1l.png",
+      "timeBetweenFidgets": 1,
+      "missile": {
+        "projectile": "swarm/battle/projectile/stinger.def",
+        "attackClimaxFrame": 8,
+        "offset": {
+          "upperX": 41,
+          "upperY": -92,
+          "middleX": 58,
+          "middleY": -79,
+          "lowerX": 29,
+          "lowerY": -14
+        },
+        "frameAngles": [
+          90,
+          72,
+          45,
+          27,
+          0,
+          -27,
+          -45,
+          -72,
+          -90,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "growth": 7,
+    "doubleWide": true,
+    "hitPoints": 15,
+    "level": 3,
+    "shots": 12,
+    "upgrades": [
+      "hydralisk2"
+    ],
+    "sound": {
+      "attack": "swarm/hydralisk_attack.wav",
+      "defend": "swarm/hydralisk_defend.wav",
+      "killed": "swarm/hydralisk_killed.wav",
+      "move": "NGRDMOVE.wav",
+      "shoot": "swarm/hydralisk_shoot.wav",
+      "wince": "swarm/hydralisk_wince.wav"
+    },
+    "speed": 5,
+    "abilities": {
+      "canshoot": {
+        "type": "SHOOTER"
+      },
+      "noMeleePenalty": {
+        "type": "NO_MELEE_PENALTY"
+      }
+    },
+    "stackExperience": [
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "attack"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "defence"
+        },
+        "values": [
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          4
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACK_HEALTH"
+        },
+        "values": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          4
+        ]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  }
+}

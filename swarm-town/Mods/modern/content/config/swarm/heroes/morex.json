@@ -1,0 +1,69 @@
+{
+  "morex": {
+    "class": "queen",
+    "female": false,
+    "texts": {
+      "name": "Morex",
+      "biography": "Morex channels battle magic into psionic charges, priming enemies for his broods' attacks.",
+      "specialty": {
+        "name": "Psionic Echo",
+        "tooltip": "Psionic Echo",
+        "description": "Once per round, Magic Arrow, Ice Bolt, Lightning Bolt or Implosion stores 25% of actual damage for 2 rounds. The next damaging allied Swarm attack releases it. One charge per hero."
+      }
+    },
+    "images": {
+      "specialtySmall": "swarm/heroAbilities/echo-small.png",
+      "specialtyLarge": "swarm/heroAbilities/echo-large.png",
+      "large": "swarm/heroes/morex/portrait-large.png",
+      "small": "swarm/heroes/morex/portrait-small.png"
+    },
+    "spellbook": [
+      "dispel",
+      "core:magicArrow"
+    ],
+    "army": [
+      {
+        "creature": "zergling1",
+        "min": 10,
+        "max": 15
+      },
+      {
+        "creature": "roach1",
+        "min": 6,
+        "max": 9
+      },
+      {
+        "creature": "hydralisk1",
+        "min": 4,
+        "max": 6
+      }
+    ],
+    "skills": [
+      {
+        "skill": "wisdom",
+        "level": "basic"
+      },
+      {
+        "skill": "sorcery",
+        "level": "basic"
+      }
+    ],
+    "specialty": {
+      "bonuses": {
+        "uniqueSkill": {
+          "type": "BATTLE_EVENT_TRIGGER",
+          "subtype": "swarm-town.modern:swHeroMorexSpecialty",
+          "val": 1,
+          "icon": "swarm/heroAbilities/echo-bonus.png",
+          "stacking": "swarmHeroes.specialty.morex",
+          "limiters": [
+            {
+              "type": "FACTION_LIMITER",
+              "faction": "swarm-town.modern:swarm"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

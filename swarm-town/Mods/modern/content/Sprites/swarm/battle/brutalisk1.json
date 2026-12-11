@@ -1,0 +1,150 @@
+{
+  "images": [
+    {
+      "group": 20,
+      "frame": 0,
+      "file": "bru1bur03.png"
+    },
+    {
+      "group": 20,
+      "frame": 1,
+      "file": "bru1bur09.png"
+    },
+    {
+      "group": 20,
+      "frame": 2,
+      "file": "bru1bur10.png"
+    },
+    {
+      "group": 20,
+      "frame": 3,
+      "file": "bru1bur11.png"
+    },
+    {
+      "group": 20,
+      "frame": 4,
+      "file": "bru1bur12.png"
+    },
+    {
+      "group": 20,
+      "frame": 5,
+      "file": "bru1bur13.png"
+    },
+    {
+      "group": 20,
+      "frame": 6,
+      "file": "bru1bur14.png"
+    },
+    {
+      "group": 20,
+      "frame": 7,
+      "file": "bru1bur15.png"
+    },
+    {
+      "group": 20,
+      "frame": 8,
+      "file": "bru1bur16.png"
+    },
+    {
+      "group": 20,
+      "frame": 9,
+      "file": "bru1bur17.png"
+    },
+    {
+      "group": 20,
+      "frame": 10,
+      "file": "bru1bur18.png"
+    },
+    {
+      "group": 20,
+      "frame": 11,
+      "file": "bru1bur19.png"
+    },
+    {
+      "group": 20,
+      "frame": 12,
+      "file": "bru1bur21.png"
+    },
+    {
+      "group": 20,
+      "frame": 13,
+      "file": "bru1bur23.png"
+    },
+    {
+      "group": 21,
+      "frame": 0,
+      "file": "bru1unb03.png"
+    },
+    {
+      "group": 21,
+      "frame": 1,
+      "file": "bru1unb08.png"
+    },
+    {
+      "group": 21,
+      "frame": 2,
+      "file": "bru1unb09.png"
+    },
+    {
+      "group": 21,
+      "frame": 3,
+      "file": "bru1unb10.png"
+    },
+    {
+      "group": 21,
+      "frame": 4,
+      "file": "bru1unb11.png"
+    },
+    {
+      "group": 21,
+      "frame": 5,
+      "file": "bru1unb12.png"
+    },
+    {
+      "group": 21,
+      "frame": 6,
+      "file": "bru1unb13.png"
+    },
+    {
+      "group": 21,
+      "frame": 7,
+      "file": "bru1unb15.png"
+    },
+    {
+      "group": 21,
+      "frame": 8,
+      "file": "bru1unb17.png"
+    },
+    {
+      "group": 21,
+      "frame": 9,
+      "file": "bru1unb18.png"
+    },
+    {
+      "group": 21,
+      "frame": 10,
+      "file": "bru1unb19.png"
+    },
+    {
+      "group": 21,
+      "frame": 11,
+      "file": "bru1unb20.png"
+    },
+    {
+      "group": 21,
+      "frame": 12,
+      "file": "bru1unb22.png"
+    },
+    {
+      "group": 21,
+      "frame": 13,
+      "file": "bru1unb24.png"
+    },
+    {
+      "group": 21,
+      "frame": 14,
+      "file": "bru1unb25.png"
+    }
+  ],
+  "basepath": "swarm/battle/brutalisk1/"
+}

@@ -1,0 +1,126 @@
+{
+  "swcrBattle0": {
+    "allowedTerrains": [
+      "creep"
+    ],
+    "width": 2,
+    "height": 1,
+    "blockedTiles": [
+      0,
+      1
+    ],
+    "animation": "creep/obstacles/swcrBattle0.def",
+    "absolute": false
+  },
+  "swcrBattle2": {
+    "allowedTerrains": [
+      "creep"
+    ],
+    "width": 4,
+    "height": 2,
+    "blockedTiles": [
+      0,
+      1,
+      -14,
+      -15,
+      -16
+    ],
+    "animation": "creep/obstacles/swcrBattle2.def",
+    "absolute": false
+  },
+  "swcrBattle5": {
+    "allowedTerrains": [
+      "creep"
+    ],
+    "width": 4,
+    "height": 2,
+    "blockedTiles": [
+      1,
+      2,
+      3
+    ],
+    "animation": "creep/obstacles/swcrBattle5.def",
+    "absolute": false
+  },
+  "swcrBattle6": {
+    "allowedTerrains": [
+      "creep"
+    ],
+    "width": 3,
+    "height": 2,
+    "blockedTiles": [
+      -15,
+      -16
+    ],
+    "animation": "creep/obstacles/swcrBattle6.def",
+    "absolute": false
+  },
+  "swcrBattle7": {
+    "allowedTerrains": [
+      "creep"
+    ],
+    "width": 2,
+    "height": 2,
+    "blockedTiles": [
+      0,
+      1
+    ],
+    "animation": "creep/obstacles/swcrBattle7.def",
+    "foreground": true,
+    "absolute": false
+  },
+  "swcrBattle8": {
+    "allowedTerrains": [
+      "creep"
+    ],
+    "width": 2,
+    "height": 2,
+    "blockedTiles": [
+      -16
+    ],
+    "animation": "creep/obstacles/swcrBattle8.def",
+    "absolute": false
+  },
+  "swcrBattle9": {
+    "allowedTerrains": [
+      "creep"
+    ],
+    "width": 2,
+    "height": 2,
+    "blockedTiles": [
+      0,
+      1
+    ],
+    "animation": "creep/obstacles/swcrBattle9.def",
+    "foreground": true,
+    "absolute": false
+  },
+  "swcrBattle10": {
+    "allowedTerrains": [
+      "creep"
+    ],
+    "width": 2,
+    "height": 2,
+    "blockedTiles": [
+      0,
+      1
+    ],
+    "animation": "creep/obstacles/swcrBattle10.def",
+    "foreground": true,
+    "absolute": false
+  },
+  "swcrBattle11": {
+    "allowedTerrains": [
+      "creep"
+    ],
+    "width": 2,
+    "height": 1,
+    "blockedTiles": [
+      0,
+      1
+    ],
+    "animation": "creep/obstacles/swcrBattle11.def",
+    "foreground": true,
+    "absolute": false
+  }
+}

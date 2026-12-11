@@ -1,0 +1,60 @@
+{
+  "stukov": {
+    "class": "queen",
+    "female": false,
+    "texts": {
+      "name": "Vorgash",
+      "biography": "Vorgash turns the Swarm's destructive instincts into surges of psionic energy.",
+      "specialty": {
+        "name": "Neural Overload",
+        "tooltip": "Neural Overload",
+        "description": "For 2 rounds, an enemy's next attack or retaliation triggers 20 + 20 x Spell Power damage. One charge; 8 mana."
+      }
+    },
+    "images": {
+      "specialtySmall": "swarm/heroAbilities/overload-small.png",
+      "specialtyLarge": "swarm/heroAbilities/overload-large.png",
+      "large": "swarm/heroes/stukov/portrait-large.png",
+      "small": "swarm/heroes/stukov/portrait-small.png"
+    },
+    "spellbook": [
+      "chainLightning"
+    ],
+    "army": [
+      {
+        "creature": "zergling1",
+        "min": 10,
+        "max": 15
+      },
+      {
+        "creature": "roach1",
+        "min": 6,
+        "max": 9
+      },
+      {
+        "creature": "hydralisk1",
+        "min": 4,
+        "max": 6
+      }
+    ],
+    "skills": [
+      {
+        "skill": "wisdom",
+        "level": "basic"
+      },
+      {
+        "skill": "sorcery",
+        "level": "basic"
+      }
+    ],
+    "specialty": {
+      "bonuses": {
+        "uniqueSkill": {
+          "type": "SPELL",
+          "subtype": "swHeroOverload",
+          "val": 3
+        }
+      }
+    }
+  }
+}

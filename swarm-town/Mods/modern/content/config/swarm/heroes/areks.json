@@ -1,0 +1,60 @@
+{
+  "areks": {
+    "class": "queen",
+    "female": false,
+    "texts": {
+      "name": "Areks",
+      "biography": "Areks trains young broods on the frontier, wearing down the enemy after surviving its first strike.",
+      "specialty": {
+        "name": "Living Cocoon",
+        "tooltip": "Living Cocoon",
+        "description": "Once per battle: a Swarm stack takes 40% less attack/direct-spell damage for 1 round, but cannot act or retaliate."
+      }
+    },
+    "images": {
+      "specialtySmall": "swarm/heroAbilities/cocoon-small.png",
+      "specialtyLarge": "swarm/heroAbilities/cocoon-large.png",
+      "large": "swarm/heroes/areks/portrait-large.png",
+      "small": "swarm/heroes/areks/portrait-small.png"
+    },
+    "army": [
+      {
+        "creature": "zergling1",
+        "min": 10,
+        "max": 15
+      },
+      {
+        "creature": "roach1",
+        "min": 6,
+        "max": 9
+      },
+      {
+        "creature": "hydralisk1",
+        "min": 4,
+        "max": 6
+      }
+    ],
+    "spellbook": [
+      "stoneSkin"
+    ],
+    "skills": [
+      {
+        "skill": "wisdom",
+        "level": "basic"
+      },
+      {
+        "skill": "learning",
+        "level": "basic"
+      }
+    ],
+    "specialty": {
+      "bonuses": {
+        "uniqueSkill": {
+          "type": "SPELL",
+          "subtype": "swHeroCocoon",
+          "val": 3
+        }
+      }
+    }
+  }
+}

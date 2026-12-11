@@ -1,0 +1,331 @@
+{
+  "swHeroState": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/events",
+    "patches": [],
+    "priority": 0,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "Swarm hero ability state"
+  },
+  "swHeroEvents": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/events",
+    "patches": [],
+    "priority": 200,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "description": "Swarm hero special ability"
+  },
+  "swHeroHunt": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/events",
+    "patches": [],
+    "priority": 0,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "The Swarm deals 10% more melee damage if another allied Swarm stack stands next to the target."
+  },
+  "swHeroActive": {
+    "implements": "spellEffect",
+    "script": "swarmHeroes/active",
+    "patches": [],
+    "schema": {
+      "type": "object",
+      "properties": {
+        "type": {},
+        "indirect": {},
+        "optional": {},
+        "mode": {},
+        "once": {}
+      },
+      "additionalProperties": false
+    }
+  },
+  "core:damageCalculator": {
+    "patches": {
+      "appendItems": [
+        "swarmHeroes/damagePatch",
+        "swarmCreatures/neuroDamage"
+      ]
+    }
+  },
+  "core:damage": {
+    "patches": {
+      "appendItems": [
+        "swarmHeroes/spellDamagePatch"
+      ]
+    }
+  },
+  "swRaptorRegrowth": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/raptorRegrowth",
+    "patches": [],
+    "priority": 100,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "Pack Strength: a damage bonus based on the number of living Raptors."
+  },
+  "swLivingCreep": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/livingCreep",
+    "patches": [],
+    "priority": 100,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "On Creep, Swarm troops on both sides gain +1 Defense. Before their first action each round, the top creature heals 20% maximum HP (minimum 1). No resurrection; only the strongest regeneration applies. Commanders and turrets do not heal."
+  },
+  "swOvermindSeal": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/overmindSeal",
+    "patches": [],
+    "priority": 0,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "Overmind's Seal: +1% health per hero level. Immunity to Hypnotize and Berserk."
+  },
+  "swHeroMarkText": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/events",
+    "patches": [],
+    "priority": 0,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "Queen's Mark: +15% damage from Swarm attacks."
+  },
+  "swHeroCocoonText": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/events",
+    "patches": [],
+    "priority": 0,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "Living Cocoon: takes 40% less damage from attacks and direct spells; cannot act or retaliate."
+  },
+  "swHeroLinkText": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/events",
+    "patches": [],
+    "priority": 200,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "description": "Synaptic Link: -20% attack/direct-spell damage, limited by donor HP. The donor loses 1 HP per 4 HP actually taken, rounded down."
+  },
+  "swHeroOverloadText": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/events",
+    "patches": [],
+    "priority": 200,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "description": "Neural Overload: after its next attack or retaliation, the stack takes ${val} damage."
+  },
+  "swHeroAdaptText": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/events",
+    "patches": [],
+    "priority": 0,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "Adaptive Carapace: 12% protection against the first type of physical attack received."
+  },
+  "swHeroFallbackText": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/events",
+    "patches": [],
+    "priority": 0,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "Swarm hero ability"
+  },
+  "swHeroMorexSpecialty": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/events",
+    "patches": [],
+    "priority": 0,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "Once per round, Magic Arrow, Ice Bolt, Lightning Bolt or Implosion stores 25% of actual damage for 2 rounds. The next damaging allied Swarm attack releases it. One charge per hero."
+  },
+  "swHeroKerriganSpecialty": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/events",
+    "patches": [],
+    "priority": 0,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "Direct spell damage marks one enemy for 2 rounds: +15% damage from Swarm attacks. A new hit moves the mark."
+  },
+  "swHeroKripsSpecialty": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/events",
+    "patches": [],
+    "priority": 200,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "description": "After its first physical hit, each Swarm stack takes 12% less damage from that attack type for the battle."
+  },
+  "swChitinRegeneration": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/percentRegeneration",
+    "patches": [],
+    "priority": 100,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "Heals the top wounded creature by a share of maximum HP once per round. No resurrection; only the stronger of innate and Creep regeneration applies."
+  },
+  "swHeroEchoCharge": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/psionicEcho",
+    "patches": [],
+    "priority": 200,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "owner": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 7
+        }
+      },
+      "additionalProperties": false
+    },
+    "description": "Psionic Echo: ${val} stored damage. The caster's next damaging Swarm attack releases it. One charge; 2 rounds."
+  },
+  "swHeroEchoOwner": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/events",
+    "patches": [],
+    "priority": 0,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "Psionic Echo caster"
+  },
+  "swHeroOverloadOwner": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/events",
+    "patches": [],
+    "priority": 0,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "Neural Overload caster"
+  },
+  "swHeroDisperseSpent": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/events",
+    "patches": [],
+    "priority": 0,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "Dispersal used this battle"
+  },
+  "swHeroCocoonSpent": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/events",
+    "patches": [],
+    "priority": 0,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "Living Cocoon used this battle"
+  },
+  "swHeroSeverSpent": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/events",
+    "patches": [],
+    "priority": 0,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "Sever Link used this battle"
+  },
+  "swHeroReturnSpent": {
+    "implements": "battleEvent",
+    "script": "swarmHeroes/events",
+    "patches": [],
+    "priority": 0,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "Life transfer used this battle"
+  }
+}

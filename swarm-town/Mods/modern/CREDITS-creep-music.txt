@@ -1,0 +1,11 @@
+Creep terrain music
+
+Sci-Fi Horror Ambience - Living Alien Ship Interior with Organic Pulsing Drone (Loop)
+Author: TommasoMotteran. Requested credit: Coghezzi - Freesound.org
+Source: https://freesound.org/people/TommasoMotteran/sounds/852315/
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Adaptation for Swarm: 1.5-second loop crossfade, background loudness normalization,
+conversion from the publicly available high-quality MP3 preview to Ogg Vorbis.
+No endorsement by the original author is implied.

@@ -1,0 +1,55 @@
+{
+	"tister" : {
+		"class" : "queen",
+		"female" : true,
+		"texts" : {
+			"name" : "Tister",
+			"biography" : "tister nie chce wyjawic nikomu swojego pochodzenia. Planuje odtworzyc system bram Starozytnych. Jest jedna z niewielu osob, ktore znaly Kastore'a przed jego ekspansja na Antadarich i byc moze jedyna, ktora moze go powstrzymac.",
+			"specialty" : {
+				"description" : "Hero can cast the Resurrection spell with increased effectiveness",
+				"tooltip" : "Spell Bonus: Resurrection",
+				"name" : "Resurrection"
+			}
+		},
+
+		"images" : {
+			"specialtySmall" : "swarm/heroes/tister/spec-small.png",
+			"specialtyLarge" : "swarm/heroes/tister/spec-large.png",
+			"large" : "swarm/heroes/tister/portrait-large.png",
+			"small" : "swarm/heroes/tister/portrait-small.png"
+		},
+		"spellbook" : [
+			"resurrection"
+		],
+		"army" : [
+			{
+				"creature" : "zergling1",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "roach1",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "hydralisk1",
+				"min" : 4,
+				"max" : 6
+			}
+		],
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "scholar",
+				"level" : "basic"
+			}
+		],
+		"specialty" : {
+			"spellScalingPercentage" : "resurrection"
+		}
+	}
+}
