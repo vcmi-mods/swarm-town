@@ -1,0 +1,10 @@
+{
+	"mod.legacy.name": "虫群 – Legacy 0.22",
+	"mod.legacy.description": "异虫城镇",
+	"mod.legacy.creep-land.swarmconnect.name": "虫群连接器",
+	"mod.legacy.creep-land.swarmconnect.description": "将菌毯设为虫群的本土地形，并添加专属生物宝屋。",
+	"mod.modern.name": "虫群 – Modern 0.5",
+	"mod.modern.description": "异虫城镇",
+	"mod.modern.creep-land.swarmconnect.name": "虫群连接器",
+	"mod.modern.creep-land.swarmconnect.description": "将菌毯设为虫群的本土地形，并添加专属生物宝屋和野外巢穴。"
+}

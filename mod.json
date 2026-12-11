@@ -21,5 +21,15 @@
 			"Add English creature encyclopedia entries for both editions, including the Modern commander, siege tower and Infestor.",
 			"Add separate Carapace and Assault stack experience progressions to base and upgraded creatures in both editions, plus Aberration. Preserve original Infestor progression and rank-zero stats."
 		]
+	},
+	"chinese" : {
+		"translations" : [
+			"translation/chinese.json"
+		]
+	},
+	"russian" : {
+		"translations" : [
+			"translation/russian.json"
+		]
 	}
 }
