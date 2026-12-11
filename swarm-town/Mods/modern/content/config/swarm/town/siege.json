@@ -1,108 +1,108 @@
 {
-  "swarm": {
-    "town": {
-      "siege": {
-        "shooter": "swarm-town.modern:swarmTurret",
-        "imagePrefix": "swarm/siege/v2/SGCS",
-        "towerIconSmall": "swarm/icons/arrowtowersmall",
-        "towerIconLarge": "swarm/icons/arrowtowerslarge",
-        "gate": {
-          "arch": {
-            "x": 477,
-            "y": 238
-          },
-          "gate": {
-            "x": 399,
-            "y": 274
-          }
-        },
-        "moat": {
-          "bank": {
-            "x": 403,
-            "y": 80
-          },
-          "moat": {
-            "x": 410,
-            "y": 90
-          }
-        },
-        "static": {
-          "background": {
-            "x": 600,
-            "y": 49
-          },
-          "bottom": {
-            "x": 512,
-            "y": 347
-          },
-          "top": {
-            "x": 489,
-            "y": 79
-          }
-        },
-        "towers": {
-          "bottom": {
-            "battlement": {
-              "x": 602,
-              "y": 500
-            },
-            "creature": {
-              "x": 423,
-              "y": 285
-            },
-            "tower": {
-              "x": 602,
-              "y": 500
-            }
-          },
-          "keep": {
-            "battlement": {
-              "x": 720,
-              "y": 158
-            },
-            "creature": {
-              "x": 564,
-              "y": -10
-            },
-            "tower": {
-              "x": 720,
-              "y": 158
-            }
-          },
-          "top": {
-            "battlement": {
-              "x": 557,
-              "y": 24
-            },
-            "creature": {
-              "x": 371,
-              "y": -178
-            },
-            "tower": {
-              "x": 569,
-              "y": 35
-            }
-          }
-        },
-        "walls": {
-          "bottom": {
-            "x": 528,
-            "y": 350
-          },
-          "bottomMid": {
-            "x": 469,
-            "y": 291
-          },
-          "upper": {
-            "x": 524,
-            "y": 32
-          },
-          "upperMid": {
-            "x": 470,
-            "y": 127
-          }
-        }
-      }
-    }
-  }
+	"swarm" : {
+		"town" : {
+			"siege" : {
+				"shooter" : "swarm-town.modern:swarmTurret",
+				"imagePrefix" : "swarm/siege/v2/SGCS",
+				"towerIconSmall" : "swarm/icons/arrowtowersmall",
+				"towerIconLarge" : "swarm/icons/arrowtowerslarge",
+				"gate" : {
+					"arch" : {
+						"x" : 477,
+						"y" : 238
+					},
+					"gate" : {
+						"x" : 399,
+						"y" : 274
+					}
+				},
+				"moat" : {
+					"bank" : {
+						"x" : 403,
+						"y" : 80
+					},
+					"moat" : {
+						"x" : 410,
+						"y" : 90
+					}
+				},
+				"static" : {
+					"background" : {
+						"x" : 600,
+						"y" : 49
+					},
+					"bottom" : {
+						"x" : 512,
+						"y" : 347
+					},
+					"top" : {
+						"x" : 489,
+						"y" : 79
+					}
+				},
+				"towers" : {
+					"bottom" : {
+						"battlement" : {
+							"x" : 602,
+							"y" : 500
+						},
+						"creature" : {
+							"x" : 423,
+							"y" : 285
+						},
+						"tower" : {
+							"x" : 602,
+							"y" : 500
+						}
+					},
+					"keep" : {
+						"battlement" : {
+							"x" : 720,
+							"y" : 158
+						},
+						"creature" : {
+							"x" : 564,
+							"y" : -10
+						},
+						"tower" : {
+							"x" : 720,
+							"y" : 158
+						}
+					},
+					"top" : {
+						"battlement" : {
+							"x" : 557,
+							"y" : 24
+						},
+						"creature" : {
+							"x" : 371,
+							"y" : -178
+						},
+						"tower" : {
+							"x" : 569,
+							"y" : 35
+						}
+					}
+				},
+				"walls" : {
+					"bottom" : {
+						"x" : 528,
+						"y" : 350
+					},
+					"bottomMid" : {
+						"x" : 469,
+						"y" : 291
+					},
+					"upper" : {
+						"x" : 524,
+						"y" : 32
+					},
+					"upperMid" : {
+						"x" : 470,
+						"y" : 127
+					}
+				}
+			}
+		}
+	}
 }

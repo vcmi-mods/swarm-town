@@ -1,45 +1,45 @@
 {
-  "name": "Creep Terrain",
-  "description": "Creep Terrain",
-  "modType": "Objects",
-  "version": "0.1",
-  "author": "ROFL team,Runawayq",
-  "contact": "",
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "conflicts": [],
-  "changelog": {
-    "0.0.1": [
-      "Initial release"
-    ]
-  },
-  "terrains": [
-    "config/creep/terrain/terrains.json"
-  ],
-  "obstacles": [
-    "config/creep/terrain/obstacles.json"
-  ],
-  "battlefields": [
-    "config/creep/battlefields/battlefields.json"
-  ],
-  "objects": [
-    "config/creep/decorations/deadVegetation.json",
-    "config/creep/decorations/hole.json",
-    "config/creep/decorations/shrub.json",
-    "config/creep/objects/creepColony.json",
-    "config/creep/objects/subgates.json",
-    "config/creep/special/mines.json",
-    "config/creep/special/obelisks.json",
-    "config/creep/decorations/mountains.json",
-    "config/creep/decorations/lakes.json",
-    "config/creep/decorations/organicDetails.json"
-  ],
-  "biomes": [
-    "config/creep/biomes.json"
-  ],
-  "rivers": [
-    "config/creep/terrain/rivers.json"
-  ],
-  "language": "english"
+	"name" : "Creep Terrain",
+	"description" : "Creep Terrain",
+	"modType" : "Objects",
+	"version" : "0.1",
+	"author" : "ROFL team,Runawayq",
+	"contact" : "",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"conflicts" : [],
+	"changelog" : {
+		"0.0.1" : [
+			"Initial release"
+		]
+	},
+	"terrains" : [
+		"config/creep/terrain/terrains.json"
+	],
+	"obstacles" : [
+		"config/creep/terrain/obstacles.json"
+	],
+	"battlefields" : [
+		"config/creep/battlefields/battlefields.json"
+	],
+	"objects" : [
+		"config/creep/decorations/deadVegetation.json",
+		"config/creep/decorations/hole.json",
+		"config/creep/decorations/shrub.json",
+		"config/creep/objects/creepColony.json",
+		"config/creep/objects/subgates.json",
+		"config/creep/special/mines.json",
+		"config/creep/special/obelisks.json",
+		"config/creep/decorations/mountains.json",
+		"config/creep/decorations/lakes.json",
+		"config/creep/decorations/organicDetails.json"
+	],
+	"biomes" : [
+		"config/creep/biomes.json"
+	],
+	"rivers" : [
+		"config/creep/terrain/rivers.json"
+	],
+	"language" : "english"
 }

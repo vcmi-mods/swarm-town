@@ -1,163 +1,163 @@
 {
-  "queen1": {
-    "name": {
-      "plural": "Queens",
-      "singular": "Queen"
-    },
-    "advMapAmount": {
-      "max": 16,
-      "min": 8
-    },
-    "faction": "swarm",
-    "aiValue": 640,
-    "attack": 9,
-    "doubleWide": true,
-    "hasDoubleWeek": true,
-    "cost": {
-      "gold": 375
-    },
-    "damage": {
-      "max": 14,
-      "min": 10
-    },
-    "defense": 12,
-    "fightValue": 735,
-    "graphics": {
-      "animation": "swarm/battle/queen1",
-      "animationTime": {
-        "attack": 1,
-        "idle": 10,
-        "walk": 1
-      },
-      "map": "swarm/map/queen1mini",
-      "iconSmall": "swarm/iconsSmall/queen1s.png",
-      "iconLarge": "swarm/iconsBig/queen1l.png",
-      "timeBetweenFidgets": 1
-    },
-    "growth": 3,
-    "hitPoints": 55,
-    "level": 5,
-    "upgrades": [
-      "queen2"
-    ],
-    "sound": {
-      "attack": "swarm/queen_attack.wav",
-      "defend": "swarm/queen_defend.wav",
-      "killed": "swarm/queen_killed.wav",
-      "move": "swarm/queen_move.wav",
-      "wince": "swarm/queen_wince.wav"
-    },
-    "speed": 4,
-    "abilities": {
-      "transfusion": {
-        "type": "SPELLCASTER",
-        "subtype": "core:cure",
-        "val": 1,
-        "description": "Transfusion: casts basic Cure once per battle; restores up to 25 HP per queen without resurrecting creatures.",
-        "icon": "swarm/abilities/native/transfusion.png"
-      },
-      "transfusionPower": {
-        "type": "SPECIFIC_SPELL_POWER",
-        "subtype": "core:cure",
-        "val": 25,
-        "hidden": true
-      },
-      "transfusionCasts": {
-        "type": "CASTS",
-        "val": 1,
-        "hidden": true
-      }
-    },
-    "stackExperience": [
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "attack"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          2,
-          2,
-          2,
-          3
-        ]
-      },
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "defence"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          1,
-          2,
-          4,
-          5,
-          7,
-          8,
-          9,
-          11,
-          12,
-          14
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMin"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMax"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1
-        ]
-      }
-    ]
-  }
+	"queen1" : {
+		"name" : {
+			"plural" : "Queens",
+			"singular" : "Queen"
+		},
+		"advMapAmount" : {
+			"max" : 16,
+			"min" : 8
+		},
+		"faction" : "swarm",
+		"aiValue" : 640,
+		"attack" : 9,
+		"doubleWide" : true,
+		"hasDoubleWeek" : true,
+		"cost" : {
+			"gold" : 375
+		},
+		"damage" : {
+			"max" : 14,
+			"min" : 10
+		},
+		"defense" : 12,
+		"fightValue" : 735,
+		"graphics" : {
+			"animation" : "swarm/battle/queen1",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"map" : "swarm/map/queen1mini",
+			"iconSmall" : "swarm/iconsSmall/queen1s.png",
+			"iconLarge" : "swarm/iconsBig/queen1l.png",
+			"timeBetweenFidgets" : 1
+		},
+		"growth" : 3,
+		"hitPoints" : 55,
+		"level" : 5,
+		"upgrades" : [
+			"queen2"
+		],
+		"sound" : {
+			"attack" : "swarm/queen_attack.wav",
+			"defend" : "swarm/queen_defend.wav",
+			"killed" : "swarm/queen_killed.wav",
+			"move" : "swarm/queen_move.wav",
+			"wince" : "swarm/queen_wince.wav"
+		},
+		"speed" : 4,
+		"abilities" : {
+			"transfusion" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "core:cure",
+				"val" : 1,
+				"description" : "Transfusion: casts basic Cure once per battle; restores up to 25 HP per queen without resurrecting creatures.",
+				"icon" : "swarm/abilities/native/transfusion.png"
+			},
+			"transfusionPower" : {
+				"type" : "SPECIFIC_SPELL_POWER",
+				"subtype" : "core:cure",
+				"val" : 25,
+				"hidden" : true
+			},
+			"transfusionCasts" : {
+				"type" : "CASTS",
+				"val" : 1,
+				"hidden" : true
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					1,
+					2,
+					4,
+					5,
+					7,
+					8,
+					9,
+					11,
+					12,
+					14
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1
+				]
+			}
+		]
+	}
 }

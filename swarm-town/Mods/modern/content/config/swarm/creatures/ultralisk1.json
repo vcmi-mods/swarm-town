@@ -1,156 +1,156 @@
 {
-  "ultralisk1": {
-    "name": {
-      "plural": "Ultralisks",
-      "singular": "Ultralisk"
-    },
-    "advMapAmount": {
-      "max": 10,
-      "min": 4
-    },
-    "faction": "swarm",
-    "aiValue": 1750,
-    "attack": 15,
-    "cost": {
-      "gold": 950
-    },
-    "damage": {
-      "max": 25,
-      "min": 18
-    },
-    "defense": 15,
-    "fightValue": 1570,
-    "graphics": {
-      "animation": "swarm/battle/ultralisk1",
-      "animationTime": {
-        "attack": 1,
-        "idle": 10,
-        "walk": 1
-      },
-      "map": "swarm/map/ultralisk1map",
-      "iconSmall": "swarm/iconsSmall/ultralisk1s.png",
-      "iconLarge": "swarm/iconsBig/ultralisk1l.png",
-      "timeBetweenFidgets": 1
-    },
-    "doubleWide": true,
-    "growth": 2,
-    "hitPoints": 90,
-    "level": 6,
-    "upgrades": [
-      "ultralisk2"
-    ],
-    "sound": {
-      "attack": "swarm/ultralisk_attack.wav",
-      "defend": "swarm/ultralisk_defend.wav",
-      "killed": "swarm/ultralisk_killed.wav",
-      "move": "swarm/ultralisk_move.wav",
-      "wince": "swarm/ultralisk_wince.wav"
-    },
-    "speed": 7,
-    "abilities": {
-      "bindImmunity": {
-        "type": "SPELL_IMMUNITY",
-        "subtype": "core:bind",
-        "icon": "swarm/abilities/native/bindImmunity.png"
-      },
-      "titanPlates": {
-        "type": "GENERAL_DAMAGE_REDUCTION",
-        "subtype": "damageTypeMelee",
-        "val": 10,
-        "description": "Titan plates: reduces melee attack damage by 10%.",
-        "icon": "swarm/abilities/native/titanPlates.png"
-      }
-    },
-    "stackExperience": [
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "attack"
-        },
-        "values": [
-          0,
-          0,
-          1,
-          1,
-          2,
-          2,
-          2,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "defence"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          2,
-          4,
-          6,
-          9,
-          11,
-          13,
-          16,
-          18,
-          20,
-          23
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMin"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMax"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      }
-    ]
-  }
+	"ultralisk1" : {
+		"name" : {
+			"plural" : "Ultralisks",
+			"singular" : "Ultralisk"
+		},
+		"advMapAmount" : {
+			"max" : 10,
+			"min" : 4
+		},
+		"faction" : "swarm",
+		"aiValue" : 1750,
+		"attack" : 15,
+		"cost" : {
+			"gold" : 950
+		},
+		"damage" : {
+			"max" : 25,
+			"min" : 18
+		},
+		"defense" : 15,
+		"fightValue" : 1570,
+		"graphics" : {
+			"animation" : "swarm/battle/ultralisk1",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"map" : "swarm/map/ultralisk1map",
+			"iconSmall" : "swarm/iconsSmall/ultralisk1s.png",
+			"iconLarge" : "swarm/iconsBig/ultralisk1l.png",
+			"timeBetweenFidgets" : 1
+		},
+		"doubleWide" : true,
+		"growth" : 2,
+		"hitPoints" : 90,
+		"level" : 6,
+		"upgrades" : [
+			"ultralisk2"
+		],
+		"sound" : {
+			"attack" : "swarm/ultralisk_attack.wav",
+			"defend" : "swarm/ultralisk_defend.wav",
+			"killed" : "swarm/ultralisk_killed.wav",
+			"move" : "swarm/ultralisk_move.wav",
+			"wince" : "swarm/ultralisk_wince.wav"
+		},
+		"speed" : 7,
+		"abilities" : {
+			"bindImmunity" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:bind",
+				"icon" : "swarm/abilities/native/bindImmunity.png"
+			},
+			"titanPlates" : {
+				"type" : "GENERAL_DAMAGE_REDUCTION",
+				"subtype" : "damageTypeMelee",
+				"val" : 10,
+				"description" : "Titan plates: reduces melee attack damage by 10%.",
+				"icon" : "swarm/abilities/native/titanPlates.png"
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					2,
+					4,
+					6,
+					9,
+					11,
+					13,
+					16,
+					18,
+					20,
+					23
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			}
+		]
+	}
 }

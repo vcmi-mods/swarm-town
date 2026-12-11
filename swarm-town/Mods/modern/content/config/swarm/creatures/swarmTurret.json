@@ -1,101 +1,101 @@
 {
-  "swarmTurret": {
-    "name": {
-      "singular": "Spore Tower",
-      "plural": "Spore Towers"
-    },
-    "advMapAmount": {
-      "min": 0,
-      "max": 0
-    },
-    "faction": "swarm",
-    "aiValue": 245,
-    "attack": 9,
-    "hasDoubleWeek": false,
-    "cost": {
-      "gold": 210
-    },
-    "damage": {
-      "max": 5,
-      "min": 3
-    },
-    "defense": 5,
-    "fightValue": 200,
-    "graphics": {
-      "animation": "swarm/battle/swarmTurret.def",
-      "animationTime": {
-        "attack": 1,
-        "idle": 10,
-        "walk": 1
-      },
-      "map": "swarm/map/hydralisk1mini.def",
-      "iconSmall": "swarm/icons/arrowtowersmall",
-      "iconLarge": "swarm/icons/arrowtowerslarge",
-      "timeBetweenFidgets": 1,
-      "missile": {
-        "projectile": "swarm/battle/projectile/tower-slime",
-        "attackClimaxFrame": 8,
-        "offset": {
-          "upperX": 25,
-          "upperY": 0,
-          "middleX": 25,
-          "middleY": 0,
-          "lowerX": 25,
-          "lowerY": 0
-        },
-        "frameAngles": [
-          90,
-          72,
-          45,
-          27,
-          0,
-          -27,
-          -45,
-          -72,
-          -90
-        ]
-      }
-    },
-    "growth": 0,
-    "doubleWide": true,
-    "hitPoints": 15,
-    "level": 0,
-    "shots": 12,
-    "sound": {
-      "attack": "swarm/hydralisk_attack.wav",
-      "defend": "swarm/hydralisk_defend.wav",
-      "killed": "swarm/hydralisk_killed.wav",
-      "move": "NGRDMOVE.wav",
-      "shoot": "swarm/hydralisk_shoot.wav",
-      "wince": "swarm/hydralisk_wince.wav"
-    },
-    "speed": 5,
-    "abilities": {
-      "canshoot": {
-        "type": "SHOOTER",
-        "icon": "swarm/abilities/native/shooting.png"
-      },
-      "noMeleePenalty": {
-        "type": "NO_MELEE_PENALTY",
-        "icon": "swarm/abilities/native/fullMeleeDamage.png"
-      },
-      "nerveSpines": {
-        "type": "SPELL_AFTER_ATTACK",
-        "subtype": "core:slow",
-        "val": 15,
-        "addInfo": [
-          1,
-          1
-        ],
-        "description": "Nerve spines: 15% chance after a shot to inflict basic Slow for 2 rounds.",
-        "icon": "swarm/abilities/native/nerveSpines.png"
-      },
-      "nerveDuration": {
-        "type": "CREATURE_ENCHANT_POWER",
-        "val": 2,
-        "hidden": true
-      }
-    },
-    "special": true
-  }
+	"swarmTurret" : {
+		"name" : {
+			"singular" : "Spore Tower",
+			"plural" : "Spore Towers"
+		},
+		"advMapAmount" : {
+			"min" : 0,
+			"max" : 0
+		},
+		"faction" : "swarm",
+		"aiValue" : 245,
+		"attack" : 9,
+		"hasDoubleWeek" : false,
+		"cost" : {
+			"gold" : 210
+		},
+		"damage" : {
+			"max" : 5,
+			"min" : 3
+		},
+		"defense" : 5,
+		"fightValue" : 200,
+		"graphics" : {
+			"animation" : "swarm/battle/swarmTurret.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"map" : "swarm/map/hydralisk1mini.def",
+			"iconSmall" : "swarm/icons/arrowtowersmall",
+			"iconLarge" : "swarm/icons/arrowtowerslarge",
+			"timeBetweenFidgets" : 1,
+			"missile" : {
+				"projectile" : "swarm/battle/projectile/tower-slime",
+				"attackClimaxFrame" : 8,
+				"offset" : {
+					"upperX" : 25,
+					"upperY" : 0,
+					"middleX" : 25,
+					"middleY" : 0,
+					"lowerX" : 25,
+					"lowerY" : 0
+				},
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90
+				]
+			}
+		},
+		"growth" : 0,
+		"doubleWide" : true,
+		"hitPoints" : 15,
+		"level" : 0,
+		"shots" : 12,
+		"sound" : {
+			"attack" : "swarm/hydralisk_attack.wav",
+			"defend" : "swarm/hydralisk_defend.wav",
+			"killed" : "swarm/hydralisk_killed.wav",
+			"move" : "NGRDMOVE.wav",
+			"shoot" : "swarm/hydralisk_shoot.wav",
+			"wince" : "swarm/hydralisk_wince.wav"
+		},
+		"speed" : 5,
+		"abilities" : {
+			"canshoot" : {
+				"type" : "SHOOTER",
+				"icon" : "swarm/abilities/native/shooting.png"
+			},
+			"noMeleePenalty" : {
+				"type" : "NO_MELEE_PENALTY",
+				"icon" : "swarm/abilities/native/fullMeleeDamage.png"
+			},
+			"nerveSpines" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "core:slow",
+				"val" : 15,
+				"addInfo" : [
+					1,
+					1
+				],
+				"description" : "Nerve spines: 15% chance after a shot to inflict basic Slow for 2 rounds.",
+				"icon" : "swarm/abilities/native/nerveSpines.png"
+			},
+			"nerveDuration" : {
+				"type" : "CREATURE_ENCHANT_POWER",
+				"val" : 2,
+				"hidden" : true
+			}
+		},
+		"special" : true
+	}
 }

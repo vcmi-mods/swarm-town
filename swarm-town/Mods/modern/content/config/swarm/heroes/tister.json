@@ -1,60 +1,60 @@
 {
-  "tister": {
-    "class": "queen",
-    "female": true,
-    "texts": {
-      "name": "Tister",
-      "biography": "Tister restores fallen broods with rare biomass and forbidden knowledge.",
-      "specialty": {
-        "name": "Return to Brood",
-        "tooltip": "Return to Brood",
-        "description": "Once per battle, restores Swarm creatures using equal HP from another Swarm stack. Cannot exceed starting numbers; leaves the donor at least 1 HP."
-      }
-    },
-    "images": {
-      "specialtySmall": "swarm/heroAbilities/return-small.png",
-      "specialtyLarge": "swarm/heroAbilities/return-large.png",
-      "large": "swarm/heroes/tister/portrait-large.png",
-      "small": "swarm/heroes/tister/portrait-small.png"
-    },
-    "spellbook": [
-      "resurrection"
-    ],
-    "army": [
-      {
-        "creature": "zergling1",
-        "min": 10,
-        "max": 15
-      },
-      {
-        "creature": "roach1",
-        "min": 6,
-        "max": 9
-      },
-      {
-        "creature": "hydralisk1",
-        "min": 4,
-        "max": 6
-      }
-    ],
-    "skills": [
-      {
-        "skill": "wisdom",
-        "level": "basic"
-      },
-      {
-        "skill": "scholar",
-        "level": "basic"
-      }
-    ],
-    "specialty": {
-      "bonuses": {
-        "uniqueSkill": {
-          "type": "SPELL",
-          "subtype": "swHeroReturn",
-          "val": 3
-        }
-      }
-    }
-  }
+	"tister" : {
+		"class" : "queen",
+		"female" : true,
+		"texts" : {
+			"name" : "Tister",
+			"biography" : "Tister restores fallen broods with rare biomass and forbidden knowledge.",
+			"specialty" : {
+				"name" : "Return to Brood",
+				"tooltip" : "Return to Brood",
+				"description" : "Once per battle, restores Swarm creatures using equal HP from another Swarm stack. Cannot exceed starting numbers; leaves the donor at least 1 HP."
+			}
+		},
+		"images" : {
+			"specialtySmall" : "swarm/heroAbilities/return-small.png",
+			"specialtyLarge" : "swarm/heroAbilities/return-large.png",
+			"large" : "swarm/heroes/tister/portrait-large.png",
+			"small" : "swarm/heroes/tister/portrait-small.png"
+		},
+		"spellbook" : [
+			"resurrection"
+		],
+		"army" : [
+			{
+				"creature" : "zergling1",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "roach1",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "hydralisk1",
+				"min" : 4,
+				"max" : 6
+			}
+		],
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "scholar",
+				"level" : "basic"
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"uniqueSkill" : {
+					"type" : "SPELL",
+					"subtype" : "swHeroReturn",
+					"val" : 3
+				}
+			}
+		}
+	}
 }

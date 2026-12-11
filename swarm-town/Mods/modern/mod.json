@@ -1,143 +1,143 @@
 {
-  "name": "Modern 0.5",
-  "description": "Swarm Town",
-  "author": "ROFL team,Runawayq",
-  "contact": "https://forum.vcmi.eu/",
-  "version": "0.5",
-  "modType": "Town",
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "changelog": {
-    "0.5": [
-      "Adjusted the Cape of the Swarm to the folded pose of the Dragon Wing Tabard, with opposite-facing inventory and adventure map views.",
-      "Corrected the maximum health of the leading creature under Fungal and Toxic Aura, and the interaction of the two effects.",
-      "Restored the target preview callback for direct damage spells.",
-      "The Cape of the Swarm reduces melee and ranged attack damage taken by the bearer's creatures by 20%. Its protection carries over to the Heart of the Overmind.",
-      "Adjusted the classes and base gold values of the five Heart of the Overmind components against the original Heroes III artifacts."
-    ],
-    "0.4.5": [
-      "Adjusted the inventory and adventure views of all five components. The Heart of the Overmind is assembled from those components and is excluded from random artifact placement."
-    ],
-    "0.4.4": [
-      "The Eye, Carapace, Claw, Core and Mantle now combine into a separate Heart of the Overmind. Restored the selected relic designs."
-    ],
-    "0.4.3": [
-      "Redrew the five Swarm artifacts for the hero inventory, scenario bonuses and the adventure map."
-    ],
-    "0.4.2": [
-      "Rebuilt the five Swarm artifacts using organic models. The Heart of the Overmind is a living organ with an animated adventure map sprite."
-    ],
-    "0.4.1": [
-      "Updated all five Overmind artifact models, inventory and scenario bonus icons, adventure map sprites and masks."
-    ],
-    "0.4": [
-      "Updated compatibility with VCMI 1.8.",
-      "Fixed the Infested Command Center guard formation.",
-      "Necromancy artifacts no longer affect Swarm heroes.",
-      "Rebalanced Biomass to 5/10/15%; added Heart of the Overmind combination artifact."
-    ]
-  },
-  "chinese": {
-    "name": "虫群 – Modern 0.5",
-    "description": "异虫城镇",
-    "translations": [
-      "translation/swarm/chinese.json"
-    ]
-  },
-  "factions": [
-    "config/swarm/town/buildings.json",
-    "config/swarm/town/faction.json",
-    "config/swarm/town/siege.json",
-    "config/swarm/town/spells.json",
-    "config/swarm/town/structures.json",
-    "config/swarm/town/puzzle.json"
-  ],
-  "creatures": [
-    "config/swarm/creatures/kerrigan.json",
-    "config/swarm/creatures/zergling1.json",
-    "config/swarm/creatures/zergling2.json",
-    "config/swarm/creatures/roach1.json",
-    "config/swarm/creatures/ravager2.json",
-    "config/swarm/creatures/hydralisk1.json",
-    "config/swarm/creatures/hydralisk2.json",
-    "config/swarm/creatures/mutalisk1.json",
-    "config/swarm/creatures/mutalisk2.json",
-    "config/swarm/creatures/queen1.json",
-    "config/swarm/creatures/queen2.json",
-    "config/swarm/creatures/brutalisk1.json",
-    "config/swarm/creatures/hunterling2.json",
-    "config/swarm/creatures/ultralisk1.json",
-    "config/swarm/creatures/ultralisk2.json",
-    "config/swarm/warMachine/infestor.json",
-    "config/swarm/creatures/swcrAberration.json",
-    "config/swarm/creatures/swarmTurret.json",
-    "config/swarm/creatures/wiki.json"
-  ],
-  "heroClasses": [
-    "config/swarm/classes/queen.json",
-    "config/swarm/classes/overseer.json"
-  ],
-  "heroes": [
-    "config/swarm/heroes/areks.json",
-    "config/swarm/heroes/bortex.json",
-    "config/swarm/heroes/coreks.json",
-    "config/swarm/heroes/eltriks.json",
-    "config/swarm/heroes/gehs.json",
-    "config/swarm/heroes/gorn.json",
-    "config/swarm/heroes/izsha.json",
-    "config/swarm/heroes/kerrigan.json",
-    "config/swarm/heroes/krips.json",
-    "config/swarm/heroes/morex.json",
-    "config/swarm/heroes/otrin.json",
-    "config/swarm/heroes/stukov.json",
-    "config/swarm/heroes/tister.json",
-    "config/swarm/heroes/trokin.json",
-    "config/swarm/heroes/wertex.json",
-    "config/swarm/heroes/zagara.json",
-    "config/swarm/heroes/zasz.json",
-    "config/swarm/heroes/samn.json",
-    "config/swarm/heroes/biomancer.json"
-  ],
-  "objects": [
-    "config/swarm/dwellings.json"
-  ],
-  "spells": [
-    "config/swarm/spells/corrosiveBile.json",
-    "config/swarm/spells/corrosiveBile2.json",
-    "config/swarm/spells/fungal.json",
-    "config/swarm/spells/noxious.json",
-    "config/swarm/spells/swarmBroodShroud.json",
-    "config/swarm/heroUniqueSpells.json",
-    "config/swarm/spells/neurotoxin.json"
-  ],
-  "artifacts": [
-    "config/swarm/warMachine/infestorArt.json",
-    "config/swarm/necromancyArtifactLimiters.json",
-    "config/swarm/overmindArtifacts.json"
-  ],
-  "skills": [
-    "config/swarm/warMachine/artillery.json",
-    "config/swarm/skills/biomass.json"
-  ],
-  "scripts": [
-    "config/swarm/heroUniqueScripts.json",
-    "config/swarm/toxicAuraScripts.json",
-    "config/swarm/neurotoxinScripts.json",
-    "config/swarm/broodRegenerationScripts.json",
-    "config/swarm/overmindArtifactScripts.json",
-    "config/swarm/bileVisualScripts.json"
-  ],
-  "language": "english",
-  "russian": {
-    "translations": [
-      "translation/russian.json"
-    ],
-    "name": "Рой – Modern 0.5",
-    "description": "Город Рой"
-  },
-  "keepDisabled": false,
-  "conflicts": [
-    "swarm-town.legacy"
-  ]
+	"name" : "Modern 0.5",
+	"description" : "Swarm Town",
+	"author" : "ROFL team,Runawayq",
+	"contact" : "https://forum.vcmi.eu/",
+	"version" : "0.5",
+	"modType" : "Town",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"changelog" : {
+		"0.5" : [
+			"Adjusted the Cape of the Swarm to the folded pose of the Dragon Wing Tabard, with opposite-facing inventory and adventure map views.",
+			"Corrected the maximum health of the leading creature under Fungal and Toxic Aura, and the interaction of the two effects.",
+			"Restored the target preview callback for direct damage spells.",
+			"The Cape of the Swarm reduces melee and ranged attack damage taken by the bearer's creatures by 20%. Its protection carries over to the Heart of the Overmind.",
+			"Adjusted the classes and base gold values of the five Heart of the Overmind components against the original Heroes III artifacts."
+		],
+		"0.4.5" : [
+			"Adjusted the inventory and adventure views of all five components. The Heart of the Overmind is assembled from those components and is excluded from random artifact placement."
+		],
+		"0.4.4" : [
+			"The Eye, Carapace, Claw, Core and Mantle now combine into a separate Heart of the Overmind. Restored the selected relic designs."
+		],
+		"0.4.3" : [
+			"Redrew the five Swarm artifacts for the hero inventory, scenario bonuses and the adventure map."
+		],
+		"0.4.2" : [
+			"Rebuilt the five Swarm artifacts using organic models. The Heart of the Overmind is a living organ with an animated adventure map sprite."
+		],
+		"0.4.1" : [
+			"Updated all five Overmind artifact models, inventory and scenario bonus icons, adventure map sprites and masks."
+		],
+		"0.4" : [
+			"Updated compatibility with VCMI 1.8.",
+			"Fixed the Infested Command Center guard formation.",
+			"Necromancy artifacts no longer affect Swarm heroes.",
+			"Rebalanced Biomass to 5/10/15%; added Heart of the Overmind combination artifact."
+		]
+	},
+	"chinese" : {
+		"name" : "虫群 – Modern 0.5",
+		"description" : "异虫城镇",
+		"translations" : [
+			"translation/swarm/chinese.json"
+		]
+	},
+	"factions" : [
+		"config/swarm/town/buildings.json",
+		"config/swarm/town/faction.json",
+		"config/swarm/town/siege.json",
+		"config/swarm/town/spells.json",
+		"config/swarm/town/structures.json",
+		"config/swarm/town/puzzle.json"
+	],
+	"creatures" : [
+		"config/swarm/creatures/kerrigan.json",
+		"config/swarm/creatures/zergling1.json",
+		"config/swarm/creatures/zergling2.json",
+		"config/swarm/creatures/roach1.json",
+		"config/swarm/creatures/ravager2.json",
+		"config/swarm/creatures/hydralisk1.json",
+		"config/swarm/creatures/hydralisk2.json",
+		"config/swarm/creatures/mutalisk1.json",
+		"config/swarm/creatures/mutalisk2.json",
+		"config/swarm/creatures/queen1.json",
+		"config/swarm/creatures/queen2.json",
+		"config/swarm/creatures/brutalisk1.json",
+		"config/swarm/creatures/hunterling2.json",
+		"config/swarm/creatures/ultralisk1.json",
+		"config/swarm/creatures/ultralisk2.json",
+		"config/swarm/warMachine/infestor.json",
+		"config/swarm/creatures/swcrAberration.json",
+		"config/swarm/creatures/swarmTurret.json",
+		"config/swarm/creatures/wiki.json"
+	],
+	"heroClasses" : [
+		"config/swarm/classes/queen.json",
+		"config/swarm/classes/overseer.json"
+	],
+	"heroes" : [
+		"config/swarm/heroes/areks.json",
+		"config/swarm/heroes/bortex.json",
+		"config/swarm/heroes/coreks.json",
+		"config/swarm/heroes/eltriks.json",
+		"config/swarm/heroes/gehs.json",
+		"config/swarm/heroes/gorn.json",
+		"config/swarm/heroes/izsha.json",
+		"config/swarm/heroes/kerrigan.json",
+		"config/swarm/heroes/krips.json",
+		"config/swarm/heroes/morex.json",
+		"config/swarm/heroes/otrin.json",
+		"config/swarm/heroes/stukov.json",
+		"config/swarm/heroes/tister.json",
+		"config/swarm/heroes/trokin.json",
+		"config/swarm/heroes/wertex.json",
+		"config/swarm/heroes/zagara.json",
+		"config/swarm/heroes/zasz.json",
+		"config/swarm/heroes/samn.json",
+		"config/swarm/heroes/biomancer.json"
+	],
+	"objects" : [
+		"config/swarm/dwellings.json"
+	],
+	"spells" : [
+		"config/swarm/spells/corrosiveBile.json",
+		"config/swarm/spells/corrosiveBile2.json",
+		"config/swarm/spells/fungal.json",
+		"config/swarm/spells/noxious.json",
+		"config/swarm/spells/swarmBroodShroud.json",
+		"config/swarm/heroUniqueSpells.json",
+		"config/swarm/spells/neurotoxin.json"
+	],
+	"artifacts" : [
+		"config/swarm/warMachine/infestorArt.json",
+		"config/swarm/necromancyArtifactLimiters.json",
+		"config/swarm/overmindArtifacts.json"
+	],
+	"skills" : [
+		"config/swarm/warMachine/artillery.json",
+		"config/swarm/skills/biomass.json"
+	],
+	"scripts" : [
+		"config/swarm/heroUniqueScripts.json",
+		"config/swarm/toxicAuraScripts.json",
+		"config/swarm/neurotoxinScripts.json",
+		"config/swarm/broodRegenerationScripts.json",
+		"config/swarm/overmindArtifactScripts.json",
+		"config/swarm/bileVisualScripts.json"
+	],
+	"language" : "english",
+	"russian" : {
+		"translations" : [
+			"translation/russian.json"
+		],
+		"name" : "Рой – Modern 0.5",
+		"description" : "Город Рой"
+	},
+	"keepDisabled" : false,
+	"conflicts" : [
+		"swarm-town.legacy"
+	]
 }

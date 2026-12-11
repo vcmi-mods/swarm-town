@@ -1,31 +1,31 @@
 {
-  "creep": {
-    "graphics": "creep/battlefields/creep.png",
-    "bonuses": [
-      {
-        "type": "PRIMARY_SKILL",
-        "subtype": "defence",
-        "val": 1,
-        "limiters": [
-          {
-            "type": "FACTION_LIMITER",
-            "faction": "swarm-town.modern:swarm"
-          }
-        ],
-        "hidden": true
-      },
-      {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "swarm-town.modern:swLivingCreep",
-        "val": 1,
-        "limiters": [
-          {
-            "type": "FACTION_LIMITER",
-            "faction": "swarm-town.modern:swarm"
-          }
-        ],
-        "icon": "swarm/abilities/native/livingCreep.png"
-      }
-    ]
-  }
+	"creep" : {
+		"graphics" : "creep/battlefields/creep.png",
+		"bonuses" : [
+			{
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "defence",
+				"val" : 1,
+				"limiters" : [
+					{
+						"type" : "FACTION_LIMITER",
+						"faction" : "swarm-town.modern:swarm"
+					}
+				],
+				"hidden" : true
+			},
+			{
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "swarm-town.modern:swLivingCreep",
+				"val" : 1,
+				"limiters" : [
+					{
+						"type" : "FACTION_LIMITER",
+						"faction" : "swarm-town.modern:swarm"
+					}
+				],
+				"icon" : "swarm/abilities/native/livingCreep.png"
+			}
+		]
+	}
 }

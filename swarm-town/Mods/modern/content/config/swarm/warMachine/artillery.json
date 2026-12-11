@@ -1,74 +1,74 @@
 {
-  "core:artillery": {
-    "base": {
-      "effects": {
-        "swarmInfestorExtraDamageChance": {
-          "subtype": "swarm-town.modern:infestor",
-          "type": "BONUS_DAMAGE_CHANCE",
-          "valueType": "BASE_NUMBER"
-        },
-        "swarmInfestorDamagePercentage": {
-          "subtype": "swarm-town.modern:infestor",
-          "type": "BONUS_DAMAGE_PERCENTAGE",
-          "valueType": "BASE_NUMBER"
-        },
-        "swarmInfestorManualControl": {
-          "type": "MANUAL_CONTROL",
-          "subtype": "swarm-town.modern:infestor",
-          "val": 100,
-          "valueType": "BASE_NUMBER"
-        },
-        "swarmInfestorAdditionalAttack": {
-          "type": "ADDITIONAL_ATTACK",
-          "valueType": "BASE_NUMBER",
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "swarm-town.modern:infestor"
-            }
-          ]
-        }
-      }
-    },
-    "basic": {
-      "effects": {
-        "swarmInfestorExtraDamageChance": {
-          "val": 50
-        },
-        "swarmInfestorDamagePercentage": {
-          "val": 100
-        },
-        "swarmInfestorAdditionalAttack": {
-          "val": 0,
-          "hidden": true
-        }
-      }
-    },
-    "advanced": {
-      "effects": {
-        "swarmInfestorExtraDamageChance": {
-          "val": 75
-        },
-        "swarmInfestorDamagePercentage": {
-          "val": 100
-        },
-        "swarmInfestorAdditionalAttack": {
-          "val": 1
-        }
-      }
-    },
-    "expert": {
-      "effects": {
-        "swarmInfestorExtraDamageChance": {
-          "val": 100
-        },
-        "swarmInfestorDamagePercentage": {
-          "val": 100
-        },
-        "swarmInfestorAdditionalAttack": {
-          "val": 1
-        }
-      }
-    }
-  }
+	"core:artillery" : {
+		"base" : {
+			"effects" : {
+				"swarmInfestorExtraDamageChance" : {
+					"subtype" : "swarm-town.modern:infestor",
+					"type" : "BONUS_DAMAGE_CHANCE",
+					"valueType" : "BASE_NUMBER"
+				},
+				"swarmInfestorDamagePercentage" : {
+					"subtype" : "swarm-town.modern:infestor",
+					"type" : "BONUS_DAMAGE_PERCENTAGE",
+					"valueType" : "BASE_NUMBER"
+				},
+				"swarmInfestorManualControl" : {
+					"type" : "MANUAL_CONTROL",
+					"subtype" : "swarm-town.modern:infestor",
+					"val" : 100,
+					"valueType" : "BASE_NUMBER"
+				},
+				"swarmInfestorAdditionalAttack" : {
+					"type" : "ADDITIONAL_ATTACK",
+					"valueType" : "BASE_NUMBER",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "swarm-town.modern:infestor"
+						}
+					]
+				}
+			}
+		},
+		"basic" : {
+			"effects" : {
+				"swarmInfestorExtraDamageChance" : {
+					"val" : 50
+				},
+				"swarmInfestorDamagePercentage" : {
+					"val" : 100
+				},
+				"swarmInfestorAdditionalAttack" : {
+					"val" : 0,
+					"hidden" : true
+				}
+			}
+		},
+		"advanced" : {
+			"effects" : {
+				"swarmInfestorExtraDamageChance" : {
+					"val" : 75
+				},
+				"swarmInfestorDamagePercentage" : {
+					"val" : 100
+				},
+				"swarmInfestorAdditionalAttack" : {
+					"val" : 1
+				}
+			}
+		},
+		"expert" : {
+			"effects" : {
+				"swarmInfestorExtraDamageChance" : {
+					"val" : 100
+				},
+				"swarmInfestorDamagePercentage" : {
+					"val" : 100
+				},
+				"swarmInfestorAdditionalAttack" : {
+					"val" : 1
+				}
+			}
+		}
+	}
 }

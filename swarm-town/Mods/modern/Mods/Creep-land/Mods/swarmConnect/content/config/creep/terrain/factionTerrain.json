@@ -1,5 +1,7 @@
 {
-  "swarm-town.modern:swarm": {
-    "nativeTerrain": ["creep"]
-  }
+	"swarm-town.modern:swarm" : {
+		"nativeTerrain" : [
+			"creep"
+		]
+	}
 }

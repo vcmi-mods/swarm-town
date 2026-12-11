@@ -1,579 +1,579 @@
 {
-  "images": [
-    {
-      "group": 2,
-      "frame": 0,
-      "file": "infsta03.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 2,
-      "frame": 1,
-      "file": "infsta03.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 2,
-      "frame": 2,
-      "file": "infsta03.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 2,
-      "frame": 3,
-      "file": "infsta03.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 2,
-      "frame": 4,
-      "file": "infsta03.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 2,
-      "frame": 5,
-      "file": "infsta04.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 2,
-      "frame": 6,
-      "file": "infsta05.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 2,
-      "frame": 7,
-      "file": "infsta06.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 2,
-      "frame": 8,
-      "file": "infsta06.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 2,
-      "frame": 9,
-      "file": "infsta05.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 2,
-      "frame": 10,
-      "file": "infsta04.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 2,
-      "frame": 11,
-      "file": "infsta03.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 2,
-      "frame": 12,
-      "file": "infsta03.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 2,
-      "frame": 13,
-      "file": "infsta03.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 2,
-      "frame": 14,
-      "file": "infsta03.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 2,
-      "frame": 15,
-      "file": "infsta03.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 3,
-      "frame": 0,
-      "file": "infhit11.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 3,
-      "frame": 1,
-      "file": "infhit10.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 3,
-      "frame": 2,
-      "file": "infhit09.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 3,
-      "frame": 3,
-      "file": "infhit08.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 3,
-      "frame": 4,
-      "file": "infhit07.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 3,
-      "frame": 5,
-      "file": "infhit08.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 3,
-      "frame": 6,
-      "file": "infhit09.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 3,
-      "frame": 7,
-      "file": "infhit10.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 3,
-      "frame": 8,
-      "file": "infhit11.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 4,
-      "frame": 0,
-      "file": "infhit11.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 4,
-      "frame": 1,
-      "file": "infhit10.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 4,
-      "frame": 2,
-      "file": "infhit09.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 4,
-      "frame": 3,
-      "file": "infhit08.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 4,
-      "frame": 4,
-      "file": "infhit07.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 4,
-      "frame": 5,
-      "file": "infhit08.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 4,
-      "frame": 6,
-      "file": "infhit09.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 4,
-      "frame": 7,
-      "file": "infhit10.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 4,
-      "frame": 8,
-      "file": "infhit11.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 5,
-      "frame": 0,
-      "file": "infdth16.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 5,
-      "frame": 1,
-      "file": "infdth17.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 5,
-      "frame": 2,
-      "file": "infdth18.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 5,
-      "frame": 3,
-      "file": "infdth19.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 5,
-      "frame": 4,
-      "file": "infdth20.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 5,
-      "frame": 5,
-      "file": "infdth21.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 5,
-      "frame": 6,
-      "file": "infdth22.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 5,
-      "frame": 7,
-      "file": "infdth23.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 5,
-      "frame": 8,
-      "file": "infdth24.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 5,
-      "frame": 9,
-      "file": "infdth25.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 5,
-      "frame": 10,
-      "file": "infdth26.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 5,
-      "frame": 11,
-      "file": "infdth40.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 14,
-      "frame": 0,
-      "file": "infspel03.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 14,
-      "frame": 1,
-      "file": "infspel04.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 14,
-      "frame": 2,
-      "file": "infspel05.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 14,
-      "frame": 3,
-      "file": "infspel06.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 14,
-      "frame": 4,
-      "file": "infspel07.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 14,
-      "frame": 5,
-      "file": "infspel08.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 14,
-      "frame": 6,
-      "file": "infspel09.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 14,
-      "frame": 7,
-      "file": "infspel10.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 14,
-      "frame": 8,
-      "file": "infspel11.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 14,
-      "frame": 9,
-      "file": "infspel13.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 14,
-      "frame": 10,
-      "file": "infspel15.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 14,
-      "frame": 11,
-      "file": "infspel17.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 15,
-      "frame": 0,
-      "file": "infspel03.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 15,
-      "frame": 1,
-      "file": "infspel04.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 15,
-      "frame": 2,
-      "file": "infspel05.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 15,
-      "frame": 3,
-      "file": "infspel06.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 15,
-      "frame": 4,
-      "file": "infspel07.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 15,
-      "frame": 5,
-      "file": "infspel08.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 15,
-      "frame": 6,
-      "file": "infspel09.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 15,
-      "frame": 7,
-      "file": "infspel10.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 15,
-      "frame": 8,
-      "file": "infspel11.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 15,
-      "frame": 9,
-      "file": "infspel13.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 15,
-      "frame": 10,
-      "file": "infspel15.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 15,
-      "frame": 11,
-      "file": "infspel17.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 16,
-      "frame": 0,
-      "file": "infspel03.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 16,
-      "frame": 1,
-      "file": "infspel04.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 16,
-      "frame": 2,
-      "file": "infspel05.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 16,
-      "frame": 3,
-      "file": "infspel06.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 16,
-      "frame": 4,
-      "file": "infspel07.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 16,
-      "frame": 5,
-      "file": "infspel08.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 16,
-      "frame": 6,
-      "file": "infspel09.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 16,
-      "frame": 7,
-      "file": "infspel10.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 16,
-      "frame": 8,
-      "file": "infspel11.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 16,
-      "frame": 9,
-      "file": "infspel13.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 16,
-      "frame": 10,
-      "file": "infspel15.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    },
-    {
-      "group": 16,
-      "frame": 11,
-      "file": "infspel17.png",
-      "generateShadow": 1,
-      "generateOverlay": 1
-    }
-  ],
-  "basepath": "swarm/battle/infestor/"
+	"images" : [
+		{
+			"group" : 2,
+			"frame" : 0,
+			"file" : "infsta03.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 1,
+			"file" : "infsta03.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 2,
+			"file" : "infsta03.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 3,
+			"file" : "infsta03.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 4,
+			"file" : "infsta03.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 5,
+			"file" : "infsta04.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 6,
+			"file" : "infsta05.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 7,
+			"file" : "infsta06.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 8,
+			"file" : "infsta06.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 9,
+			"file" : "infsta05.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 10,
+			"file" : "infsta04.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 11,
+			"file" : "infsta03.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 12,
+			"file" : "infsta03.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 13,
+			"file" : "infsta03.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 14,
+			"file" : "infsta03.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 15,
+			"file" : "infsta03.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 3,
+			"frame" : 0,
+			"file" : "infhit11.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 3,
+			"frame" : 1,
+			"file" : "infhit10.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 3,
+			"frame" : 2,
+			"file" : "infhit09.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 3,
+			"frame" : 3,
+			"file" : "infhit08.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 3,
+			"frame" : 4,
+			"file" : "infhit07.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 3,
+			"frame" : 5,
+			"file" : "infhit08.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 3,
+			"frame" : 6,
+			"file" : "infhit09.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 3,
+			"frame" : 7,
+			"file" : "infhit10.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 3,
+			"frame" : 8,
+			"file" : "infhit11.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 4,
+			"frame" : 0,
+			"file" : "infhit11.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 4,
+			"frame" : 1,
+			"file" : "infhit10.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 4,
+			"frame" : 2,
+			"file" : "infhit09.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 4,
+			"frame" : 3,
+			"file" : "infhit08.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 4,
+			"frame" : 4,
+			"file" : "infhit07.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 4,
+			"frame" : 5,
+			"file" : "infhit08.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 4,
+			"frame" : 6,
+			"file" : "infhit09.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 4,
+			"frame" : 7,
+			"file" : "infhit10.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 4,
+			"frame" : 8,
+			"file" : "infhit11.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 5,
+			"frame" : 0,
+			"file" : "infdth16.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 5,
+			"frame" : 1,
+			"file" : "infdth17.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 5,
+			"frame" : 2,
+			"file" : "infdth18.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 5,
+			"frame" : 3,
+			"file" : "infdth19.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 5,
+			"frame" : 4,
+			"file" : "infdth20.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 5,
+			"frame" : 5,
+			"file" : "infdth21.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 5,
+			"frame" : 6,
+			"file" : "infdth22.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 5,
+			"frame" : 7,
+			"file" : "infdth23.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 5,
+			"frame" : 8,
+			"file" : "infdth24.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 5,
+			"frame" : 9,
+			"file" : "infdth25.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 5,
+			"frame" : 10,
+			"file" : "infdth26.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 5,
+			"frame" : 11,
+			"file" : "infdth40.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 0,
+			"file" : "infspel03.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 1,
+			"file" : "infspel04.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 2,
+			"file" : "infspel05.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 3,
+			"file" : "infspel06.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 4,
+			"file" : "infspel07.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 5,
+			"file" : "infspel08.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 6,
+			"file" : "infspel09.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 7,
+			"file" : "infspel10.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 8,
+			"file" : "infspel11.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 9,
+			"file" : "infspel13.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 10,
+			"file" : "infspel15.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 11,
+			"file" : "infspel17.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 0,
+			"file" : "infspel03.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 1,
+			"file" : "infspel04.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 2,
+			"file" : "infspel05.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 3,
+			"file" : "infspel06.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 4,
+			"file" : "infspel07.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 5,
+			"file" : "infspel08.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 6,
+			"file" : "infspel09.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 7,
+			"file" : "infspel10.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 8,
+			"file" : "infspel11.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 9,
+			"file" : "infspel13.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 10,
+			"file" : "infspel15.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 11,
+			"file" : "infspel17.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 0,
+			"file" : "infspel03.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 1,
+			"file" : "infspel04.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 2,
+			"file" : "infspel05.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 3,
+			"file" : "infspel06.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 4,
+			"file" : "infspel07.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 5,
+			"file" : "infspel08.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 6,
+			"file" : "infspel09.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 7,
+			"file" : "infspel10.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 8,
+			"file" : "infspel11.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 9,
+			"file" : "infspel13.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 10,
+			"file" : "infspel15.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 11,
+			"file" : "infspel17.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		}
+	],
+	"basepath" : "swarm/battle/infestor/"
 }

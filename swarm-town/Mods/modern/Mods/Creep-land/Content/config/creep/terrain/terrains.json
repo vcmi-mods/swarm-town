@@ -1,35 +1,35 @@
 {
-  "creep": {
-    "text": "Creep",
-    "moveCost": 175,
-    "minimapUnblocked": [
-      68,
-      52,
-      64
-    ],
-    "minimapBlocked": [
-      134,
-      102,
-      126
-    ],
-    "music": [
-      "swarm/creep-organic.ogg"
-    ],
-    "tiles": "creep/terrain/creep",
-    "type": [],
-    "shortIdentifier": "Cr",
-    "terrainViewPatterns": "normal",
-    "river": "swcrCreepRiver",
-    "rockTerrain": "rock",
-    "battleFields": [
-      "creep"
-    ],
-    "horseSound": "horse04",
-    "horseSoundPenalty": "horse24",
-    "allowedLayers": [
-      "surface",
-      "underground"
-    ],
-    "grailRumor": "on the creep covering"
-  }
+	"creep" : {
+		"text" : "Creep",
+		"moveCost" : 175,
+		"minimapUnblocked" : [
+			68,
+			52,
+			64
+		],
+		"minimapBlocked" : [
+			134,
+			102,
+			126
+		],
+		"music" : [
+			"swarm/creep-organic.ogg"
+		],
+		"tiles" : "creep/terrain/creep",
+		"type" : [],
+		"shortIdentifier" : "Cr",
+		"terrainViewPatterns" : "normal",
+		"river" : "swcrCreepRiver",
+		"rockTerrain" : "rock",
+		"battleFields" : [
+			"creep"
+		],
+		"horseSound" : "horse04",
+		"horseSoundPenalty" : "horse24",
+		"allowedLayers" : [
+			"surface",
+			"underground"
+		],
+		"grailRumor" : "on the creep covering"
+	}
 }

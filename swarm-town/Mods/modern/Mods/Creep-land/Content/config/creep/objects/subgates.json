@@ -1,26 +1,26 @@
 {
-  "core:subterraneanGate": {
-    "types": {
-      "object": {
-        "templates": {
-          "CreepCave": {
-            "animation": "creep/objects/gates/CreepCave",
-            "visitableFrom": [
-              "---",
-              "+++",
-              "+++"
-            ],
-            "mask": [
-              "VVB",
-              "BBB",
-              "BBA"
-            ],
-            "allowedTerrains": [
-              "creep"
-            ]
-          }
-        }
-      }
-    }
-  }
+	"core:subterraneanGate" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"CreepCave" : {
+						"animation" : "creep/objects/gates/CreepCave",
+						"visitableFrom" : [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask" : [
+							"VVB",
+							"BBB",
+							"BBA"
+						],
+						"allowedTerrains" : [
+							"creep"
+						]
+					}
+				}
+			}
+		}
+	}
 }

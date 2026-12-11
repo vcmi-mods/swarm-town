@@ -1,161 +1,161 @@
 {
-  "ultralisk2": {
-    "name": {
-      "plural": "Noxious Ultralisks",
-      "singular": "Noxious Ultralisk"
-    },
-    "advMapAmount": {
-      "max": 10,
-      "min": 4
-    },
-    "faction": "swarm",
-    "aiValue": 2400,
-    "attack": 17,
-    "cost": {
-      "gold": 1300
-    },
-    "damage": {
-      "max": 27,
-      "min": 20
-    },
-    "defense": 15,
-    "fightValue": 2020,
-    "graphics": {
-      "animation": "swarm/battle/ultralisk2",
-      "animationTime": {
-        "attack": 1,
-        "idle": 10,
-        "walk": 1
-      },
-      "map": "swarm/map/ultralisk2map",
-      "iconSmall": "swarm/iconsSmall/ultralisk2s.png",
-      "iconLarge": "swarm/iconsBig/ultralisk2l.png",
-      "timeBetweenFidgets": 1
-    },
-    "doubleWide": true,
-    "growth": 2,
-    "hitPoints": 100,
-    "level": 6,
-    "sound": {
-      "attack": "swarm/ultralisk_attack.wav",
-      "defend": "swarm/ultralisk_defend.wav",
-      "killed": "swarm/ultralisk_killed.wav",
-      "move": "swarm/ultralisk_move.wav",
-      "wince": "swarm/ultralisk_wince.wav"
-    },
-    "speed": 9,
-    "abilities": {
-      "bindImmunity": {
-        "type": "SPELL_IMMUNITY",
-        "subtype": "core:bind",
-        "icon": "swarm/abilities/native/bindImmunity.png"
-      },
-      "titanPlates": {
-        "type": "GENERAL_DAMAGE_REDUCTION",
-        "subtype": "damageTypeMelee",
-        "val": 15,
-        "description": "Titan plates: reduces melee attack damage by 15%.",
-        "icon": "swarm/abilities/native/titanPlates.png"
-      },
-      "toxicAura": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "swarm-town.modern:swToxicAura",
-        "val": 5,
-        "icon": "swarm/abilities/toxicAura-bonus.png",
-        "description": "Toxic Aura: adjacent living enemies lose 5% max HP for 3 rounds. Does not stack.",
-        "stacking": "swarmCreatures.toxicAura"
-      }
-    },
-    "stackExperience": [
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "attack"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5
-        ]
-      },
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "defence"
-        },
-        "values": [
-          0,
-          0,
-          1,
-          1,
-          2,
-          2,
-          2,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          2,
-          4,
-          6,
-          8,
-          10,
-          12,
-          14,
-          16,
-          18,
-          20
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMin"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMax"
-        },
-        "values": [
-          0,
-          0,
-          1,
-          1,
-          1,
-          2,
-          2,
-          2,
-          2,
-          3
-        ]
-      }
-    ]
-  }
+	"ultralisk2" : {
+		"name" : {
+			"plural" : "Noxious Ultralisks",
+			"singular" : "Noxious Ultralisk"
+		},
+		"advMapAmount" : {
+			"max" : 10,
+			"min" : 4
+		},
+		"faction" : "swarm",
+		"aiValue" : 2400,
+		"attack" : 17,
+		"cost" : {
+			"gold" : 1300
+		},
+		"damage" : {
+			"max" : 27,
+			"min" : 20
+		},
+		"defense" : 15,
+		"fightValue" : 2020,
+		"graphics" : {
+			"animation" : "swarm/battle/ultralisk2",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"map" : "swarm/map/ultralisk2map",
+			"iconSmall" : "swarm/iconsSmall/ultralisk2s.png",
+			"iconLarge" : "swarm/iconsBig/ultralisk2l.png",
+			"timeBetweenFidgets" : 1
+		},
+		"doubleWide" : true,
+		"growth" : 2,
+		"hitPoints" : 100,
+		"level" : 6,
+		"sound" : {
+			"attack" : "swarm/ultralisk_attack.wav",
+			"defend" : "swarm/ultralisk_defend.wav",
+			"killed" : "swarm/ultralisk_killed.wav",
+			"move" : "swarm/ultralisk_move.wav",
+			"wince" : "swarm/ultralisk_wince.wav"
+		},
+		"speed" : 9,
+		"abilities" : {
+			"bindImmunity" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:bind",
+				"icon" : "swarm/abilities/native/bindImmunity.png"
+			},
+			"titanPlates" : {
+				"type" : "GENERAL_DAMAGE_REDUCTION",
+				"subtype" : "damageTypeMelee",
+				"val" : 15,
+				"description" : "Titan plates: reduces melee attack damage by 15%.",
+				"icon" : "swarm/abilities/native/titanPlates.png"
+			},
+			"toxicAura" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "swarm-town.modern:swToxicAura",
+				"val" : 5,
+				"icon" : "swarm/abilities/toxicAura-bonus.png",
+				"description" : "Toxic Aura: adjacent living enemies lose 5% max HP for 3 rounds. Does not stack.",
+				"stacking" : "swarmCreatures.toxicAura"
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			}
+		]
+	}
 }

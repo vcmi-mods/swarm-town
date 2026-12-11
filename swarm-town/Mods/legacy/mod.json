@@ -1,99 +1,99 @@
 {
-  "name": "Legacy 0.22",
-  "description": "Zerg Town based on Blizzard's Starcraft game.",
-  "author": "Runawayq, acidchalk, zeryss. Assets by Blizzard Entertainment.",
-  "contact": "http://forum.vcmi.eu/index.php",
-  "version": "0.22",
-  "modType": "Town",
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "changelog": {
-    "0.22": [
-      "VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST, INDEPENDENT_MIN -> AT_MOST."
-    ],
-    "0.21": [
-      "Updated to vcmi-1.8 format"
-    ],
-    "0.20": [
-      "Added native terrain"
-    ],
-    "0.13": [
-      "Line-up refreshing by Runawayq"
-    ],
-    "0.12": [
-      "Updated to vcmi-1.7 format"
-    ],
-    "0.11": [
-      "Updated to vcmi-1.4 format"
-    ],
-    "0.10": [
-      "Initial release"
-    ]
-  },
-  "chinese": {
-    "name": "虫群 – Legacy 0.22",
-    "description": "异虫城镇",
-    "translations": [
-      "translation/swarm/chinese.json"
-    ]
-  },
-  "factions": [
-    "config/swarm/town/buildings.json",
-    "config/swarm/town/faction.json",
-    "config/swarm/town/siege.json",
-    "config/swarm/town/spells.json",
-    "config/swarm/town/structures.json",
-    "config/swarm/town/puzzle.json"
-  ],
-  "creatures": [
-    "config/swarm/creatures/zergling1.json",
-    "config/swarm/creatures/zergling2.json",
-    "config/swarm/creatures/roach1.json",
-    "config/swarm/creatures/ravager2.json",
-    "config/swarm/creatures/hydralisk1.json",
-    "config/swarm/creatures/hydralisk2.json",
-    "config/swarm/creatures/mutalisk1.json",
-    "config/swarm/creatures/mutalisk2.json",
-    "config/swarm/creatures/queen1.json",
-    "config/swarm/creatures/queen2.json",
-    "config/swarm/creatures/brutalisk1.json",
-    "config/swarm/creatures/hunterling2.json",
-    "config/swarm/creatures/kerrigan1.json",
-    "config/swarm/creatures/wiki.json"
-  ],
-  "heroClasses": [
-    "config/swarm/classes/queen.json",
-    "config/swarm/classes/overseer.json"
-  ],
-  "heroes": [
-    "config/swarm/heroes/areks.json",
-    "config/swarm/heroes/bortex.json",
-    "config/swarm/heroes/coreks.json",
-    "config/swarm/heroes/eltriks.json",
-    "config/swarm/heroes/gehs.json",
-    "config/swarm/heroes/gorn.json",
-    "config/swarm/heroes/izsha.json",
-    "config/swarm/heroes/kerrigan.json",
-    "config/swarm/heroes/krips.json",
-    "config/swarm/heroes/morex.json",
-    "config/swarm/heroes/otrin.json",
-    "config/swarm/heroes/stukov.json",
-    "config/swarm/heroes/tister.json",
-    "config/swarm/heroes/trokin.json",
-    "config/swarm/heroes/wertex.json",
-    "config/swarm/heroes/zagara.json",
-    "config/swarm/heroes/zasz.json"
-  ],
-  "objects": [
-    "config/swarm/dwellings.json"
-  ],
-  "spells": [
-    "config/swarm/spells/corrosiveBile.json",
-    "config/swarm/spells/corrosiveBile2.json"
-  ],
-  "keepDisabled": true,
-  "conflicts": [
-    "swarm-town.modern"
-  ]
+	"name" : "Legacy 0.22",
+	"description" : "Zerg Town based on Blizzard's Starcraft game.",
+	"author" : "Runawayq, acidchalk, zeryss. Assets by Blizzard Entertainment.",
+	"contact" : "http://forum.vcmi.eu/index.php",
+	"version" : "0.22",
+	"modType" : "Town",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"changelog" : {
+		"0.22" : [
+			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST, INDEPENDENT_MIN -> AT_MOST."
+		],
+		"0.21" : [
+			"Updated to vcmi-1.8 format"
+		],
+		"0.20" : [
+			"Added native terrain"
+		],
+		"0.13" : [
+			"Line-up refreshing by Runawayq"
+		],
+		"0.12" : [
+			"Updated to vcmi-1.7 format"
+		],
+		"0.11" : [
+			"Updated to vcmi-1.4 format"
+		],
+		"0.10" : [
+			"Initial release"
+		]
+	},
+	"chinese" : {
+		"name" : "虫群 – Legacy 0.22",
+		"description" : "异虫城镇",
+		"translations" : [
+			"translation/swarm/chinese.json"
+		]
+	},
+	"factions" : [
+		"config/swarm/town/buildings.json",
+		"config/swarm/town/faction.json",
+		"config/swarm/town/siege.json",
+		"config/swarm/town/spells.json",
+		"config/swarm/town/structures.json",
+		"config/swarm/town/puzzle.json"
+	],
+	"creatures" : [
+		"config/swarm/creatures/zergling1.json",
+		"config/swarm/creatures/zergling2.json",
+		"config/swarm/creatures/roach1.json",
+		"config/swarm/creatures/ravager2.json",
+		"config/swarm/creatures/hydralisk1.json",
+		"config/swarm/creatures/hydralisk2.json",
+		"config/swarm/creatures/mutalisk1.json",
+		"config/swarm/creatures/mutalisk2.json",
+		"config/swarm/creatures/queen1.json",
+		"config/swarm/creatures/queen2.json",
+		"config/swarm/creatures/brutalisk1.json",
+		"config/swarm/creatures/hunterling2.json",
+		"config/swarm/creatures/kerrigan1.json",
+		"config/swarm/creatures/wiki.json"
+	],
+	"heroClasses" : [
+		"config/swarm/classes/queen.json",
+		"config/swarm/classes/overseer.json"
+	],
+	"heroes" : [
+		"config/swarm/heroes/areks.json",
+		"config/swarm/heroes/bortex.json",
+		"config/swarm/heroes/coreks.json",
+		"config/swarm/heroes/eltriks.json",
+		"config/swarm/heroes/gehs.json",
+		"config/swarm/heroes/gorn.json",
+		"config/swarm/heroes/izsha.json",
+		"config/swarm/heroes/kerrigan.json",
+		"config/swarm/heroes/krips.json",
+		"config/swarm/heroes/morex.json",
+		"config/swarm/heroes/otrin.json",
+		"config/swarm/heroes/stukov.json",
+		"config/swarm/heroes/tister.json",
+		"config/swarm/heroes/trokin.json",
+		"config/swarm/heroes/wertex.json",
+		"config/swarm/heroes/zagara.json",
+		"config/swarm/heroes/zasz.json"
+	],
+	"objects" : [
+		"config/swarm/dwellings.json"
+	],
+	"spells" : [
+		"config/swarm/spells/corrosiveBile.json",
+		"config/swarm/spells/corrosiveBile2.json"
+	],
+	"keepDisabled" : true,
+	"conflicts" : [
+		"swarm-town.modern"
+	]
 }

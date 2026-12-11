@@ -1,149 +1,149 @@
 {
-  "core:creatureGeneratorCommon": {
-    "types": {
-      "swSpawningPool": {
-        "name": "Spawning Pool",
-        "creatures": [
-          [
-            "zergling1"
-          ]
-        ],
-        "templates": {
-          "default": {
-            "animation": "swarm/adventure-map/dwellings-1",
-            "mask": [
-              "VVV",
-              "BBB",
-              "BBA"
-            ]
-          }
-        },
-        "kingdomOverviewImage": "swarm/adventure-map/flagports/swarmDW1.def",
-        "bannedForRandomDwelling": true
-      },
-      "swSporeColony": {
-        "name": "Roach Warren",
-        "creatures": [
-          [
-            "roach1"
-          ]
-        ],
-        "templates": {
-          "default": {
-            "animation": "swarm/adventure-map/dwellings-2",
-            "mask": [
-              "VVV",
-              "VBB",
-              "BBA"
-            ]
-          }
-        },
-        "kingdomOverviewImage": "swarm/adventure-map/flagports/swarmDW2.def",
-        "bannedForRandomDwelling": true
-      },
-      "swHydraliskDen": {
-        "name": "Hydralisk Den",
-        "creatures": [
-          [
-            "hydralisk1"
-          ]
-        ],
-        "templates": {
-          "default": {
-            "animation": "swarm/adventure-map/dwellings-3",
-            "mask": [
-              "VVV",
-              "VBB",
-              "BBA"
-            ]
-          }
-        },
-        "kingdomOverviewImage": "swarm/adventure-map/flagports/swarmDW3.def",
-        "bannedForRandomDwelling": true
-      },
-      "swEvolutionChamber": {
-        "name": "Spire",
-        "creatures": [
-          [
-            "mutalisk1"
-          ]
-        ],
-        "templates": {
-          "default": {
-            "animation": "swarm/adventure-map/dwellings-4",
-            "mask": [
-              "VVV",
-              "VBB",
-              "BBA"
-            ]
-          }
-        },
-        "kingdomOverviewImage": "swarm/adventure-map/flagports/swarmDW4.def",
-        "bannedForRandomDwelling": true
-      },
-      "swQueensLair": {
-        "name": "Queens Lair",
-        "creatures": [
-          [
-            "queen1"
-          ]
-        ],
-        "guards": true,
-        "templates": {
-          "default": {
-            "animation": "swarm/adventure-map/dwellings-5",
-            "mask": [
-              "VVV",
-              "VBB",
-              "BAB"
-            ]
-          }
-        },
-        "kingdomOverviewImage": "swarm/adventure-map/flagports/swarmDW5.def",
-        "bannedForRandomDwelling": true
-      },
-      "swUltraliskCavern": {
-        "name": "Ultralisk Cavern",
-        "creatures": [
-          [
-            "ultralisk1"
-          ]
-        ],
-        "guards": true,
-        "templates": {
-          "default": {
-            "animation": "swarm/adventure-map/dwellings-6.def",
-            "mask": [
-              "VVV",
-              "BBB",
-              "BAB"
-            ]
-          }
-        },
-        "kingdomOverviewImage": "swarm/adventure-map/flagports/swarmDW6.def",
-        "bannedForRandomDwelling": true
-      },
-      "swDefilerMound": {
-        "name": "Brutalisk Mound",
-        "creatures": [
-          [
-            "brutalisk1"
-          ]
-        ],
-        "guards": true,
-        "templates": {
-          "default": {
-            "animation": "swarm/adventure-map/dwellings-7",
-            "mask": [
-              "VVV",
-              "BBB",
-              "BBA"
-            ]
-          }
-        },
-        "kingdomOverviewImage": "swarm/adventure-map/flagports/swarmDW7.def",
-        "bannedForRandomDwelling": true
-      }
-    }
-  }
+	"core:creatureGeneratorCommon" : {
+		"types" : {
+			"swSpawningPool" : {
+				"name" : "Spawning Pool",
+				"creatures" : [
+					[
+						"zergling1"
+					]
+				],
+				"templates" : {
+					"default" : {
+						"animation" : "swarm/adventure-map/dwellings-1",
+						"mask" : [
+							"VVV",
+							"BBB",
+							"BBA"
+						]
+					}
+				},
+				"kingdomOverviewImage" : "swarm/adventure-map/flagports/swarmDW1.def",
+				"bannedForRandomDwelling" : true
+			},
+			"swSporeColony" : {
+				"name" : "Roach Warren",
+				"creatures" : [
+					[
+						"roach1"
+					]
+				],
+				"templates" : {
+					"default" : {
+						"animation" : "swarm/adventure-map/dwellings-2",
+						"mask" : [
+							"VVV",
+							"VBB",
+							"BBA"
+						]
+					}
+				},
+				"kingdomOverviewImage" : "swarm/adventure-map/flagports/swarmDW2.def",
+				"bannedForRandomDwelling" : true
+			},
+			"swHydraliskDen" : {
+				"name" : "Hydralisk Den",
+				"creatures" : [
+					[
+						"hydralisk1"
+					]
+				],
+				"templates" : {
+					"default" : {
+						"animation" : "swarm/adventure-map/dwellings-3",
+						"mask" : [
+							"VVV",
+							"VBB",
+							"BBA"
+						]
+					}
+				},
+				"kingdomOverviewImage" : "swarm/adventure-map/flagports/swarmDW3.def",
+				"bannedForRandomDwelling" : true
+			},
+			"swEvolutionChamber" : {
+				"name" : "Spire",
+				"creatures" : [
+					[
+						"mutalisk1"
+					]
+				],
+				"templates" : {
+					"default" : {
+						"animation" : "swarm/adventure-map/dwellings-4",
+						"mask" : [
+							"VVV",
+							"VBB",
+							"BBA"
+						]
+					}
+				},
+				"kingdomOverviewImage" : "swarm/adventure-map/flagports/swarmDW4.def",
+				"bannedForRandomDwelling" : true
+			},
+			"swQueensLair" : {
+				"name" : "Queens Lair",
+				"creatures" : [
+					[
+						"queen1"
+					]
+				],
+				"guards" : true,
+				"templates" : {
+					"default" : {
+						"animation" : "swarm/adventure-map/dwellings-5",
+						"mask" : [
+							"VVV",
+							"VBB",
+							"BAB"
+						]
+					}
+				},
+				"kingdomOverviewImage" : "swarm/adventure-map/flagports/swarmDW5.def",
+				"bannedForRandomDwelling" : true
+			},
+			"swUltraliskCavern" : {
+				"name" : "Ultralisk Cavern",
+				"creatures" : [
+					[
+						"ultralisk1"
+					]
+				],
+				"guards" : true,
+				"templates" : {
+					"default" : {
+						"animation" : "swarm/adventure-map/dwellings-6.def",
+						"mask" : [
+							"VVV",
+							"BBB",
+							"BAB"
+						]
+					}
+				},
+				"kingdomOverviewImage" : "swarm/adventure-map/flagports/swarmDW6.def",
+				"bannedForRandomDwelling" : true
+			},
+			"swDefilerMound" : {
+				"name" : "Brutalisk Mound",
+				"creatures" : [
+					[
+						"brutalisk1"
+					]
+				],
+				"guards" : true,
+				"templates" : {
+					"default" : {
+						"animation" : "swarm/adventure-map/dwellings-7",
+						"mask" : [
+							"VVV",
+							"BBB",
+							"BBA"
+						]
+					}
+				},
+				"kingdomOverviewImage" : "swarm/adventure-map/flagports/swarmDW7.def",
+				"bannedForRandomDwelling" : true
+			}
+		}
+	}
 }

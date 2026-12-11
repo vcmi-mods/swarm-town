@@ -1,81 +1,81 @@
 {
-  "core:amuletOfTheUndertaker": {
-    "bonuses": {
-      "necromancy": {
-        "limiters": [
-          "noneOf",
-          {
-            "type": "FACTION_LIMITER",
-            "faction": "swarm-town.modern:swarm"
-          }
-        ]
-      }
-    }
-  },
-  "core:vampiresCowl": {
-    "bonuses": {
-      "necromancy": {
-        "limiters": [
-          "noneOf",
-          {
-            "type": "FACTION_LIMITER",
-            "faction": "swarm-town.modern:swarm"
-          }
-        ]
-      }
-    }
-  },
-  "core:deadMansBoots": {
-    "bonuses": {
-      "necromancy": {
-        "limiters": [
-          "noneOf",
-          {
-            "type": "FACTION_LIMITER",
-            "faction": "swarm-town.modern:swarm"
-          }
-        ]
-      }
-    }
-  },
-  "core:cloakOfTheUndeadKing": {
-    "bonuses": {
-      "skeleton": {
-        "limiters": [
-          "noneOf",
-          {
-            "type": "FACTION_LIMITER",
-            "faction": "swarm-town.modern:swarm"
-          }
-        ]
-      },
-      "walkingDead": {
-        "limiters": [
-          "noneOf",
-          {
-            "type": "FACTION_LIMITER",
-            "faction": "swarm-town.modern:swarm"
-          }
-        ]
-      },
-      "wight": {
-        "limiters": [
-          "noneOf",
-          {
-            "type": "FACTION_LIMITER",
-            "faction": "swarm-town.modern:swarm"
-          }
-        ]
-      },
-      "lich": {
-        "limiters": [
-          "noneOf",
-          {
-            "type": "FACTION_LIMITER",
-            "faction": "swarm-town.modern:swarm"
-          }
-        ]
-      }
-    }
-  }
+	"core:amuletOfTheUndertaker" : {
+		"bonuses" : {
+			"necromancy" : {
+				"limiters" : [
+					"noneOf",
+					{
+						"type" : "FACTION_LIMITER",
+						"faction" : "swarm-town.modern:swarm"
+					}
+				]
+			}
+		}
+	},
+	"core:vampiresCowl" : {
+		"bonuses" : {
+			"necromancy" : {
+				"limiters" : [
+					"noneOf",
+					{
+						"type" : "FACTION_LIMITER",
+						"faction" : "swarm-town.modern:swarm"
+					}
+				]
+			}
+		}
+	},
+	"core:deadMansBoots" : {
+		"bonuses" : {
+			"necromancy" : {
+				"limiters" : [
+					"noneOf",
+					{
+						"type" : "FACTION_LIMITER",
+						"faction" : "swarm-town.modern:swarm"
+					}
+				]
+			}
+		}
+	},
+	"core:cloakOfTheUndeadKing" : {
+		"bonuses" : {
+			"skeleton" : {
+				"limiters" : [
+					"noneOf",
+					{
+						"type" : "FACTION_LIMITER",
+						"faction" : "swarm-town.modern:swarm"
+					}
+				]
+			},
+			"walkingDead" : {
+				"limiters" : [
+					"noneOf",
+					{
+						"type" : "FACTION_LIMITER",
+						"faction" : "swarm-town.modern:swarm"
+					}
+				]
+			},
+			"wight" : {
+				"limiters" : [
+					"noneOf",
+					{
+						"type" : "FACTION_LIMITER",
+						"faction" : "swarm-town.modern:swarm"
+					}
+				]
+			},
+			"lich" : {
+				"limiters" : [
+					"noneOf",
+					{
+						"type" : "FACTION_LIMITER",
+						"faction" : "swarm-town.modern:swarm"
+					}
+				]
+			}
+		}
+	}
 }

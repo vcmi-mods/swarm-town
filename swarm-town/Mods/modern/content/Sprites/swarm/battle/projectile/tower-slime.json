@@ -1,50 +1,50 @@
 {
-  "basepath": "swarm/battle/projectile/fungal-projectile/",
-  "images": [
-    {
-      "group": 0,
-      "frame": 0,
-      "file": "funproc00.png"
-    },
-    {
-      "group": 0,
-      "frame": 1,
-      "file": "funproc00.png"
-    },
-    {
-      "group": 0,
-      "frame": 2,
-      "file": "funproc00.png"
-    },
-    {
-      "group": 0,
-      "frame": 3,
-      "file": "funproc00.png"
-    },
-    {
-      "group": 0,
-      "frame": 4,
-      "file": "funproc00.png"
-    },
-    {
-      "group": 0,
-      "frame": 5,
-      "file": "funproc00.png"
-    },
-    {
-      "group": 0,
-      "frame": 6,
-      "file": "funproc00.png"
-    },
-    {
-      "group": 0,
-      "frame": 7,
-      "file": "funproc00.png"
-    },
-    {
-      "group": 0,
-      "frame": 8,
-      "file": "funproc00.png"
-    }
-  ]
+	"basepath" : "swarm/battle/projectile/fungal-projectile/",
+	"images" : [
+		{
+			"group" : 0,
+			"frame" : 0,
+			"file" : "funproc00.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 1,
+			"file" : "funproc00.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 2,
+			"file" : "funproc00.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 3,
+			"file" : "funproc00.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 4,
+			"file" : "funproc00.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 5,
+			"file" : "funproc00.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 6,
+			"file" : "funproc00.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 7,
+			"file" : "funproc00.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 8,
+			"file" : "funproc00.png"
+		}
+	]
 }

@@ -1,144 +1,144 @@
 {
-  "mutalisk2": {
-    "name": {
-      "plural": "Primal Mutalisks",
-      "singular": "Primal Mutalisk"
-    },
-    "advMapAmount": {
-      "max": 16,
-      "min": 10
-    },
-    "faction": "swarm",
-    "aiValue": 550,
-    "attack": 10,
-    "hasDoubleWeek": true,
-    "cost": {
-      "gold": 285
-    },
-    "damage": {
-      "max": 9,
-      "min": 5
-    },
-    "defense": 10,
-    "fightValue": 550,
-    "graphics": {
-      "animation": "swarm/battle/mutalisk2",
-      "animationTime": {
-        "attack": 1,
-        "idle": 10,
-        "walk": 1
-      },
-      "map": "swarm/map/mutalisk2mini",
-      "iconSmall": "swarm/iconsSmall/mutalisk2s.png",
-      "iconLarge": "swarm/iconsBig/mutalisk2l.png",
-      "timeBetweenFidgets": 1
-    },
-    "growth": 4,
-    "hitPoints": 30,
-    "level": 4,
-    "sound": {
-      "attack": "swarm/mutalisk_attack.wav",
-      "defend": "swarm/mutalisk_defend.wav",
-      "killed": "swarm/mutalisk_killed.wav",
-      "move": "swarm/mutalisk_move.wav",
-      "wince": "swarm/mutalisk_wince.wav"
-    },
-    "speed": 11,
-    "abilities": {
-      "flying": {
-        "type": "FLYING"
-      }
-    },
-    "stackExperience": [
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "attack"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "defence"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          2,
-          2,
-          2,
-          3
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5,
-          6
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMin"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMax"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2,
-          2
-        ]
-      }
-    ]
-  }
+	"mutalisk2" : {
+		"name" : {
+			"plural" : "Primal Mutalisks",
+			"singular" : "Primal Mutalisk"
+		},
+		"advMapAmount" : {
+			"max" : 16,
+			"min" : 10
+		},
+		"faction" : "swarm",
+		"aiValue" : 550,
+		"attack" : 10,
+		"hasDoubleWeek" : true,
+		"cost" : {
+			"gold" : 285
+		},
+		"damage" : {
+			"max" : 9,
+			"min" : 5
+		},
+		"defense" : 10,
+		"fightValue" : 550,
+		"graphics" : {
+			"animation" : "swarm/battle/mutalisk2",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"map" : "swarm/map/mutalisk2mini",
+			"iconSmall" : "swarm/iconsSmall/mutalisk2s.png",
+			"iconLarge" : "swarm/iconsBig/mutalisk2l.png",
+			"timeBetweenFidgets" : 1
+		},
+		"growth" : 4,
+		"hitPoints" : 30,
+		"level" : 4,
+		"sound" : {
+			"attack" : "swarm/mutalisk_attack.wav",
+			"defend" : "swarm/mutalisk_defend.wav",
+			"killed" : "swarm/mutalisk_killed.wav",
+			"move" : "swarm/mutalisk_move.wav",
+			"wince" : "swarm/mutalisk_wince.wav"
+		},
+		"speed" : 11,
+		"abilities" : {
+			"flying" : {
+				"type" : "FLYING"
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					6
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2
+				]
+			}
+		]
+	}
 }

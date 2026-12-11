@@ -1,166 +1,166 @@
 {
-  "swcrAberration": {
-    "name": {
-      "singular": "Aberration",
-      "plural": "Aberrations"
-    },
-    "advMapAmount": {
-      "max": 16,
-      "min": 8
-    },
-    "faction": "swarm",
-    "aiValue": 690,
-    "attack": 9,
-    "doubleWide": true,
-    "hasDoubleWeek": false,
-    "cost": {
-      "gold": 425
-    },
-    "damage": {
-      "max": 14,
-      "min": 10
-    },
-    "defense": 12,
-    "fightValue": 790,
-    "graphics": {
-      "animation": "swarm/battle/swcrAberration",
-      "animationTime": {
-        "attack": 1,
-        "idle": 10,
-        "walk": 1.28
-      },
-      "iconSmall": "swarm/iconsSmall/swcrAberration.png",
-      "iconLarge": "swarm/iconsBig/swcrAberration.png",
-      "timeBetweenFidgets": 1,
-      "map": "swarm/map/swcrAberration.def"
-    },
-    "growth": 3,
-    "hitPoints": 55,
-    "level": 5,
-    "sound": {
-      "attack": "swarm/brutalisk_attack.wav",
-      "defend": "swarm/brutalisk_defend.wav",
-      "killed": "swarm/brutalisk_killed.wav",
-      "move": "swarm/brutalisk_move.wav",
-      "wince": "swarm/brutalisk_wince.wav"
-    },
-    "speed": 4,
-    "special": false,
-    "abilities": {
-      "rendingLimbs": {
-        "type": "ENEMY_DEFENCE_REDUCTION",
-        "val": 25,
-        "description": "Rending limbs: ignores 25% of enemy defence.",
-        "icon": "swarm/abilities/native/rendingLimbs.png"
-      },
-      "drainingStrike": {
-        "type": "SPELL_AFTER_ATTACK",
-        "subtype": "core:weakness",
-        "val": 20,
-        "addInfo": [
-          1,
-          2
-        ],
-        "description": "Draining strike: 20% chance after a melee attack to cast basic Weakness for 3 rounds.",
-        "icon": "swarm/abilities/native/drainingStrike.png"
-      },
-      "drainingDuration": {
-        "type": "CREATURE_ENCHANT_POWER",
-        "val": 3,
-        "hidden": true
-      }
-    },
-    "description": "Rending limbs ignore 25% of enemy defence. Melee attacks have a 20% chance to inflict basic Weakness for 3 rounds.",
-    "stackExperience": [
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "attack"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          2,
-          2,
-          2,
-          3
-        ]
-      },
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "defence"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          1,
-          2,
-          4,
-          5,
-          7,
-          8,
-          9,
-          11,
-          12,
-          14
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMin"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMax"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1
-        ]
-      }
-    ]
-  }
+	"swcrAberration" : {
+		"name" : {
+			"singular" : "Aberration",
+			"plural" : "Aberrations"
+		},
+		"advMapAmount" : {
+			"max" : 16,
+			"min" : 8
+		},
+		"faction" : "swarm",
+		"aiValue" : 690,
+		"attack" : 9,
+		"doubleWide" : true,
+		"hasDoubleWeek" : false,
+		"cost" : {
+			"gold" : 425
+		},
+		"damage" : {
+			"max" : 14,
+			"min" : 10
+		},
+		"defense" : 12,
+		"fightValue" : 790,
+		"graphics" : {
+			"animation" : "swarm/battle/swcrAberration",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1.28
+			},
+			"iconSmall" : "swarm/iconsSmall/swcrAberration.png",
+			"iconLarge" : "swarm/iconsBig/swcrAberration.png",
+			"timeBetweenFidgets" : 1,
+			"map" : "swarm/map/swcrAberration.def"
+		},
+		"growth" : 3,
+		"hitPoints" : 55,
+		"level" : 5,
+		"sound" : {
+			"attack" : "swarm/brutalisk_attack.wav",
+			"defend" : "swarm/brutalisk_defend.wav",
+			"killed" : "swarm/brutalisk_killed.wav",
+			"move" : "swarm/brutalisk_move.wav",
+			"wince" : "swarm/brutalisk_wince.wav"
+		},
+		"speed" : 4,
+		"special" : false,
+		"abilities" : {
+			"rendingLimbs" : {
+				"type" : "ENEMY_DEFENCE_REDUCTION",
+				"val" : 25,
+				"description" : "Rending limbs: ignores 25% of enemy defence.",
+				"icon" : "swarm/abilities/native/rendingLimbs.png"
+			},
+			"drainingStrike" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "core:weakness",
+				"val" : 20,
+				"addInfo" : [
+					1,
+					2
+				],
+				"description" : "Draining strike: 20% chance after a melee attack to cast basic Weakness for 3 rounds.",
+				"icon" : "swarm/abilities/native/drainingStrike.png"
+			},
+			"drainingDuration" : {
+				"type" : "CREATURE_ENCHANT_POWER",
+				"val" : 3,
+				"hidden" : true
+			}
+		},
+		"description" : "Rending limbs ignore 25% of enemy defence. Melee attacks have a 20% chance to inflict basic Weakness for 3 rounds.",
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					1,
+					2,
+					4,
+					5,
+					7,
+					8,
+					9,
+					11,
+					12,
+					14
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1
+				]
+			}
+		]
+	}
 }

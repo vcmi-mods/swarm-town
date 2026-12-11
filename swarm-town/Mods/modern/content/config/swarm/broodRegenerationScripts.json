@@ -1,45 +1,45 @@
 {
-  "swBroodRegeneration": {
-    "implements": "battleEvent",
-    "script": "swarmCreatures/broodRegeneration",
-    "patches": [],
-    "priority": 200,
-    "schema": {
-      "type": "object",
-      "properties": {
-        "monitor": {
-          "type": "boolean"
-        }
-      },
-      "additionalProperties": false
-    },
-    "description": "Regeneration Aura: adjacent living allies heal 25% of their top creature's maximum HP once per round. No resurrection; strongest regeneration applies."
-  },
-  "swBroodRegenerationMonitor": {
-    "implements": "battleEvent",
-    "script": "swarmCreatures/broodRegeneration",
-    "patches": [],
-    "priority": 200,
-    "schema": {
-      "type": "object",
-      "properties": {
-        "monitor": {
-          "type": "boolean"
-        }
-      },
-      "additionalProperties": false
-    },
-    "description": "Regeneration Aura observer"
-  },
-  "swBroodRegenerationStatus": {
-    "implements": "battleEvent",
-    "script": "swarmCreatures/broodRegenerationStatus",
-    "patches": [],
-    "priority": 200,
-    "schema": {
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": "Regeneration Aura: ${val}% max HP of the top creature each round. No resurrection; strongest regeneration applies."
-  }
+	"swBroodRegeneration" : {
+		"implements" : "battleEvent",
+		"script" : "swarmCreatures/broodRegeneration",
+		"patches" : [],
+		"priority" : 200,
+		"schema" : {
+			"type" : "object",
+			"properties" : {
+				"monitor" : {
+					"type" : "boolean"
+				}
+			},
+			"additionalProperties" : false
+		},
+		"description" : "Regeneration Aura: adjacent living allies heal 25% of their top creature's maximum HP once per round. No resurrection; strongest regeneration applies."
+	},
+	"swBroodRegenerationMonitor" : {
+		"implements" : "battleEvent",
+		"script" : "swarmCreatures/broodRegeneration",
+		"patches" : [],
+		"priority" : 200,
+		"schema" : {
+			"type" : "object",
+			"properties" : {
+				"monitor" : {
+					"type" : "boolean"
+				}
+			},
+			"additionalProperties" : false
+		},
+		"description" : "Regeneration Aura observer"
+	},
+	"swBroodRegenerationStatus" : {
+		"implements" : "battleEvent",
+		"script" : "swarmCreatures/broodRegenerationStatus",
+		"patches" : [],
+		"priority" : 200,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "Regeneration Aura: ${val}% max HP of the top creature each round. No resurrection; strongest regeneration applies."
+	}
 }

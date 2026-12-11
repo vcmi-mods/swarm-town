@@ -1,142 +1,142 @@
 {
-  "brutalisk1": {
-    "name": {
-      "plural": "Brutalisks",
-      "singular": "Brutalisk"
-    },
-    "advMapAmount": {
-      "max": 10,
-      "min": 4
-    },
-    "faction": "swarm",
-    "aiValue": 1600,
-    "attack": 15,
-    "doubleWide": true,
-    "cost": {
-      "gold": 900
-    },
-    "damage": {
-      "max": 22,
-      "min": 15
-    },
-    "defense": 14,
-    "fightValue": 1600,
-    "graphics": {
-      "animation": "swarm/battle/brutalisk1.DEF",
-      "animationTime": {
-        "attack": 1,
-        "idle": 10,
-        "walk": 1
-      },
-      "map": "swarm/map/brutalisk1mini.def",
-      "iconSmall": "swarm/iconsSmall/brutalisk1s.png",
-      "iconLarge": "swarm/iconsBig/brutalisk1l.png",
-      "timeBetweenFidgets": 1
-    },
-    "growth": 2,
-    "hitPoints": 90,
-    "level": 6,
-    "upgrades": [
-      "hunterling2"
-    ],
-    "sound": {
-      "attack": "swarm/brutalisk_attack.wav",
-      "defend": "swarm/brutalisk_defend.wav",
-      "killed": "swarm/brutalisk_killed.wav",
-      "move": "swarm/brutalisk_move.wav",
-      "wince": "swarm/brutalisk_wince.wav"
-    },
-    "speed": 7,
-    "stackExperience": [
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "attack"
-        },
-        "values": [
-          0,
-          0,
-          1,
-          1,
-          2,
-          2,
-          2,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "defence"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          2,
-          4,
-          6,
-          9,
-          11,
-          13,
-          16,
-          18,
-          20,
-          23
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMin"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMax"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      }
-    ]
-  }
+	"brutalisk1" : {
+		"name" : {
+			"plural" : "Brutalisks",
+			"singular" : "Brutalisk"
+		},
+		"advMapAmount" : {
+			"max" : 10,
+			"min" : 4
+		},
+		"faction" : "swarm",
+		"aiValue" : 1600,
+		"attack" : 15,
+		"doubleWide" : true,
+		"cost" : {
+			"gold" : 900
+		},
+		"damage" : {
+			"max" : 22,
+			"min" : 15
+		},
+		"defense" : 14,
+		"fightValue" : 1600,
+		"graphics" : {
+			"animation" : "swarm/battle/brutalisk1.DEF",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"map" : "swarm/map/brutalisk1mini.def",
+			"iconSmall" : "swarm/iconsSmall/brutalisk1s.png",
+			"iconLarge" : "swarm/iconsBig/brutalisk1l.png",
+			"timeBetweenFidgets" : 1
+		},
+		"growth" : 2,
+		"hitPoints" : 90,
+		"level" : 6,
+		"upgrades" : [
+			"hunterling2"
+		],
+		"sound" : {
+			"attack" : "swarm/brutalisk_attack.wav",
+			"defend" : "swarm/brutalisk_defend.wav",
+			"killed" : "swarm/brutalisk_killed.wav",
+			"move" : "swarm/brutalisk_move.wav",
+			"wince" : "swarm/brutalisk_wince.wav"
+		},
+		"speed" : 7,
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					2,
+					4,
+					6,
+					9,
+					11,
+					13,
+					16,
+					18,
+					20,
+					23
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			}
+		]
+	}
 }

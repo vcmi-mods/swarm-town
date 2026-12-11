@@ -1,155 +1,155 @@
 {
-  "kerrigan1": {
-    "name": {
-      "plural": "Queens of Blades",
-      "singular": "Queen of Blades"
-    },
-    "advMapAmount": {
-      "max": 8,
-      "min": 3
-    },
-    "faction": "swarm",
-    "aiValue": 6133,
-    "attack": 21,
-    "cost": {
-      "gold": 2750,
-      "crystal": 1
-    },
-    "damage": {
-      "max": 55,
-      "min": 25
-    },
-    "defense": 21,
-    "fightValue": 6133,
-    "graphics": {
-      "animation": "swarm/battle/kerrigan2",
-      "animationTime": {
-        "attack": 1,
-        "idle": 10,
-        "walk": 1
-      },
-      "map": "swarm/map/kerrigan2mini.def",
-      "iconSmall": "swarm/iconsSmall/kerrigan2s.png",
-      "iconLarge": "swarm/iconsBig/kerrigan2l.png",
-      "timeBetweenFidgets": 1
-    },
-    "doubleWide": true,
-    "growth": 1,
-    "hitPoints": 200,
-    "level": 7,
-    "sound": {
-      "attack": "swarm/kerrigan_attack.wav",
-      "defend": "swarm/kerrigan_defend.wav",
-      "killed": "swarm/kerrigan_killed.wav",
-      "move": "swarm/kerrigan_move.wav",
-      "wince": "swarm/kerrigan_wince.wav"
-    },
-    "speed": 15,
-    "abilities": {
-      "flying": {
-        "type": "FLYING"
-      },
-      "twohexattackbreath": {
-        "type": "MULTIHEX_ENEMY_ATTACK",
-        "addInfo": [
-          "FF"
-        ]
-      },
-      "KING_1": {
-        "type": "KING",
-        "val": 0
-      }
-    },
-    "stackExperience": [
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "attack"
-        },
-        "values": [
-          0,
-          0,
-          1,
-          1,
-          2,
-          2,
-          2,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "defence"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMin"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMax"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      }
-    ]
-  }
+	"kerrigan1" : {
+		"name" : {
+			"plural" : "Queens of Blades",
+			"singular" : "Queen of Blades"
+		},
+		"advMapAmount" : {
+			"max" : 8,
+			"min" : 3
+		},
+		"faction" : "swarm",
+		"aiValue" : 6133,
+		"attack" : 21,
+		"cost" : {
+			"gold" : 2750,
+			"crystal" : 1
+		},
+		"damage" : {
+			"max" : 55,
+			"min" : 25
+		},
+		"defense" : 21,
+		"fightValue" : 6133,
+		"graphics" : {
+			"animation" : "swarm/battle/kerrigan2",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"map" : "swarm/map/kerrigan2mini.def",
+			"iconSmall" : "swarm/iconsSmall/kerrigan2s.png",
+			"iconLarge" : "swarm/iconsBig/kerrigan2l.png",
+			"timeBetweenFidgets" : 1
+		},
+		"doubleWide" : true,
+		"growth" : 1,
+		"hitPoints" : 200,
+		"level" : 7,
+		"sound" : {
+			"attack" : "swarm/kerrigan_attack.wav",
+			"defend" : "swarm/kerrigan_defend.wav",
+			"killed" : "swarm/kerrigan_killed.wav",
+			"move" : "swarm/kerrigan_move.wav",
+			"wince" : "swarm/kerrigan_wince.wav"
+		},
+		"speed" : 15,
+		"abilities" : {
+			"flying" : {
+				"type" : "FLYING"
+			},
+			"twohexattackbreath" : {
+				"type" : "MULTIHEX_ENEMY_ATTACK",
+				"addInfo" : [
+					"FF"
+				]
+			},
+			"KING_1" : {
+				"type" : "KING",
+				"val" : 0
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			}
+		]
+	}
 }

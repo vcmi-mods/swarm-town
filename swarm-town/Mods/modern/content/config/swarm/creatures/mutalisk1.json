@@ -1,154 +1,154 @@
 {
-  "mutalisk1": {
-    "name": {
-      "plural": "Mutalisks",
-      "singular": "Mutalisk"
-    },
-    "advMapAmount": {
-      "max": 20,
-      "min": 10
-    },
-    "faction": "swarm",
-    "aiValue": 500,
-    "attack": 10,
-    "hasDoubleWeek": true,
-    "cost": {
-      "gold": 265
-    },
-    "damage": {
-      "max": 9,
-      "min": 5
-    },
-    "defense": 8,
-    "fightValue": 410,
-    "graphics": {
-      "animation": "swarm/battle/mutalisk1.def",
-      "animationTime": {
-        "attack": 1,
-        "idle": 10,
-        "walk": 0.67
-      },
-      "map": "swarm/map/mutalisk1mini.def",
-      "iconSmall": "swarm/iconsSmall/mutalisk1s.png",
-      "iconLarge": "swarm/iconsBig/mutalisk1l.png",
-      "timeBetweenFidgets": 1
-    },
-    "growth": 4,
-    "hitPoints": 30,
-    "level": 4,
-    "upgrades": [
-      "mutalisk2"
-    ],
-    "sound": {
-      "attack": "swarm/mutalisk_attack.wav",
-      "defend": "swarm/mutalisk_defend.wav",
-      "killed": "swarm/mutalisk_killed.wav",
-      "move": "swarm/mutalisk_move.wav",
-      "wince": "swarm/mutalisk_wince.wav"
-    },
-    "speed": 7,
-    "abilities": {
-      "flying": {
-        "type": "FLYING",
-        "icon": "swarm/abilities/native/flying.png"
-      },
-      "reactiveWings": {
-        "type": "ADDITIONAL_RETALIATION",
-        "val": 1,
-        "description": "Reactive wings: 1 additional retaliation per round.",
-        "icon": "swarm/abilities/native/reactiveWings.png"
-      }
-    },
-    "stackExperience": [
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "attack"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          2,
-          2,
-          2,
-          3
-        ]
-      },
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "defence"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          3,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          4,
-          5,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMin"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMax"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1
-        ]
-      }
-    ]
-  }
+	"mutalisk1" : {
+		"name" : {
+			"plural" : "Mutalisks",
+			"singular" : "Mutalisk"
+		},
+		"advMapAmount" : {
+			"max" : 20,
+			"min" : 10
+		},
+		"faction" : "swarm",
+		"aiValue" : 500,
+		"attack" : 10,
+		"hasDoubleWeek" : true,
+		"cost" : {
+			"gold" : 265
+		},
+		"damage" : {
+			"max" : 9,
+			"min" : 5
+		},
+		"defense" : 8,
+		"fightValue" : 410,
+		"graphics" : {
+			"animation" : "swarm/battle/mutalisk1.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 0.67
+			},
+			"map" : "swarm/map/mutalisk1mini.def",
+			"iconSmall" : "swarm/iconsSmall/mutalisk1s.png",
+			"iconLarge" : "swarm/iconsBig/mutalisk1l.png",
+			"timeBetweenFidgets" : 1
+		},
+		"growth" : 4,
+		"hitPoints" : 30,
+		"level" : 4,
+		"upgrades" : [
+			"mutalisk2"
+		],
+		"sound" : {
+			"attack" : "swarm/mutalisk_attack.wav",
+			"defend" : "swarm/mutalisk_defend.wav",
+			"killed" : "swarm/mutalisk_killed.wav",
+			"move" : "swarm/mutalisk_move.wav",
+			"wince" : "swarm/mutalisk_wince.wav"
+		},
+		"speed" : 7,
+		"abilities" : {
+			"flying" : {
+				"type" : "FLYING",
+				"icon" : "swarm/abilities/native/flying.png"
+			},
+			"reactiveWings" : {
+				"type" : "ADDITIONAL_RETALIATION",
+				"val" : 1,
+				"description" : "Reactive wings: 1 additional retaliation per round.",
+				"icon" : "swarm/abilities/native/reactiveWings.png"
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1
+				]
+			}
+		]
+	}
 }

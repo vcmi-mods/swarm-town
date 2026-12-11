@@ -1,50 +1,50 @@
 {
-  "overmindHeartTrigger": {
-    "implements": "battleEvent",
-    "script": "swarmHeroes/overmindHeart",
-    "patches": [],
-    "priority": 300,
-    "schema": {
-      "type": "object",
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": "Heart of the Overmind: combat adaptation"
-  },
-  "overmindHeartWatch": {
-    "implements": "battleEvent",
-    "script": "swarmHeroes/overmindHeart",
-    "patches": [],
-    "priority": 300,
-    "schema": {
-      "type": "object",
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": "Heart of the Overmind: death observer"
-  },
-  "overmindHeartCounted": {
-    "implements": "battleEvent",
-    "script": "swarmHeroes/overmindHeart",
-    "patches": [],
-    "priority": 300,
-    "schema": {
-      "type": "object",
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": "Heart of the Overmind: recorded loss"
-  },
-  "overmindHeartStatus": {
-    "implements": "battleEvent",
-    "script": "swarmHeroes/overmindHeart",
-    "patches": [],
-    "priority": 300,
-    "schema": {
-      "type": "object",
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": "Heart of the Overmind: +${val} Attack and Defense."
-  }
+	"overmindHeartTrigger" : {
+		"implements" : "battleEvent",
+		"script" : "swarmHeroes/overmindHeart",
+		"patches" : [],
+		"priority" : 300,
+		"schema" : {
+			"type" : "object",
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "Heart of the Overmind: combat adaptation"
+	},
+	"overmindHeartWatch" : {
+		"implements" : "battleEvent",
+		"script" : "swarmHeroes/overmindHeart",
+		"patches" : [],
+		"priority" : 300,
+		"schema" : {
+			"type" : "object",
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "Heart of the Overmind: death observer"
+	},
+	"overmindHeartCounted" : {
+		"implements" : "battleEvent",
+		"script" : "swarmHeroes/overmindHeart",
+		"patches" : [],
+		"priority" : 300,
+		"schema" : {
+			"type" : "object",
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "Heart of the Overmind: recorded loss"
+	},
+	"overmindHeartStatus" : {
+		"implements" : "battleEvent",
+		"script" : "swarmHeroes/overmindHeart",
+		"patches" : [],
+		"priority" : 300,
+		"schema" : {
+			"type" : "object",
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "Heart of the Overmind: +${val} Attack and Defense."
+	}
 }

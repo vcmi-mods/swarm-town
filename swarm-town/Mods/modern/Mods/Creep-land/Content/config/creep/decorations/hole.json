@@ -1,17 +1,17 @@
 {
-  "core:hole": {
-    "types": {
-      "object": {
-        "templates": {
-          "creepHole": {
-            "animation": "creep/decorations/hole/creepHole",
-            "mask": [
-              "B"
-            ],
-            "allowedTerrains": []
-          }
-        }
-      }
-    }
-  }
+	"core:hole" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"creepHole" : {
+						"animation" : "creep/decorations/hole/creepHole",
+						"mask" : [
+							"B"
+						],
+						"allowedTerrains" : []
+					}
+				}
+			}
+		}
+	}
 }

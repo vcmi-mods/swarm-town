@@ -1,102 +1,102 @@
 {
-  "zasz": {
-    "class": "overseer",
-    "female": false,
-    "texts": {
-      "name": "Overmind",
-      "biography": "The Overmind strengthens the brood through its synaptic will and shields it from hostile control.",
-      "specialty": {
-        "name": "Overmind",
-        "tooltip": "Overmind: brood vitality and unified mind",
-        "description": "{Overmind}\n\nSwarm creatures gain +1% base maximum health per Overmind level and are immune to Hypnotize and Berserk."
-      }
-    },
-    "images": {
-      "specialtySmall": "swarm/heroes/zasz/overmind-small.png",
-      "specialtyLarge": "swarm/heroes/zasz/overmind-large.png",
-      "large": "swarm/heroes/zasz/portrait-large.png",
-      "small": "swarm/heroes/zasz/portrait-small.png"
-    },
-    "army": [
-      {
-        "creature": "zergling1",
-        "min": 10,
-        "max": 15
-      },
-      {
-        "creature": "roach1",
-        "min": 6,
-        "max": 9
-      },
-      {
-        "creature": "hydralisk1",
-        "min": 4,
-        "max": 6
-      }
-    ],
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "scouting"
-      },
-      {
-        "level": "basic",
-        "skill": "artillery"
-      }
-    ],
-    "specialty": {
-      "bonuses": {
-        "broodVitality": {
-          "type": "STACK_HEALTH",
-          "val": 1,
-          "valueType": "PERCENT_TO_BASE",
-          "updater": {
-            "type": "TIMES_HERO_LEVEL"
-          },
-          "limiters": [
-            {
-              "type": "FACTION_LIMITER",
-              "faction": "swarm-town.modern:swarm"
-            }
-          ],
-          "description": "Swarm creatures gain +1% base maximum health per Overmind level.",
-          "hidden": true
-        },
-        "unifiedMindHypnotize": {
-          "type": "SPELL_IMMUNITY",
-          "subtype": "core:hypnotize",
-          "limiters": [
-            {
-              "type": "FACTION_LIMITER",
-              "faction": "swarm-town.modern:swarm"
-            }
-          ],
-          "hidden": true
-        },
-        "unifiedMindBerserk": {
-          "type": "SPELL_IMMUNITY",
-          "subtype": "core:berserk",
-          "limiters": [
-            {
-              "type": "FACTION_LIMITER",
-              "faction": "swarm-town.modern:swarm"
-            }
-          ],
-          "hidden": true
-        },
-        "overmindSeal": {
-          "type": "BATTLE_EVENT_TRIGGER",
-          "subtype": "swarm-town.modern:swOvermindSeal",
-          "val": 1,
-          "icon": "swarm/heroes/zasz/overmind-large.png",
-          "limiters": [
-            {
-              "type": "FACTION_LIMITER",
-              "faction": "swarm-town.modern:swarm"
-            }
-          ]
-        }
-      }
-    }
-  }
+	"zasz" : {
+		"class" : "overseer",
+		"female" : false,
+		"texts" : {
+			"name" : "Overmind",
+			"biography" : "The Overmind strengthens the brood through its synaptic will and shields it from hostile control.",
+			"specialty" : {
+				"name" : "Overmind",
+				"tooltip" : "Overmind: brood vitality and unified mind",
+				"description" : "{Overmind}\n\nSwarm creatures gain +1% base maximum health per Overmind level and are immune to Hypnotize and Berserk."
+			}
+		},
+		"images" : {
+			"specialtySmall" : "swarm/heroes/zasz/overmind-small.png",
+			"specialtyLarge" : "swarm/heroes/zasz/overmind-large.png",
+			"large" : "swarm/heroes/zasz/portrait-large.png",
+			"small" : "swarm/heroes/zasz/portrait-small.png"
+		},
+		"army" : [
+			{
+				"creature" : "zergling1",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "roach1",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "hydralisk1",
+				"min" : 4,
+				"max" : 6
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "scouting"
+			},
+			{
+				"level" : "basic",
+				"skill" : "artillery"
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"broodVitality" : {
+					"type" : "STACK_HEALTH",
+					"val" : 1,
+					"valueType" : "PERCENT_TO_BASE",
+					"updater" : {
+						"type" : "TIMES_HERO_LEVEL"
+					},
+					"limiters" : [
+						{
+							"type" : "FACTION_LIMITER",
+							"faction" : "swarm-town.modern:swarm"
+						}
+					],
+					"description" : "Swarm creatures gain +1% base maximum health per Overmind level.",
+					"hidden" : true
+				},
+				"unifiedMindHypnotize" : {
+					"type" : "SPELL_IMMUNITY",
+					"subtype" : "core:hypnotize",
+					"limiters" : [
+						{
+							"type" : "FACTION_LIMITER",
+							"faction" : "swarm-town.modern:swarm"
+						}
+					],
+					"hidden" : true
+				},
+				"unifiedMindBerserk" : {
+					"type" : "SPELL_IMMUNITY",
+					"subtype" : "core:berserk",
+					"limiters" : [
+						{
+							"type" : "FACTION_LIMITER",
+							"faction" : "swarm-town.modern:swarm"
+						}
+					],
+					"hidden" : true
+				},
+				"overmindSeal" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "swarm-town.modern:swOvermindSeal",
+					"val" : 1,
+					"icon" : "swarm/heroes/zasz/overmind-large.png",
+					"limiters" : [
+						{
+							"type" : "FACTION_LIMITER",
+							"faction" : "swarm-town.modern:swarm"
+						}
+					]
+				}
+			}
+		}
+	}
 }

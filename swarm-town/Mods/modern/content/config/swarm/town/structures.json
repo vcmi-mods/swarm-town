@@ -1,309 +1,309 @@
 {
-  "swarm": {
-    "town": {
-      "structures": {
-        "extrazerg": {
-          "animation": "swarm/town-screen/buildings/gas.def",
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "extrazerg2": {
-          "animation": "swarm/town-screen/buildings/overlord.def",
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "extrazerg3": {
-          "animation": "swarm/town-screen/buildings/ling.def",
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "mageGuild1": {
-          "animation": "swarm/town-screen/buildings/mg1.def",
-          "x": 0,
-          "y": 0,
-          "z": 2,
-          "border": "swarm/town-screen/buildings-border/mg1b.png",
-          "area": "swarm/town-screen/buildings-area/mg1a.png"
-        },
-        "mageGuild2": {
-          "animation": "swarm/town-screen/buildings/mg2.def",
-          "x": 0,
-          "y": 0,
-          "z": 2,
-          "border": "swarm/town-screen/buildings-border/mg2b.png",
-          "area": "swarm/town-screen/buildings-area/mg2a.png"
-        },
-        "mageGuild3": {
-          "animation": "swarm/town-screen/buildings/mg3.def",
-          "x": 0,
-          "y": 0,
-          "z": 2,
-          "border": "swarm/town-screen/buildings-border/mg3b.png",
-          "area": "swarm/town-screen/buildings-area/mg3a.png"
-        },
-        "mageGuild4": {
-          "animation": "swarm/town-screen/buildings/mg4.def",
-          "x": 0,
-          "y": 0,
-          "z": 2,
-          "border": "swarm/town-screen/buildings-border/mg4b.png",
-          "area": "swarm/town-screen/buildings-area/mg4a.png"
-        },
-        "tavern": {
-          "animation": "swarm/town-screen/buildings/creep.def",
-          "x": 0,
-          "y": 0,
-          "z": 1,
-          "border": "swarm/town-screen/buildings-border/creepb.png",
-          "area": "swarm/town-screen/buildings-area/creepa.png"
-        },
-        "fort": {
-          "animation": "swarm/town-screen/buildings/cas1.def",
-          "x": 0,
-          "y": 0,
-          "z": 2,
-          "border": "swarm/town-screen/buildings-border/cas1b.png",
-          "area": "swarm/town-screen/buildings-area/cas1a.png"
-        },
-        "citadel": {
-          "animation": "swarm/town-screen/buildings/cas2.def",
-          "x": 0,
-          "y": 0,
-          "z": 2,
-          "border": "swarm/town-screen/buildings-border/cas2b.png",
-          "area": "swarm/town-screen/buildings-area/cas2a.png"
-        },
-        "castle": {
-          "animation": "swarm/town-screen/buildings/cas3.def",
-          "x": 0,
-          "y": 0,
-          "z": 2,
-          "border": "swarm/town-screen/buildings-border/cas3b.png",
-          "area": "swarm/town-screen/buildings-area/cas3a.png"
-        },
-        "villageHall": {
-          "animation": "swarm/town-screen/buildings/hall1.def",
-          "x": 0,
-          "y": 0,
-          "z": 3,
-          "border": "swarm/town-screen/buildings-border/hall1.png",
-          "area": "swarm/town-screen/buildings-area/hall1.png"
-        },
-        "townHall": {
-          "animation": "swarm/town-screen/buildings/hall2.def",
-          "x": 0,
-          "y": 0,
-          "z": 3,
-          "border": "swarm/town-screen/buildings-border/hall1b.png",
-          "area": "swarm/town-screen/buildings-area/hall2a.png"
-        },
-        "cityHall": {
-          "animation": "swarm/town-screen/buildings/hall3.def",
-          "x": 0,
-          "y": 0,
-          "z": 3,
-          "border": "swarm/town-screen/buildings-border/hall2b.png",
-          "area": "swarm/town-screen/buildings-area/hall3a.png"
-        },
-        "capitol": {
-          "animation": "swarm/town-screen/buildings/hall4.def",
-          "x": 0,
-          "y": 0,
-          "z": 3,
-          "border": "swarm/town-screen/buildings-border/hall3b.png",
-          "area": "swarm/town-screen/buildings-area/hall3a.png"
-        },
-        "marketplace": {
-          "animation": "swarm/town-screen/buildings/cere.def",
-          "x": 0,
-          "y": 0,
-          "z": 8,
-          "border": "swarm/town-screen/buildings-border/cereb.png",
-          "area": "swarm/town-screen/buildings-area/cerea.png"
-        },
-        "resourceSilo": {
-          "animation": "swarm/town-screen/buildings/beacon.def",
-          "x": 0,
-          "y": 0,
-          "z": 8,
-          "border": "swarm/town-screen/buildings-border/beaconb.png",
-          "area": "swarm/town-screen/buildings-area/beacona.png"
-        },
-        "blacksmith": {
-          "animation": "swarm/town-screen/buildings/ext.def",
-          "x": 0,
-          "y": 0,
-          "z": 1,
-          "border": "swarm/town-screen/buildings-border/extb.png",
-          "area": "swarm/town-screen/buildings-area/exta.png"
-        },
-        "special1": {
-          "animation": "swarm/town-screen/buildings/spec1.def",
-          "x": 0,
-          "y": 0,
-          "z": 2,
-          "border": "swarm/town-screen/buildings-border/spec1.png",
-          "area": "swarm/town-screen/buildings-area/spec1.png"
-        },
-        "special2": {
-          "animation": "swarm/town-screen/buildings/spec2.def",
-          "x": 0,
-          "y": 0,
-          "z": 4,
-          "border": "swarm/town-screen/buildings-border/spec2.png",
-          "area": "swarm/town-screen/buildings-area/spec2.png"
-        },
-        "special3": {
-          "animation": "swarm/town-screen/buildings/spec3.def",
-          "x": 0,
-          "y": 0,
-          "z": 4,
-          "border": "swarm/town-screen/buildings-border/spec3.png",
-          "area": "swarm/town-screen/buildings-area/spec3.png"
-        },
-        "horde1": {
-          "animation": "swarm/town-screen/buildings/horde.def",
-          "x": 0,
-          "y": 0,
-          "z": 4,
-          "border": "swarm/town-screen/buildings-border/spec4.png",
-          "area": "swarm/town-screen/buildings-area/spec4.png",
-          "hidden": true
-        },
-        "horde1Upgr": {
-          "animation": "swarm/town-screen/buildings/horde.def",
-          "x": 0,
-          "y": 0,
-          "z": 4,
-          "border": "swarm/town-screen/buildings-border/spec4.png",
-          "area": "swarm/town-screen/buildings-area/spec4.png",
-          "hidden": true,
-          "builds": "horde1"
-        },
-        "grail": {
-          "animation": "swarm/town-screen/buildings/grail.def",
-          "x": 0,
-          "y": 0,
-          "z": 2,
-          "border": "swarm/town-screen/buildings-border/grailb.png",
-          "area": "swarm/town-screen/buildings-area/graila.png"
-        },
-        "dwellingLvl1": {
-          "animation": "swarm/town-screen/buildings/pool1.def",
-          "x": 0,
-          "y": 0,
-          "z": 4,
-          "border": "swarm/town-screen/buildings-border/pool1b.png",
-          "area": "swarm/town-screen/buildings-area/pool1a.png"
-        },
-        "dwellingLvl2": {
-          "animation": "swarm/town-screen/buildings/spore.def",
-          "x": 0,
-          "y": 0,
-          "z": 5,
-          "border": "swarm/town-screen/buildings-border/sporeb.png",
-          "area": "swarm/town-screen/buildings-area/sporea.png"
-        },
-        "dwellingLvl3": {
-          "animation": "swarm/town-screen/buildings/hydra.def",
-          "x": 0,
-          "y": 0,
-          "z": 3,
-          "border": "swarm/town-screen/buildings-border/hydrab.png",
-          "area": "swarm/town-screen/buildings-area/hydraa.png"
-        },
-        "dwellingLvl4": {
-          "animation": "swarm/town-screen/buildings/evo.def",
-          "x": 0,
-          "y": 0,
-          "z": 4,
-          "border": "swarm/town-screen/buildings-border/evob.png",
-          "area": "swarm/town-screen/buildings-area/evoa.png"
-        },
-        "dwellingLvl5": {
-          "animation": "swarm/town-screen/buildings/queen.def",
-          "x": 0,
-          "y": 0,
-          "z": 4,
-          "border": "swarm/town-screen/buildings-border/queenb.png",
-          "area": "swarm/town-screen/buildings-area/queena.png"
-        },
-        "dwellingLvl6": {
-          "animation": "swarm/town-screen/buildings/ultra.def",
-          "x": 0,
-          "y": 0,
-          "z": 1,
-          "border": "swarm/town-screen/buildings-border/ultrab.png",
-          "area": "swarm/town-screen/buildings-area/ultraa.png"
-        },
-        "dwellingLvl7": {
-          "animation": "swarm/town-screen/buildings/def.def",
-          "x": 0,
-          "y": 0,
-          "z": 9,
-          "border": "swarm/town-screen/buildings-border/defb.png",
-          "area": "swarm/town-screen/buildings-area/defa.png"
-        },
-        "dwellingUpLvl1": {
-          "animation": "swarm/town-screen/buildings/pool2.def",
-          "x": 0,
-          "y": 0,
-          "z": 4,
-          "border": "swarm/town-screen/buildings-border/pool2b.png",
-          "area": "swarm/town-screen/buildings-area/pool2a.png"
-        },
-        "dwellingUpLvl2": {
-          "animation": "swarm/town-screen/buildings/spore2.def",
-          "x": 0,
-          "y": 0,
-          "z": 5,
-          "border": "swarm/town-screen/buildings-border/spore2b.png",
-          "area": "swarm/town-screen/buildings-area/spore2a.png"
-        },
-        "dwellingUpLvl3": {
-          "animation": "swarm/town-screen/buildings/hydra2.def",
-          "x": 0,
-          "y": 0,
-          "z": 3,
-          "border": "swarm/town-screen/buildings-border/hydra2b.png",
-          "area": "swarm/town-screen/buildings-area/hydra2a.png"
-        },
-        "dwellingUpLvl4": {
-          "animation": "swarm/town-screen/buildings/evo2.def",
-          "x": 0,
-          "y": 0,
-          "z": 4,
-          "border": "swarm/town-screen/buildings-border/evo2b.png",
-          "area": "swarm/town-screen/buildings-area/evo2a.png"
-        },
-        "dwellingUpLvl5": {
-          "animation": "swarm/town-screen/buildings/queen2.def",
-          "x": 0,
-          "y": 0,
-          "z": 4,
-          "border": "swarm/town-screen/buildings-border/queen2b.png",
-          "area": "swarm/town-screen/buildings-area/queen2a.png"
-        },
-        "dwellingUpLvl6": {
-          "animation": "swarm/town-screen/buildings/ultra2.def",
-          "x": 0,
-          "y": 0,
-          "z": 1,
-          "border": "swarm/town-screen/buildings-border/ultra2b.png",
-          "area": "swarm/town-screen/buildings-area/ultra2a.png"
-        },
-        "dwellingUpLvl7": {
-          "animation": "swarm/town-screen/buildings/def.def",
-          "x": 0,
-          "y": 0,
-          "z": 9,
-          "border": "swarm/town-screen/buildings-border/defb.png",
-          "area": "swarm/town-screen/buildings-area/defa.png"
-        }
-      }
-    }
-  }
+	"swarm" : {
+		"town" : {
+			"structures" : {
+				"extrazerg" : {
+					"animation" : "swarm/town-screen/buildings/gas.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 0
+				},
+				"extrazerg2" : {
+					"animation" : "swarm/town-screen/buildings/overlord.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 0
+				},
+				"extrazerg3" : {
+					"animation" : "swarm/town-screen/buildings/ling.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 0
+				},
+				"mageGuild1" : {
+					"animation" : "swarm/town-screen/buildings/mg1.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 2,
+					"border" : "swarm/town-screen/buildings-border/mg1b.png",
+					"area" : "swarm/town-screen/buildings-area/mg1a.png"
+				},
+				"mageGuild2" : {
+					"animation" : "swarm/town-screen/buildings/mg2.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 2,
+					"border" : "swarm/town-screen/buildings-border/mg2b.png",
+					"area" : "swarm/town-screen/buildings-area/mg2a.png"
+				},
+				"mageGuild3" : {
+					"animation" : "swarm/town-screen/buildings/mg3.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 2,
+					"border" : "swarm/town-screen/buildings-border/mg3b.png",
+					"area" : "swarm/town-screen/buildings-area/mg3a.png"
+				},
+				"mageGuild4" : {
+					"animation" : "swarm/town-screen/buildings/mg4.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 2,
+					"border" : "swarm/town-screen/buildings-border/mg4b.png",
+					"area" : "swarm/town-screen/buildings-area/mg4a.png"
+				},
+				"tavern" : {
+					"animation" : "swarm/town-screen/buildings/creep.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 1,
+					"border" : "swarm/town-screen/buildings-border/creepb.png",
+					"area" : "swarm/town-screen/buildings-area/creepa.png"
+				},
+				"fort" : {
+					"animation" : "swarm/town-screen/buildings/cas1.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 2,
+					"border" : "swarm/town-screen/buildings-border/cas1b.png",
+					"area" : "swarm/town-screen/buildings-area/cas1a.png"
+				},
+				"citadel" : {
+					"animation" : "swarm/town-screen/buildings/cas2.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 2,
+					"border" : "swarm/town-screen/buildings-border/cas2b.png",
+					"area" : "swarm/town-screen/buildings-area/cas2a.png"
+				},
+				"castle" : {
+					"animation" : "swarm/town-screen/buildings/cas3.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 2,
+					"border" : "swarm/town-screen/buildings-border/cas3b.png",
+					"area" : "swarm/town-screen/buildings-area/cas3a.png"
+				},
+				"villageHall" : {
+					"animation" : "swarm/town-screen/buildings/hall1.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 3,
+					"border" : "swarm/town-screen/buildings-border/hall1.png",
+					"area" : "swarm/town-screen/buildings-area/hall1.png"
+				},
+				"townHall" : {
+					"animation" : "swarm/town-screen/buildings/hall2.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 3,
+					"border" : "swarm/town-screen/buildings-border/hall1b.png",
+					"area" : "swarm/town-screen/buildings-area/hall2a.png"
+				},
+				"cityHall" : {
+					"animation" : "swarm/town-screen/buildings/hall3.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 3,
+					"border" : "swarm/town-screen/buildings-border/hall2b.png",
+					"area" : "swarm/town-screen/buildings-area/hall3a.png"
+				},
+				"capitol" : {
+					"animation" : "swarm/town-screen/buildings/hall4.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 3,
+					"border" : "swarm/town-screen/buildings-border/hall3b.png",
+					"area" : "swarm/town-screen/buildings-area/hall3a.png"
+				},
+				"marketplace" : {
+					"animation" : "swarm/town-screen/buildings/cere.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 8,
+					"border" : "swarm/town-screen/buildings-border/cereb.png",
+					"area" : "swarm/town-screen/buildings-area/cerea.png"
+				},
+				"resourceSilo" : {
+					"animation" : "swarm/town-screen/buildings/beacon.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 8,
+					"border" : "swarm/town-screen/buildings-border/beaconb.png",
+					"area" : "swarm/town-screen/buildings-area/beacona.png"
+				},
+				"blacksmith" : {
+					"animation" : "swarm/town-screen/buildings/ext.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 1,
+					"border" : "swarm/town-screen/buildings-border/extb.png",
+					"area" : "swarm/town-screen/buildings-area/exta.png"
+				},
+				"special1" : {
+					"animation" : "swarm/town-screen/buildings/spec1.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 2,
+					"border" : "swarm/town-screen/buildings-border/spec1.png",
+					"area" : "swarm/town-screen/buildings-area/spec1.png"
+				},
+				"special2" : {
+					"animation" : "swarm/town-screen/buildings/spec2.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 4,
+					"border" : "swarm/town-screen/buildings-border/spec2.png",
+					"area" : "swarm/town-screen/buildings-area/spec2.png"
+				},
+				"special3" : {
+					"animation" : "swarm/town-screen/buildings/spec3.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 4,
+					"border" : "swarm/town-screen/buildings-border/spec3.png",
+					"area" : "swarm/town-screen/buildings-area/spec3.png"
+				},
+				"horde1" : {
+					"animation" : "swarm/town-screen/buildings/horde.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 4,
+					"border" : "swarm/town-screen/buildings-border/spec4.png",
+					"area" : "swarm/town-screen/buildings-area/spec4.png",
+					"hidden" : true
+				},
+				"horde1Upgr" : {
+					"animation" : "swarm/town-screen/buildings/horde.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 4,
+					"border" : "swarm/town-screen/buildings-border/spec4.png",
+					"area" : "swarm/town-screen/buildings-area/spec4.png",
+					"hidden" : true,
+					"builds" : "horde1"
+				},
+				"grail" : {
+					"animation" : "swarm/town-screen/buildings/grail.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 2,
+					"border" : "swarm/town-screen/buildings-border/grailb.png",
+					"area" : "swarm/town-screen/buildings-area/graila.png"
+				},
+				"dwellingLvl1" : {
+					"animation" : "swarm/town-screen/buildings/pool1.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 4,
+					"border" : "swarm/town-screen/buildings-border/pool1b.png",
+					"area" : "swarm/town-screen/buildings-area/pool1a.png"
+				},
+				"dwellingLvl2" : {
+					"animation" : "swarm/town-screen/buildings/spore.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 5,
+					"border" : "swarm/town-screen/buildings-border/sporeb.png",
+					"area" : "swarm/town-screen/buildings-area/sporea.png"
+				},
+				"dwellingLvl3" : {
+					"animation" : "swarm/town-screen/buildings/hydra.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 3,
+					"border" : "swarm/town-screen/buildings-border/hydrab.png",
+					"area" : "swarm/town-screen/buildings-area/hydraa.png"
+				},
+				"dwellingLvl4" : {
+					"animation" : "swarm/town-screen/buildings/evo.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 4,
+					"border" : "swarm/town-screen/buildings-border/evob.png",
+					"area" : "swarm/town-screen/buildings-area/evoa.png"
+				},
+				"dwellingLvl5" : {
+					"animation" : "swarm/town-screen/buildings/queen.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 4,
+					"border" : "swarm/town-screen/buildings-border/queenb.png",
+					"area" : "swarm/town-screen/buildings-area/queena.png"
+				},
+				"dwellingLvl6" : {
+					"animation" : "swarm/town-screen/buildings/ultra.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 1,
+					"border" : "swarm/town-screen/buildings-border/ultrab.png",
+					"area" : "swarm/town-screen/buildings-area/ultraa.png"
+				},
+				"dwellingLvl7" : {
+					"animation" : "swarm/town-screen/buildings/def.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 9,
+					"border" : "swarm/town-screen/buildings-border/defb.png",
+					"area" : "swarm/town-screen/buildings-area/defa.png"
+				},
+				"dwellingUpLvl1" : {
+					"animation" : "swarm/town-screen/buildings/pool2.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 4,
+					"border" : "swarm/town-screen/buildings-border/pool2b.png",
+					"area" : "swarm/town-screen/buildings-area/pool2a.png"
+				},
+				"dwellingUpLvl2" : {
+					"animation" : "swarm/town-screen/buildings/spore2.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 5,
+					"border" : "swarm/town-screen/buildings-border/spore2b.png",
+					"area" : "swarm/town-screen/buildings-area/spore2a.png"
+				},
+				"dwellingUpLvl3" : {
+					"animation" : "swarm/town-screen/buildings/hydra2.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 3,
+					"border" : "swarm/town-screen/buildings-border/hydra2b.png",
+					"area" : "swarm/town-screen/buildings-area/hydra2a.png"
+				},
+				"dwellingUpLvl4" : {
+					"animation" : "swarm/town-screen/buildings/evo2.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 4,
+					"border" : "swarm/town-screen/buildings-border/evo2b.png",
+					"area" : "swarm/town-screen/buildings-area/evo2a.png"
+				},
+				"dwellingUpLvl5" : {
+					"animation" : "swarm/town-screen/buildings/queen2.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 4,
+					"border" : "swarm/town-screen/buildings-border/queen2b.png",
+					"area" : "swarm/town-screen/buildings-area/queen2a.png"
+				},
+				"dwellingUpLvl6" : {
+					"animation" : "swarm/town-screen/buildings/ultra2.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 1,
+					"border" : "swarm/town-screen/buildings-border/ultra2b.png",
+					"area" : "swarm/town-screen/buildings-area/ultra2a.png"
+				},
+				"dwellingUpLvl7" : {
+					"animation" : "swarm/town-screen/buildings/def.def",
+					"x" : 0,
+					"y" : 0,
+					"z" : 9,
+					"border" : "swarm/town-screen/buildings-border/defb.png",
+					"area" : "swarm/town-screen/buildings-area/defa.png"
+				}
+			}
+		}
+	}
 }

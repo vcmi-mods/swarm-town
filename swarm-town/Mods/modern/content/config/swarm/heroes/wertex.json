@@ -1,51 +1,51 @@
 {
-  "wertex": {
-    "class": "overseer",
-    "female": false,
-    "texts": {
-      "name": "Wertex",
-      "biography": "Wertex exhausts the enemy with vast zergling packs, striking when its strength gives out.",
-      "specialty": {
-        "description": "{Zerglings and Winged Zerglings}\n\n+1 Speed. Attack and Defense increase with hero level.",
-        "tooltip": "Creature Bonus: Zerglings",
-        "name": "Zerglings"
-      }
-    },
-    "images": {
-      "specialtySmall": "swarm/heroes/wertex/spec-small.png",
-      "specialtyLarge": "swarm/heroes/wertex/spec-large.png",
-      "large": "swarm/heroes/wertex/portrait-large.png",
-      "small": "swarm/heroes/wertex/portrait-small.png"
-    },
-    "army": [
-      {
-        "creature": "zergling1",
-        "min": 10,
-        "max": 15
-      },
-      {
-        "creature": "zergling1",
-        "min": 8,
-        "max": 9
-      },
-      {
-        "creature": "zergling1",
-        "min": 4,
-        "max": 6
-      }
-    ],
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "biomass"
-      },
-      {
-        "level": "basic",
-        "skill": "armorer"
-      }
-    ],
-    "specialty": {
-      "creature": "zergling1"
-    }
-  }
+	"wertex" : {
+		"class" : "overseer",
+		"female" : false,
+		"texts" : {
+			"name" : "Wertex",
+			"biography" : "Wertex exhausts the enemy with vast zergling packs, striking when its strength gives out.",
+			"specialty" : {
+				"description" : "{Zerglings and Winged Zerglings}\n\n+1 Speed. Attack and Defense increase with hero level.",
+				"tooltip" : "Creature Bonus: Zerglings",
+				"name" : "Zerglings"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "swarm/heroes/wertex/spec-small.png",
+			"specialtyLarge" : "swarm/heroes/wertex/spec-large.png",
+			"large" : "swarm/heroes/wertex/portrait-large.png",
+			"small" : "swarm/heroes/wertex/portrait-small.png"
+		},
+		"army" : [
+			{
+				"creature" : "zergling1",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "zergling1",
+				"min" : 8,
+				"max" : 9
+			},
+			{
+				"creature" : "zergling1",
+				"min" : 4,
+				"max" : 6
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "biomass"
+			},
+			{
+				"level" : "basic",
+				"skill" : "armorer"
+			}
+		],
+		"specialty" : {
+			"creature" : "zergling1"
+		}
+	}
 }

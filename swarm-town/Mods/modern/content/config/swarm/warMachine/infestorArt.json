@@ -1,21 +1,21 @@
 {
-  "infestor": {
-    "type": [
-      "HERO"
-    ],
-    "warMachine": "infestor",
-    "class": "SPECIAL",
-    "slot": "MACH1",
-    "value": 3500,
-    "text": {
-      "name": "Infestor",
-      "description": "{Infestor}\n\nWar machine (Ballista slot). Base damage: 2–3, increased by the hero's Attack. Without Artillery, it shoots automatically. Artillery grants manual control; Basic: 1 shot, 50% chance of double damage; Advanced: 2 shots, 75%; Expert: 2 shots, 100%. Spore hits reduce living enemies' maximum HP on the target and adjacent hexes by 10% for 3 rounds; repeated hits refresh the effect. Price: 3500 gold.",
-      "event": "You discover an Infestor in the field."
-    },
-    "graphics": {
-      "image": "swarm/iconsSmall/infestoricon.png",
-      "map": "swarm/map/AVWTANK.def",
-      "scenarioBonus": "swarm/scenarioBonus/bonusBlank.png"
-    }
-  }
+	"infestor" : {
+		"type" : [
+			"HERO"
+		],
+		"warMachine" : "infestor",
+		"class" : "SPECIAL",
+		"slot" : "MACH1",
+		"value" : 3500,
+		"text" : {
+			"name" : "Infestor",
+			"description" : "{Infestor}\n\nWar machine (Ballista slot). Base damage: 2–3, increased by the hero's Attack. Without Artillery, it shoots automatically. Artillery grants manual control; Basic: 1 shot, 50% chance of double damage; Advanced: 2 shots, 75%; Expert: 2 shots, 100%. Spore hits reduce living enemies' maximum HP on the target and adjacent hexes by 10% for 3 rounds; repeated hits refresh the effect. Price: 3500 gold.",
+			"event" : "You discover an Infestor in the field."
+		},
+		"graphics" : {
+			"image" : "swarm/iconsSmall/infestoricon.png",
+			"map" : "swarm/map/AVWTANK.def",
+			"scenarioBonus" : "swarm/scenarioBonus/bonusBlank.png"
+		}
+	}
 }

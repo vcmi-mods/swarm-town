@@ -1,284 +1,284 @@
 {
-  "swHeroDisperse": {
-    "type": "combat",
-    "name": "Swarm Dispersal",
-    "school": {},
-    "level": 1,
-    "power": 0,
-    "defaultGainChance": 0,
-    "gainChance": {},
-    "targetType": "CREATURE",
-    "flags": {
-      "positive": true,
-      "special": true
-    },
-    "graphics": {
-      "iconBook": "swarm/heroAbilities/disperse-book.png",
-      "iconEffect": "swarm/heroAbilities/disperse-effect.png",
-      "iconScenarioBonus": "swarm/heroAbilities/disperse-scenario.png",
-      "iconScroll": "swarm/heroAbilities/disperse-scroll.png",
-      "iconImmune": "swarm/heroAbilities/disperse-bonus.png"
-    },
-    "animation": {},
-    "sounds": {
-      "cast": "ANTIMAGK"
-    },
-    "levels": {
-      "base": {
-        "description": "Once per battle, using the hero's spell action: the Swarm takes 25% less spell damage for 1 round, but cannot retaliate.",
-        "cost": 0,
-        "power": 0,
-        "range": "0",
-        "targetModifier": {
-          "smart": true
-        },
-        "battleEffects": {
-          "swHeroAbility": {
-            "type": "swHeroActive",
-            "mode": "disperse",
-            "once": true
-          }
-        }
-      },
-      "none": {},
-      "basic": {},
-      "advanced": {},
-      "expert": {}
-    }
-  },
-  "swHeroCocoon": {
-    "type": "combat",
-    "name": "Living Cocoon",
-    "school": {},
-    "level": 1,
-    "power": 0,
-    "defaultGainChance": 0,
-    "gainChance": {},
-    "targetType": "CREATURE",
-    "flags": {
-      "positive": true,
-      "special": true
-    },
-    "graphics": {
-      "iconBook": "swarm/heroAbilities/cocoon-book.png",
-      "iconEffect": "swarm/heroAbilities/cocoon-effect.png",
-      "iconScenarioBonus": "swarm/heroAbilities/cocoon-scenario.png",
-      "iconScroll": "swarm/heroAbilities/cocoon-scroll.png",
-      "iconImmune": "swarm/heroAbilities/cocoon-bonus.png"
-    },
-    "animation": {},
-    "sounds": {
-      "cast": "PARALYZE"
-    },
-    "levels": {
-      "base": {
-        "description": "Once per battle: a Swarm stack takes 40% less attack/direct-spell damage for 1 round, but cannot act or retaliate.",
-        "cost": 0,
-        "power": 0,
-        "range": "0",
-        "targetModifier": {
-          "smart": true
-        },
-        "battleEffects": {
-          "swHeroAbility": {
-            "type": "swHeroActive",
-            "mode": "cocoon",
-            "once": true
-          }
-        }
-      },
-      "none": {},
-      "basic": {},
-      "advanced": {},
-      "expert": {}
-    }
-  },
-  "swHeroSever": {
-    "type": "combat",
-    "name": "Sever Link",
-    "school": {},
-    "level": 1,
-    "power": 0,
-    "defaultGainChance": 0,
-    "gainChance": {},
-    "targetType": "CREATURE",
-    "flags": {
-      "negative": true,
-      "special": true
-    },
-    "graphics": {
-      "iconBook": "swarm/heroAbilities/sever-book.png",
-      "iconEffect": "swarm/heroAbilities/sever-effect.png",
-      "iconScenarioBonus": "swarm/heroAbilities/sever-scenario.png",
-      "iconScroll": "swarm/heroAbilities/sever-scroll.png",
-      "iconImmune": "swarm/heroAbilities/sever-bonus.png"
-    },
-    "animation": {},
-    "sounds": {
-      "cast": "DISPELL"
-    },
-    "levels": {
-      "base": {
-        "description": "Once per battle, removes an enemy's Attack/Defense bonuses from hero stats, artifacts and specialty for 1 round.",
-        "cost": 0,
-        "power": 0,
-        "range": "0",
-        "targetModifier": {
-          "smart": true
-        },
-        "battleEffects": {
-          "swHeroAbility": {
-            "type": "swHeroActive",
-            "mode": "sever",
-            "once": true
-          }
-        }
-      },
-      "none": {},
-      "basic": {},
-      "advanced": {},
-      "expert": {}
-    }
-  },
-  "swHeroLink": {
-    "type": "combat",
-    "name": "Synaptic Node",
-    "school": {},
-    "level": 1,
-    "power": 0,
-    "defaultGainChance": 0,
-    "gainChance": {},
-    "targetType": "CREATURE",
-    "flags": {
-      "positive": true,
-      "special": true
-    },
-    "graphics": {
-      "iconBook": "swarm/heroAbilities/link-book.png",
-      "iconEffect": "swarm/heroAbilities/link-effect.png",
-      "iconScenarioBonus": "swarm/heroAbilities/link-scenario.png",
-      "iconScroll": "swarm/heroAbilities/link-scroll.png",
-      "iconImmune": "swarm/heroAbilities/link-bonus.png"
-    },
-    "animation": {},
-    "sounds": {
-      "cast": "FORGET"
-    },
-    "levels": {
-      "base": {
-        "description": "Links 2 Swarm stacks for 2 rounds. The first takes 20% less attack/direct-spell damage, limited by donor HP. The donor loses 1 HP per 4 HP actually taken, rounded down. One link; 8 mana.",
-        "cost": 8,
-        "power": 0,
-        "range": "0",
-        "targetModifier": {
-          "smart": true
-        },
-        "battleEffects": {
-          "swHeroAbility": {
-            "type": "swHeroActive",
-            "mode": "link",
-            "once": false
-          }
-        }
-      },
-      "none": {},
-      "basic": {},
-      "advanced": {},
-      "expert": {}
-    }
-  },
-  "swHeroOverload": {
-    "type": "combat",
-    "name": "Neural Overload",
-    "school": {},
-    "level": 1,
-    "power": 20,
-    "defaultGainChance": 0,
-    "gainChance": {},
-    "targetType": "CREATURE",
-    "flags": {
-      "negative": true,
-      "special": true
-    },
-    "graphics": {
-      "iconBook": "swarm/heroAbilities/overload-book.png",
-      "iconEffect": "swarm/heroAbilities/overload-effect.png",
-      "iconScenarioBonus": "swarm/heroAbilities/overload-scenario.png",
-      "iconScroll": "swarm/heroAbilities/overload-scroll.png",
-      "iconImmune": "swarm/heroAbilities/overload-bonus.png"
-    },
-    "animation": {},
-    "sounds": {
-      "cast": "LIGHTBLT"
-    },
-    "levels": {
-      "base": {
-        "description": "For 2 rounds, an enemy's next attack or retaliation triggers 20 + 20 x Spell Power damage. One charge; 8 mana.",
-        "cost": 8,
-        "power": 20,
-        "range": "0",
-        "targetModifier": {
-          "smart": true
-        },
-        "battleEffects": {
-          "swHeroAbility": {
-            "type": "swHeroActive",
-            "mode": "overload",
-            "once": false
-          }
-        }
-      },
-      "none": {},
-      "basic": {},
-      "advanced": {},
-      "expert": {}
-    }
-  },
-  "swHeroReturn": {
-    "type": "combat",
-    "name": "Return to Brood",
-    "school": {},
-    "level": 1,
-    "power": 0,
-    "defaultGainChance": 0,
-    "gainChance": {},
-    "targetType": "CREATURE",
-    "flags": {
-      "positive": true,
-      "special": true
-    },
-    "graphics": {
-      "iconBook": "swarm/heroAbilities/return-book.png",
-      "iconEffect": "swarm/heroAbilities/return-effect.png",
-      "iconScenarioBonus": "swarm/heroAbilities/return-scenario.png",
-      "iconScroll": "swarm/heroAbilities/return-scroll.png",
-      "iconImmune": "swarm/heroAbilities/return-bonus.png"
-    },
-    "animation": {},
-    "sounds": {
-      "cast": "SACRIF1"
-    },
-    "levels": {
-      "base": {
-        "description": "Once per battle, restores Swarm creatures using equal HP from another Swarm stack. Cannot exceed starting numbers; leaves the donor at least 1 HP.",
-        "cost": 0,
-        "power": 0,
-        "range": "0",
-        "targetModifier": {
-          "smart": true
-        },
-        "battleEffects": {
-          "swHeroAbility": {
-            "type": "swHeroActive",
-            "mode": "returnLife",
-            "once": true
-          }
-        }
-      },
-      "none": {},
-      "basic": {},
-      "advanced": {},
-      "expert": {}
-    }
-  }
+	"swHeroDisperse" : {
+		"type" : "combat",
+		"name" : "Swarm Dispersal",
+		"school" : {},
+		"level" : 1,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"targetType" : "CREATURE",
+		"flags" : {
+			"positive" : true,
+			"special" : true
+		},
+		"graphics" : {
+			"iconBook" : "swarm/heroAbilities/disperse-book.png",
+			"iconEffect" : "swarm/heroAbilities/disperse-effect.png",
+			"iconScenarioBonus" : "swarm/heroAbilities/disperse-scenario.png",
+			"iconScroll" : "swarm/heroAbilities/disperse-scroll.png",
+			"iconImmune" : "swarm/heroAbilities/disperse-bonus.png"
+		},
+		"animation" : {},
+		"sounds" : {
+			"cast" : "ANTIMAGK"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "Once per battle, using the hero's spell action: the Swarm takes 25% less spell damage for 1 round, but cannot retaliate.",
+				"cost" : 0,
+				"power" : 0,
+				"range" : "0",
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"swHeroAbility" : {
+						"type" : "swHeroActive",
+						"mode" : "disperse",
+						"once" : true
+					}
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		}
+	},
+	"swHeroCocoon" : {
+		"type" : "combat",
+		"name" : "Living Cocoon",
+		"school" : {},
+		"level" : 1,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"targetType" : "CREATURE",
+		"flags" : {
+			"positive" : true,
+			"special" : true
+		},
+		"graphics" : {
+			"iconBook" : "swarm/heroAbilities/cocoon-book.png",
+			"iconEffect" : "swarm/heroAbilities/cocoon-effect.png",
+			"iconScenarioBonus" : "swarm/heroAbilities/cocoon-scenario.png",
+			"iconScroll" : "swarm/heroAbilities/cocoon-scroll.png",
+			"iconImmune" : "swarm/heroAbilities/cocoon-bonus.png"
+		},
+		"animation" : {},
+		"sounds" : {
+			"cast" : "PARALYZE"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "Once per battle: a Swarm stack takes 40% less attack/direct-spell damage for 1 round, but cannot act or retaliate.",
+				"cost" : 0,
+				"power" : 0,
+				"range" : "0",
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"swHeroAbility" : {
+						"type" : "swHeroActive",
+						"mode" : "cocoon",
+						"once" : true
+					}
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		}
+	},
+	"swHeroSever" : {
+		"type" : "combat",
+		"name" : "Sever Link",
+		"school" : {},
+		"level" : 1,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"targetType" : "CREATURE",
+		"flags" : {
+			"negative" : true,
+			"special" : true
+		},
+		"graphics" : {
+			"iconBook" : "swarm/heroAbilities/sever-book.png",
+			"iconEffect" : "swarm/heroAbilities/sever-effect.png",
+			"iconScenarioBonus" : "swarm/heroAbilities/sever-scenario.png",
+			"iconScroll" : "swarm/heroAbilities/sever-scroll.png",
+			"iconImmune" : "swarm/heroAbilities/sever-bonus.png"
+		},
+		"animation" : {},
+		"sounds" : {
+			"cast" : "DISPELL"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "Once per battle, removes an enemy's Attack/Defense bonuses from hero stats, artifacts and specialty for 1 round.",
+				"cost" : 0,
+				"power" : 0,
+				"range" : "0",
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"swHeroAbility" : {
+						"type" : "swHeroActive",
+						"mode" : "sever",
+						"once" : true
+					}
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		}
+	},
+	"swHeroLink" : {
+		"type" : "combat",
+		"name" : "Synaptic Node",
+		"school" : {},
+		"level" : 1,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"targetType" : "CREATURE",
+		"flags" : {
+			"positive" : true,
+			"special" : true
+		},
+		"graphics" : {
+			"iconBook" : "swarm/heroAbilities/link-book.png",
+			"iconEffect" : "swarm/heroAbilities/link-effect.png",
+			"iconScenarioBonus" : "swarm/heroAbilities/link-scenario.png",
+			"iconScroll" : "swarm/heroAbilities/link-scroll.png",
+			"iconImmune" : "swarm/heroAbilities/link-bonus.png"
+		},
+		"animation" : {},
+		"sounds" : {
+			"cast" : "FORGET"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "Links 2 Swarm stacks for 2 rounds. The first takes 20% less attack/direct-spell damage, limited by donor HP. The donor loses 1 HP per 4 HP actually taken, rounded down. One link; 8 mana.",
+				"cost" : 8,
+				"power" : 0,
+				"range" : "0",
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"swHeroAbility" : {
+						"type" : "swHeroActive",
+						"mode" : "link",
+						"once" : false
+					}
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		}
+	},
+	"swHeroOverload" : {
+		"type" : "combat",
+		"name" : "Neural Overload",
+		"school" : {},
+		"level" : 1,
+		"power" : 20,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"targetType" : "CREATURE",
+		"flags" : {
+			"negative" : true,
+			"special" : true
+		},
+		"graphics" : {
+			"iconBook" : "swarm/heroAbilities/overload-book.png",
+			"iconEffect" : "swarm/heroAbilities/overload-effect.png",
+			"iconScenarioBonus" : "swarm/heroAbilities/overload-scenario.png",
+			"iconScroll" : "swarm/heroAbilities/overload-scroll.png",
+			"iconImmune" : "swarm/heroAbilities/overload-bonus.png"
+		},
+		"animation" : {},
+		"sounds" : {
+			"cast" : "LIGHTBLT"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "For 2 rounds, an enemy's next attack or retaliation triggers 20 + 20 x Spell Power damage. One charge; 8 mana.",
+				"cost" : 8,
+				"power" : 20,
+				"range" : "0",
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"swHeroAbility" : {
+						"type" : "swHeroActive",
+						"mode" : "overload",
+						"once" : false
+					}
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		}
+	},
+	"swHeroReturn" : {
+		"type" : "combat",
+		"name" : "Return to Brood",
+		"school" : {},
+		"level" : 1,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"targetType" : "CREATURE",
+		"flags" : {
+			"positive" : true,
+			"special" : true
+		},
+		"graphics" : {
+			"iconBook" : "swarm/heroAbilities/return-book.png",
+			"iconEffect" : "swarm/heroAbilities/return-effect.png",
+			"iconScenarioBonus" : "swarm/heroAbilities/return-scenario.png",
+			"iconScroll" : "swarm/heroAbilities/return-scroll.png",
+			"iconImmune" : "swarm/heroAbilities/return-bonus.png"
+		},
+		"animation" : {},
+		"sounds" : {
+			"cast" : "SACRIF1"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "Once per battle, restores Swarm creatures using equal HP from another Swarm stack. Cannot exceed starting numbers; leaves the donor at least 1 HP.",
+				"cost" : 0,
+				"power" : 0,
+				"range" : "0",
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"swHeroAbility" : {
+						"type" : "swHeroActive",
+						"mode" : "returnLife",
+						"once" : true
+					}
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		}
+	}
 }

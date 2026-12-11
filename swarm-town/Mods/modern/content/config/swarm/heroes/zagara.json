@@ -1,51 +1,51 @@
 {
-  "zagara": {
-    "class": "overseer",
-    "female": true,
-    "texts": {
-      "name": "Krazha",
-      "biography": "Krazha directs lesser queens through the Swarm's will and spreads her broods from new nests.",
-      "specialty": {
-        "description": "{Queens and Primal Queens}\n\n+1 Speed. Attack and Defense increase with hero level.",
-        "tooltip": "Creature Bonus: Queens",
-        "name": "Queens"
-      }
-    },
-    "images": {
-      "specialtySmall": "swarm/heroes/zagara/spec-small.png",
-      "specialtyLarge": "swarm/heroes/zagara/spec-large.png",
-      "large": "swarm/heroes/zagara/source-v2-large.png",
-      "small": "swarm/heroes/zagara/source-v2-small.png"
-    },
-    "army": [
-      {
-        "creature": "zergling1",
-        "min": 10,
-        "max": 15
-      },
-      {
-        "creature": "roach1",
-        "min": 6,
-        "max": 9
-      },
-      {
-        "creature": "hydralisk1",
-        "min": 4,
-        "max": 6
-      }
-    ],
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "wisdom"
-      },
-      {
-        "level": "basic",
-        "skill": "waterMagic"
-      }
-    ],
-    "specialty": {
-      "creature": "queen1"
-    }
-  }
+	"zagara" : {
+		"class" : "overseer",
+		"female" : true,
+		"texts" : {
+			"name" : "Krazha",
+			"biography" : "Krazha directs lesser queens through the Swarm's will and spreads her broods from new nests.",
+			"specialty" : {
+				"description" : "{Queens and Primal Queens}\n\n+1 Speed. Attack and Defense increase with hero level.",
+				"tooltip" : "Creature Bonus: Queens",
+				"name" : "Queens"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "swarm/heroes/zagara/spec-small.png",
+			"specialtyLarge" : "swarm/heroes/zagara/spec-large.png",
+			"large" : "swarm/heroes/zagara/source-v2-large.png",
+			"small" : "swarm/heroes/zagara/source-v2-small.png"
+		},
+		"army" : [
+			{
+				"creature" : "zergling1",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "roach1",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "hydralisk1",
+				"min" : 4,
+				"max" : 6
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "wisdom"
+			},
+			{
+				"level" : "basic",
+				"skill" : "waterMagic"
+			}
+		],
+		"specialty" : {
+			"creature" : "queen1"
+		}
+	}
 }

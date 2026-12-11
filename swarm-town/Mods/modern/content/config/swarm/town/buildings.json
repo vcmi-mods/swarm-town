@@ -1,432 +1,432 @@
 {
-  "swarm": {
-    "town": {
-      "buildings": {
-        "mageGuild1": {
-          "description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
-          "name": "Mage Guild Level 1",
-          "cost": {
-            "wood": 5,
-            "ore": 5,
-            "gold": 2000
-          }
-        },
-        "mageGuild2": {
-          "description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
-          "name": "Mage Guild Level 2",
-          "cost": {
-            "wood": 5,
-            "mercury": 4,
-            "ore": 5,
-            "sulfur": 4,
-            "crystal": 4,
-            "gems": 4,
-            "gold": 1000
-          }
-        },
-        "mageGuild3": {
-          "description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
-          "name": "Mage Guild Level 3",
-          "cost": {
-            "wood": 5,
-            "mercury": 6,
-            "ore": 5,
-            "sulfur": 6,
-            "crystal": 6,
-            "gems": 6,
-            "gold": 1000
-          }
-        },
-        "mageGuild4": {
-          "description": "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
-          "name": "Mage Guild Level 4",
-          "cost": {
-            "wood": 5,
-            "mercury": 8,
-            "ore": 5,
-            "sulfur": 8,
-            "crystal": 8,
-            "gems": 8,
-            "gold": 1000
-          }
-        },
-        "tavern": {
-          "name": "Tavern",
-          "description": "The Tavern increases morale for troops defending the city.",
-          "cost": {
-            "wood": 5,
-            "gold": 500
-          }
-        },
-        "fort": {
-          "name": "Fort",
-          "description": "The Fort provides your town with defensive walls.",
-          "cost": {
-            "wood": 20,
-            "ore": 20,
-            "gold": 5000
-          }
-        },
-        "citadel": {
-          "name": "Citadel",
-          "description": "Adds a defensive tower and obstacles. Base creature growth +50%.",
-          "cost": {
-            "ore": 5,
-            "gold": 2500
-          }
-        },
-        "castle": {
-          "name": "Castle",
-          "description": "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth.",
-          "cost": {
-            "wood": 10,
-            "ore": 10,
-            "gold": 5000
-          }
-        },
-        "villageHall": {
-          "name": "Village Hall",
-          "description": "The Village Hall allows you to purchase town structures and earns your kingdom 500 gold per day."
-        },
-        "townHall": {
-          "name": "Town Hall",
-          "description": "The Town Hall allows you to purchase town structures and earns your kingdom 1000 gold per day.",
-          "cost": {
-            "gold": 2500
-          }
-        },
-        "cityHall": {
-          "name": "City Hall",
-          "description": "The City Hall allows you to purchase town structures and earns your kingdom 2000 gold per day.",
-          "cost": {
-            "gold": 5000
-          }
-        },
-        "capitol": {
-          "name": "Capitol",
-          "description": "The Capitol earns your kingdom 4000 gold per day.",
-          "cost": {
-            "gold": 10000
-          }
-        },
-        "marketplace": {
-          "name": "Marketplace",
-          "description": "Allows you to trade resources. Exchange rates improve with each marketplace you own.",
-          "cost": {
-            "wood": 5,
-            "gold": 500
-          },
-          "marketModes": [
-            "resource-resource",
-            "resource-player"
-          ]
-        },
-        "resourceSilo": {
-          "description": "The Resource Silo provides you with an 1 additional crystal each day.",
-          "name": "Resource Silo",
-          "cost": {
-            "ore": 5,
-            "gold": 5000
-          },
-          "requires": [
-            "marketplace"
-          ],
-          "produce": {
-            "crystal": 1
-          }
-        },
-        "blacksmith": {
-          "description": "The Blacksmith allows you to purchase an Infestor.",
-          "name": "Blacksmith",
-          "warMachine": "infestor",
-          "cost": {
-            "wood": 5,
-            "gold": 1000
-          }
-        },
-        "special1": {
-          "description": "The Nidus Channel allows the hero to move between castles without losing mana or movement points.",
-          "name": "Nidus Channel",
-          "cost": {
-            "ore": 5,
-            "wood": 5,
-            "gold": 5000
-          },
-          "type": "castleGate",
-          "requires": [
-            "citadel"
-          ]
-        },
-        "special2": {
-          "description": "The Sunken Colony grants defending creatures +2 Attack during a siege of this town.",
-          "name": "Sunken Colony",
-          "cost": {
-            "gold": 1000
-          },
-          "bonuses": [
-            {
-              "type": "PRIMARY_SKILL",
-              "subtype": "primarySkill.attack",
-              "val": 2
-            }
-          ],
-          "requires": [
-            "fort"
-          ]
-        },
-        "horde1": {
-          "description": "The Nest increases weekly Zergling growth by 10.",
-          "name": "Nest",
-          "cost": {
-            "gold": 1000
-          },
-          "requires": [
-            "dwellingLvl1"
-          ]
-        },
-        "horde1Upgr": {
-          "description": "The Nest increases weekly Zergling growth by 10.",
-          "name": "Nest",
-          "cost": {
-            "gold": 1000
-          },
-          "requires": [
-            "horde1"
-          ]
-        },
-        "special3": {
-          "name": "Infestation Web",
-          "description": "Grants each visiting hero +1 Attack once.",
-          "cost": {
-            "wood": 5,
-            "gold": 1000
-          },
-          "configuration": {
-            "visitMode": "hero",
-            "rewards": [
-              {
-                "message": "Infestation Web increases your Attack by 1.",
-                "primary": {
-                  "attack": 1
-                }
-              }
-            ]
-          }
-        },
-        "grail": {
-          "description": "Chrysalis grants all your towns an extra 50% of base creature growth including Citadel or Castle bonuses. This town then gains an additional 50% of its total weekly growth. Provides 5000 extra gold daily and +10 Attack to all your heroes.",
-          "name": "Chrysalis",
-          "bonuses": [
-            {
-              "type": "CREATURE_GROWTH_PERCENT",
-              "val": 50,
-              "propagator": "PLAYER"
-            },
-            {
-              "type": "PRIMARY_SKILL",
-              "subtype": "attack",
-              "val": 10,
-              "propagator": "PLAYER"
-            }
-          ]
-        },
-        "dwellingLvl1": {
-          "description": "Spawning Pool allows you to recruit Zerglings.",
-          "name": "Spawning Pool",
-          "cost": {
-            "ore": 10,
-            "gold": 500
-          },
-          "requires": [
-            "fort"
-          ]
-        },
-        "dwellingLvl2": {
-          "description": "Spore Colony allows you to recruit Roaches.",
-          "name": "Spore Colony",
-          "cost": {
-            "wood": 5,
-            "ore": 5,
-            "gold": 1000
-          },
-          "requires": [
-            "allOf",
-            [
-              "fort"
-            ],
-            [
-              "blacksmith"
-            ]
-          ]
-        },
-        "dwellingLvl3": {
-          "description": "Hydralisk Den allows you to recruit Hydralisks.",
-          "name": "Hydralisk Den",
-          "cost": {
-            "ore": 5,
-            "gold": 1000
-          },
-          "requires": [
-            "allOf",
-            [
-              "dwellingLvl1"
-            ],
-            [
-              "blacksmith"
-            ]
-          ]
-        },
-        "dwellingLvl4": {
-          "description": "Evolution Chamber allows you to recruit Mutalisks.",
-          "name": "Evolution Chamber",
-          "cost": {
-            "ore": 5,
-            "gold": 2000
-          },
-          "requires": [
-            "dwellingLvl3"
-          ]
-        },
-        "dwellingLvl5": {
-          "description": "Queens’ Lair allows you to recruit Queens.",
-          "name": "Queens Lair",
-          "cost": {
-            "wood": 5,
-            "mercury": 2,
-            "ore": 5,
-            "sulfur": 2,
-            "crystal": 2,
-            "gems": 2,
-            "gold": 3000
-          },
-          "requires": [
-            "allOf",
-            [
-              "dwellingLvl1"
-            ],
-            [
-              "dwellingLvl2"
-            ]
-          ]
-        },
-        "dwellingLvl6": {
-          "description": "Ultralisk Cavern allows you to recruit Ultralisks.",
-          "name": "Ultralisk Cavern",
-          "cost": {
-            "wood": 20,
-            "gold": 5000
-          },
-          "requires": [
-            "allOf",
-            [
-              "dwellingLvl3"
-            ],
-            [
-              "dwellingLvl5"
-            ]
-          ]
-        },
-        "dwellingLvl7": {
-          "description": "Brutalisk Mound allows you to recruit Brutalisks.",
-          "name": "Brutalisk Mound",
-          "cost": {
-            "gold": 10000,
-            "wood": 10,
-            "ore": 10,
-            "crystal": 10
-          },
-          "requires": [
-            "allOf",
-            [
-              "dwellingLvl6"
-            ],
-            [
-              "mageGuild1"
-            ]
-          ]
-        },
-        "dwellingUpLvl1": {
-          "description": "Upg. Spawning Pool allows you to recruit Winged Zerglings.",
-          "name": "Upg. Spawning Pool",
-          "cost": {
-            "ore": 5,
-            "gold": 1000
-          },
-          "upgrades": "dwellingLvl1"
-        },
-        "dwellingUpLvl2": {
-          "description": "Upg. Spore Colony allows you to recruit Ravagers.",
-          "name": "Upg. Spore Colony",
-          "cost": {
-            "wood": 5,
-            "ore": 5,
-            "gold": 1000
-          },
-          "upgrades": "dwellingLvl2"
-        },
-        "dwellingUpLvl3": {
-          "description": "Upg. Hydralisk Den allows you to recruit Primal Hydralisks.",
-          "name": "Upg. Hydralisk Den",
-          "cost": {
-            "ore": 5,
-            "gold": 1000
-          },
-          "requires": [
-            "allOf",
-            [
-              "fort"
-            ],
-            [
-              "dwellingUpLvl1"
-            ]
-          ],
-          "upgrades": "dwellingLvl3"
-        },
-        "dwellingUpLvl4": {
-          "description": "Upg. Evolution Chamber allows you to recruit Primal Mutalisks.",
-          "name": "Upg. Evolution Chamber",
-          "cost": {
-            "ore": 5,
-            "crystal": 5,
-            "gold": 2000
-          },
-          "upgrades": "dwellingLvl4"
-        },
-        "dwellingUpLvl5": {
-          "description": "Upg. Queens’ Lair allows you to recruit Primal Queens.",
-          "name": "Upg. Queens Lair",
-          "cost": {
-            "wood": 2,
-            "mercury": 2,
-            "ore": 2,
-            "sulfur": 2,
-            "crystal": 2,
-            "gems": 2,
-            "gold": 1000
-          },
-          "upgrades": "dwellingLvl5"
-        },
-        "dwellingUpLvl6": {
-          "description": "Upg. Ultralisk Cavern allows you to recruit Noxious Ultralisks.",
-          "name": "Upg. Ultralisk Cavern",
-          "cost": {
-            "wood": 10,
-            "gold": 3000
-          },
-          "upgrades": "dwellingLvl6"
-        },
-        "dwellingUpLvl7": {
-          "description": "Upg. Brutalisk Mound allows you to recruit Hunterlings.",
-          "name": "Upg. Brutalisk Mound",
-          "cost": {
-            "gold": 15000,
-            "wood": 10,
-            "ore": 10,
-            "crystal": 10
-          },
-          "upgrades": "dwellingLvl7"
-        }
-      }
-    }
-  }
+	"swarm" : {
+		"town" : {
+			"buildings" : {
+				"mageGuild1" : {
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"name" : "Mage Guild Level 1",
+					"cost" : {
+						"wood" : 5,
+						"ore" : 5,
+						"gold" : 2000
+					}
+				},
+				"mageGuild2" : {
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"name" : "Mage Guild Level 2",
+					"cost" : {
+						"wood" : 5,
+						"mercury" : 4,
+						"ore" : 5,
+						"sulfur" : 4,
+						"crystal" : 4,
+						"gems" : 4,
+						"gold" : 1000
+					}
+				},
+				"mageGuild3" : {
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"name" : "Mage Guild Level 3",
+					"cost" : {
+						"wood" : 5,
+						"mercury" : 6,
+						"ore" : 5,
+						"sulfur" : 6,
+						"crystal" : 6,
+						"gems" : 6,
+						"gold" : 1000
+					}
+				},
+				"mageGuild4" : {
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"name" : "Mage Guild Level 4",
+					"cost" : {
+						"wood" : 5,
+						"mercury" : 8,
+						"ore" : 5,
+						"sulfur" : 8,
+						"crystal" : 8,
+						"gems" : 8,
+						"gold" : 1000
+					}
+				},
+				"tavern" : {
+					"name" : "Tavern",
+					"description" : "The Tavern increases morale for troops defending the city.",
+					"cost" : {
+						"wood" : 5,
+						"gold" : 500
+					}
+				},
+				"fort" : {
+					"name" : "Fort",
+					"description" : "The Fort provides your town with defensive walls.",
+					"cost" : {
+						"wood" : 20,
+						"ore" : 20,
+						"gold" : 5000
+					}
+				},
+				"citadel" : {
+					"name" : "Citadel",
+					"description" : "Adds a defensive tower and obstacles. Base creature growth +50%.",
+					"cost" : {
+						"ore" : 5,
+						"gold" : 2500
+					}
+				},
+				"castle" : {
+					"name" : "Castle",
+					"description" : "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth.",
+					"cost" : {
+						"wood" : 10,
+						"ore" : 10,
+						"gold" : 5000
+					}
+				},
+				"villageHall" : {
+					"name" : "Village Hall",
+					"description" : "The Village Hall allows you to purchase town structures and earns your kingdom 500 gold per day."
+				},
+				"townHall" : {
+					"name" : "Town Hall",
+					"description" : "The Town Hall allows you to purchase town structures and earns your kingdom 1000 gold per day.",
+					"cost" : {
+						"gold" : 2500
+					}
+				},
+				"cityHall" : {
+					"name" : "City Hall",
+					"description" : "The City Hall allows you to purchase town structures and earns your kingdom 2000 gold per day.",
+					"cost" : {
+						"gold" : 5000
+					}
+				},
+				"capitol" : {
+					"name" : "Capitol",
+					"description" : "The Capitol earns your kingdom 4000 gold per day.",
+					"cost" : {
+						"gold" : 10000
+					}
+				},
+				"marketplace" : {
+					"name" : "Marketplace",
+					"description" : "Allows you to trade resources. Exchange rates improve with each marketplace you own.",
+					"cost" : {
+						"wood" : 5,
+						"gold" : 500
+					},
+					"marketModes" : [
+						"resource-resource",
+						"resource-player"
+					]
+				},
+				"resourceSilo" : {
+					"description" : "The Resource Silo provides you with an 1 additional crystal each day.",
+					"name" : "Resource Silo",
+					"cost" : {
+						"ore" : 5,
+						"gold" : 5000
+					},
+					"requires" : [
+						"marketplace"
+					],
+					"produce" : {
+						"crystal" : 1
+					}
+				},
+				"blacksmith" : {
+					"description" : "The Blacksmith allows you to purchase an Infestor.",
+					"name" : "Blacksmith",
+					"warMachine" : "infestor",
+					"cost" : {
+						"wood" : 5,
+						"gold" : 1000
+					}
+				},
+				"special1" : {
+					"description" : "The Nidus Channel allows the hero to move between castles without losing mana or movement points.",
+					"name" : "Nidus Channel",
+					"cost" : {
+						"ore" : 5,
+						"wood" : 5,
+						"gold" : 5000
+					},
+					"type" : "castleGate",
+					"requires" : [
+						"citadel"
+					]
+				},
+				"special2" : {
+					"description" : "The Sunken Colony grants defending creatures +2 Attack during a siege of this town.",
+					"name" : "Sunken Colony",
+					"cost" : {
+						"gold" : 1000
+					},
+					"bonuses" : [
+						{
+							"type" : "PRIMARY_SKILL",
+							"subtype" : "primarySkill.attack",
+							"val" : 2
+						}
+					],
+					"requires" : [
+						"fort"
+					]
+				},
+				"horde1" : {
+					"description" : "The Nest increases weekly Zergling growth by 10.",
+					"name" : "Nest",
+					"cost" : {
+						"gold" : 1000
+					},
+					"requires" : [
+						"dwellingLvl1"
+					]
+				},
+				"horde1Upgr" : {
+					"description" : "The Nest increases weekly Zergling growth by 10.",
+					"name" : "Nest",
+					"cost" : {
+						"gold" : 1000
+					},
+					"requires" : [
+						"horde1"
+					]
+				},
+				"special3" : {
+					"name" : "Infestation Web",
+					"description" : "Grants each visiting hero +1 Attack once.",
+					"cost" : {
+						"wood" : 5,
+						"gold" : 1000
+					},
+					"configuration" : {
+						"visitMode" : "hero",
+						"rewards" : [
+							{
+								"message" : "Infestation Web increases your Attack by 1.",
+								"primary" : {
+									"attack" : 1
+								}
+							}
+						]
+					}
+				},
+				"grail" : {
+					"description" : "Chrysalis grants all your towns an extra 50% of base creature growth including Citadel or Castle bonuses. This town then gains an additional 50% of its total weekly growth. Provides 5000 extra gold daily and +10 Attack to all your heroes.",
+					"name" : "Chrysalis",
+					"bonuses" : [
+						{
+							"type" : "CREATURE_GROWTH_PERCENT",
+							"val" : 50,
+							"propagator" : "PLAYER"
+						},
+						{
+							"type" : "PRIMARY_SKILL",
+							"subtype" : "attack",
+							"val" : 10,
+							"propagator" : "PLAYER"
+						}
+					]
+				},
+				"dwellingLvl1" : {
+					"description" : "Spawning Pool allows you to recruit Zerglings.",
+					"name" : "Spawning Pool",
+					"cost" : {
+						"ore" : 10,
+						"gold" : 500
+					},
+					"requires" : [
+						"fort"
+					]
+				},
+				"dwellingLvl2" : {
+					"description" : "Spore Colony allows you to recruit Roaches.",
+					"name" : "Spore Colony",
+					"cost" : {
+						"wood" : 5,
+						"ore" : 5,
+						"gold" : 1000
+					},
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"blacksmith"
+						]
+					]
+				},
+				"dwellingLvl3" : {
+					"description" : "Hydralisk Den allows you to recruit Hydralisks.",
+					"name" : "Hydralisk Den",
+					"cost" : {
+						"ore" : 5,
+						"gold" : 1000
+					},
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl1"
+						],
+						[
+							"blacksmith"
+						]
+					]
+				},
+				"dwellingLvl4" : {
+					"description" : "Evolution Chamber allows you to recruit Mutalisks.",
+					"name" : "Evolution Chamber",
+					"cost" : {
+						"ore" : 5,
+						"gold" : 2000
+					},
+					"requires" : [
+						"dwellingLvl3"
+					]
+				},
+				"dwellingLvl5" : {
+					"description" : "Queens’ Lair allows you to recruit Queens.",
+					"name" : "Queens Lair",
+					"cost" : {
+						"wood" : 5,
+						"mercury" : 2,
+						"ore" : 5,
+						"sulfur" : 2,
+						"crystal" : 2,
+						"gems" : 2,
+						"gold" : 3000
+					},
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl1"
+						],
+						[
+							"dwellingLvl2"
+						]
+					]
+				},
+				"dwellingLvl6" : {
+					"description" : "Ultralisk Cavern allows you to recruit Ultralisks.",
+					"name" : "Ultralisk Cavern",
+					"cost" : {
+						"wood" : 20,
+						"gold" : 5000
+					},
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl3"
+						],
+						[
+							"dwellingLvl5"
+						]
+					]
+				},
+				"dwellingLvl7" : {
+					"description" : "Brutalisk Mound allows you to recruit Brutalisks.",
+					"name" : "Brutalisk Mound",
+					"cost" : {
+						"gold" : 10000,
+						"wood" : 10,
+						"ore" : 10,
+						"crystal" : 10
+					},
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl6"
+						],
+						[
+							"mageGuild1"
+						]
+					]
+				},
+				"dwellingUpLvl1" : {
+					"description" : "Upg. Spawning Pool allows you to recruit Winged Zerglings.",
+					"name" : "Upg. Spawning Pool",
+					"cost" : {
+						"ore" : 5,
+						"gold" : 1000
+					},
+					"upgrades" : "dwellingLvl1"
+				},
+				"dwellingUpLvl2" : {
+					"description" : "Upg. Spore Colony allows you to recruit Ravagers.",
+					"name" : "Upg. Spore Colony",
+					"cost" : {
+						"wood" : 5,
+						"ore" : 5,
+						"gold" : 1000
+					},
+					"upgrades" : "dwellingLvl2"
+				},
+				"dwellingUpLvl3" : {
+					"description" : "Upg. Hydralisk Den allows you to recruit Primal Hydralisks.",
+					"name" : "Upg. Hydralisk Den",
+					"cost" : {
+						"ore" : 5,
+						"gold" : 1000
+					},
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"dwellingUpLvl1"
+						]
+					],
+					"upgrades" : "dwellingLvl3"
+				},
+				"dwellingUpLvl4" : {
+					"description" : "Upg. Evolution Chamber allows you to recruit Primal Mutalisks.",
+					"name" : "Upg. Evolution Chamber",
+					"cost" : {
+						"ore" : 5,
+						"crystal" : 5,
+						"gold" : 2000
+					},
+					"upgrades" : "dwellingLvl4"
+				},
+				"dwellingUpLvl5" : {
+					"description" : "Upg. Queens’ Lair allows you to recruit Primal Queens.",
+					"name" : "Upg. Queens Lair",
+					"cost" : {
+						"wood" : 2,
+						"mercury" : 2,
+						"ore" : 2,
+						"sulfur" : 2,
+						"crystal" : 2,
+						"gems" : 2,
+						"gold" : 1000
+					},
+					"upgrades" : "dwellingLvl5"
+				},
+				"dwellingUpLvl6" : {
+					"description" : "Upg. Ultralisk Cavern allows you to recruit Noxious Ultralisks.",
+					"name" : "Upg. Ultralisk Cavern",
+					"cost" : {
+						"wood" : 10,
+						"gold" : 3000
+					},
+					"upgrades" : "dwellingLvl6"
+				},
+				"dwellingUpLvl7" : {
+					"description" : "Upg. Brutalisk Mound allows you to recruit Hunterlings.",
+					"name" : "Upg. Brutalisk Mound",
+					"cost" : {
+						"gold" : 15000,
+						"wood" : 10,
+						"ore" : 10,
+						"crystal" : 10
+					},
+					"upgrades" : "dwellingLvl7"
+				}
+			}
+		}
+	}
 }

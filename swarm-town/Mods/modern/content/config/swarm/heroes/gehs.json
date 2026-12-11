@@ -1,61 +1,61 @@
 {
-  "gehs": {
-    "class": "overseer",
-    "female": false,
-    "texts": {
-      "name": "Gehs",
-      "biography": "Gehs relies on a ruthless opening charge that leaves his prey no time to recover.",
-      "specialty": {
-        "name": "Pack Hunt",
-        "tooltip": "Pack Hunt",
-        "description": "The Swarm deals 10% more melee damage if another allied Swarm stack stands next to the target."
-      }
-    },
-    "images": {
-      "specialtySmall": "swarm/heroAbilities/hunt-small.png",
-      "specialtyLarge": "swarm/heroAbilities/hunt-large.png",
-      "large": "swarm/heroes/gehs/portrait-large.png",
-      "small": "swarm/heroes/gehs/portrait-small.png"
-    },
-    "army": [
-      {
-        "creature": "zergling1",
-        "min": 10,
-        "max": 15
-      },
-      {
-        "creature": "roach1",
-        "min": 6,
-        "max": 9
-      },
-      {
-        "creature": "hydralisk1",
-        "min": 4,
-        "max": 6
-      }
-    ],
-    "skills": [
-      {
-        "skill": "offence",
-        "level": "advanced"
-      }
-    ],
-    "specialty": {
-      "bonuses": {
-        "uniqueSkill": {
-          "type": "BATTLE_EVENT_TRIGGER",
-          "subtype": "swHeroHunt",
-          "val": 1,
-          "icon": "swarm/heroAbilities/hunt-bonus.png",
-          "stacking": "swarmHeroes.specialty.gehs",
-          "limiters": [
-            {
-              "type": "FACTION_LIMITER",
-              "faction": "swarm-town.modern:swarm"
-            }
-          ]
-        }
-      }
-    }
-  }
+	"gehs" : {
+		"class" : "overseer",
+		"female" : false,
+		"texts" : {
+			"name" : "Gehs",
+			"biography" : "Gehs relies on a ruthless opening charge that leaves his prey no time to recover.",
+			"specialty" : {
+				"name" : "Pack Hunt",
+				"tooltip" : "Pack Hunt",
+				"description" : "The Swarm deals 10% more melee damage if another allied Swarm stack stands next to the target."
+			}
+		},
+		"images" : {
+			"specialtySmall" : "swarm/heroAbilities/hunt-small.png",
+			"specialtyLarge" : "swarm/heroAbilities/hunt-large.png",
+			"large" : "swarm/heroes/gehs/portrait-large.png",
+			"small" : "swarm/heroes/gehs/portrait-small.png"
+		},
+		"army" : [
+			{
+				"creature" : "zergling1",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "roach1",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "hydralisk1",
+				"min" : 4,
+				"max" : 6
+			}
+		],
+		"skills" : [
+			{
+				"skill" : "offence",
+				"level" : "advanced"
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"uniqueSkill" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "swHeroHunt",
+					"val" : 1,
+					"icon" : "swarm/heroAbilities/hunt-bonus.png",
+					"stacking" : "swarmHeroes.specialty.gehs",
+					"limiters" : [
+						{
+							"type" : "FACTION_LIMITER",
+							"faction" : "swarm-town.modern:swarm"
+						}
+					]
+				}
+			}
+		}
+	}
 }

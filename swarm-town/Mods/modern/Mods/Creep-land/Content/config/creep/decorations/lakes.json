@@ -1,41 +1,41 @@
 {
-  "core:lake": {
-    "types": {
-      "object": {
-        "templates": {
-          "swcrCreepLake01": {
-            "animation": "creep/lakes/swcrCreepLake01.def",
-            "allowedTerrains": [
-              "creep"
-            ],
-            "mask": [
-              "BBB",
-              "BBB"
-            ]
-          },
-          "swcrCreepLake02": {
-            "animation": "creep/lakes/swcrCreepLake02.def",
-            "allowedTerrains": [
-              "creep"
-            ],
-            "mask": [
-              "BBBB",
-              "BBBB"
-            ]
-          },
-          "swcrCreepLake03": {
-            "animation": "creep/lakes/swcrCreepLake03.def",
-            "allowedTerrains": [
-              "creep"
-            ],
-            "mask": [
-              "BBBB",
-              "BBBB",
-              "BBB0"
-            ]
-          }
-        }
-      }
-    }
-  }
+	"core:lake" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"swcrCreepLake01" : {
+						"animation" : "creep/lakes/swcrCreepLake01.def",
+						"allowedTerrains" : [
+							"creep"
+						],
+						"mask" : [
+							"BBB",
+							"BBB"
+						]
+					},
+					"swcrCreepLake02" : {
+						"animation" : "creep/lakes/swcrCreepLake02.def",
+						"allowedTerrains" : [
+							"creep"
+						],
+						"mask" : [
+							"BBBB",
+							"BBBB"
+						]
+					},
+					"swcrCreepLake03" : {
+						"animation" : "creep/lakes/swcrCreepLake03.def",
+						"allowedTerrains" : [
+							"creep"
+						],
+						"mask" : [
+							"BBBB",
+							"BBBB",
+							"BBB0"
+						]
+					}
+				}
+			}
+		}
+	}
 }

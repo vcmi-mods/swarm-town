@@ -1,166 +1,166 @@
 {
-  "ravager2": {
-    "name": {
-      "plural": "Ravagers",
-      "singular": "Ravager"
-    },
-    "advMapAmount": {
-      "max": 30,
-      "min": 20
-    },
-    "faction": "swarm",
-    "aiValue": 270,
-    "attack": 7,
-    "cost": {
-      "gold": 160
-    },
-    "damage": {
-      "max": 4,
-      "min": 2
-    },
-    "defense": 7,
-    "fightValue": 205,
-    "graphics": {
-      "animation": "swarm/battle/ravager2",
-      "animationTime": {
-        "attack": 1,
-        "idle": 10,
-        "walk": 1
-      },
-      "map": "swarm/map/ravager2map",
-      "iconSmall": "swarm/iconsSmall/ravager2s.png",
-      "iconLarge": "swarm/iconsBig/ravager2l.png",
-      "timeBetweenFidgets": 1,
-      "missile": {
-        "projectile": "swarm/battle/projectile/rav2proc",
-        "attackClimaxFrame": 5,
-        "offset": {
-          "upperX": 41,
-          "upperY": -72,
-          "middleX": 50,
-          "middleY": -55,
-          "lowerX": 29,
-          "lowerY": -44
-        },
-        "frameAngles": [
-          90,
-          72,
-          45,
-          27,
-          0,
-          -27,
-          -45,
-          -72,
-          -90
-        ]
-      }
-    },
-    "growth": 8,
-    "doubleWide": true,
-    "hitPoints": 20,
-    "level": 2,
-    "shots": 12,
-    "sound": {
-      "attack": "swarm/ravager_shoot.wav",
-      "defend": "swarm/ravager_defend.wav",
-      "killed": "swarm/ravager_death.wav",
-      "move": "swarm/queen_move.wav",
-      "wince": "swarm/ravager_hit.wav",
-      "shoot": "swarm/ravager_shoot.wav"
-    },
-    "speed": 6,
-    "abilities": {
-      "canshoot": {
-        "type": "SHOOTER",
-        "icon": "swarm/abilities/native/shooting.png"
-      },
-      "castsFireRing": {
-        "type": "SPELLCASTER",
-        "subtype": "swarm-town.modern:corrosiveBile",
-        "val": 3,
-        "description": "Corrosive Bile: 5 damage per Ravager in the target and adjacent hexes. Hits allies.",
-        "icon": "swarm/abilities/native/corrosiveBile.png"
-      },
-      "caster": {
-        "type": "CASTS",
-        "val": 2,
-        "hidden": true
-      },
-      "castsCorrosiveBile2": {
-        "type": "SPELLCASTER",
-        "subtype": "swarm-town.modern:corrosiveBile2",
-        "val": 3,
-        "description": "Dissolving Bile: removes the selected Force Field. Shares two casts with Corrosive Bile.",
-        "icon": "swarm/abilities/native/dissolvingBile.png"
-      },
-      "armoredCarapace": {
-        "type": "GENERAL_DAMAGE_REDUCTION",
-        "subtype": "damageTypeRanged",
-        "val": 15,
-        "description": "Armored carapace: reduces ranged attack damage by 15%.",
-        "icon": "swarm/abilities/native/armoredCarapace.png"
-      },
-      "bilePower": {
-        "type": "SPECIFIC_SPELL_POWER",
-        "subtype": "swarm-town.modern:corrosiveBile",
-        "val": 5,
-        "hidden": true
-      }
-    },
-    "stackExperience": [
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "attack"
-        },
-        "values": [
-          0,
-          0,
-          1,
-          1,
-          1,
-          2,
-          2,
-          2,
-          2,
-          3
-        ]
-      },
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "defence"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACK_HEALTH"
-        },
-        "values": [
-          0,
-          0,
-          1,
-          1,
-          2,
-          2,
-          2,
-          3,
-          3,
-          4
-        ]
-      }
-    ]
-  }
+	"ravager2" : {
+		"name" : {
+			"plural" : "Ravagers",
+			"singular" : "Ravager"
+		},
+		"advMapAmount" : {
+			"max" : 30,
+			"min" : 20
+		},
+		"faction" : "swarm",
+		"aiValue" : 270,
+		"attack" : 7,
+		"cost" : {
+			"gold" : 160
+		},
+		"damage" : {
+			"max" : 4,
+			"min" : 2
+		},
+		"defense" : 7,
+		"fightValue" : 205,
+		"graphics" : {
+			"animation" : "swarm/battle/ravager2",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"map" : "swarm/map/ravager2map",
+			"iconSmall" : "swarm/iconsSmall/ravager2s.png",
+			"iconLarge" : "swarm/iconsBig/ravager2l.png",
+			"timeBetweenFidgets" : 1,
+			"missile" : {
+				"projectile" : "swarm/battle/projectile/rav2proc",
+				"attackClimaxFrame" : 5,
+				"offset" : {
+					"upperX" : 41,
+					"upperY" : -72,
+					"middleX" : 50,
+					"middleY" : -55,
+					"lowerX" : 29,
+					"lowerY" : -44
+				},
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90
+				]
+			}
+		},
+		"growth" : 8,
+		"doubleWide" : true,
+		"hitPoints" : 20,
+		"level" : 2,
+		"shots" : 12,
+		"sound" : {
+			"attack" : "swarm/ravager_shoot.wav",
+			"defend" : "swarm/ravager_defend.wav",
+			"killed" : "swarm/ravager_death.wav",
+			"move" : "swarm/queen_move.wav",
+			"wince" : "swarm/ravager_hit.wav",
+			"shoot" : "swarm/ravager_shoot.wav"
+		},
+		"speed" : 6,
+		"abilities" : {
+			"canshoot" : {
+				"type" : "SHOOTER",
+				"icon" : "swarm/abilities/native/shooting.png"
+			},
+			"castsFireRing" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "swarm-town.modern:corrosiveBile",
+				"val" : 3,
+				"description" : "Corrosive Bile: 5 damage per Ravager in the target and adjacent hexes. Hits allies.",
+				"icon" : "swarm/abilities/native/corrosiveBile.png"
+			},
+			"caster" : {
+				"type" : "CASTS",
+				"val" : 2,
+				"hidden" : true
+			},
+			"castsCorrosiveBile2" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "swarm-town.modern:corrosiveBile2",
+				"val" : 3,
+				"description" : "Dissolving Bile: removes the selected Force Field. Shares two casts with Corrosive Bile.",
+				"icon" : "swarm/abilities/native/dissolvingBile.png"
+			},
+			"armoredCarapace" : {
+				"type" : "GENERAL_DAMAGE_REDUCTION",
+				"subtype" : "damageTypeRanged",
+				"val" : 15,
+				"description" : "Armored carapace: reduces ranged attack damage by 15%.",
+				"icon" : "swarm/abilities/native/armoredCarapace.png"
+			},
+			"bilePower" : {
+				"type" : "SPECIFIC_SPELL_POWER",
+				"subtype" : "swarm-town.modern:corrosiveBile",
+				"val" : 5,
+				"hidden" : true
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			}
+		]
+	}
 }

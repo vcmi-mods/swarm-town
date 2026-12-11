@@ -1,50 +1,50 @@
 {
-  "basepath": "swarm/battle/projectile/infestorSporeShot/",
-  "images": [
-    {
-      "group": 0,
-      "frame": 0,
-      "file": "00.png"
-    },
-    {
-      "group": 0,
-      "frame": 1,
-      "file": "01.png"
-    },
-    {
-      "group": 0,
-      "frame": 2,
-      "file": "02.png"
-    },
-    {
-      "group": 0,
-      "frame": 3,
-      "file": "03.png"
-    },
-    {
-      "group": 0,
-      "frame": 4,
-      "file": "04.png"
-    },
-    {
-      "group": 0,
-      "frame": 5,
-      "file": "05.png"
-    },
-    {
-      "group": 0,
-      "frame": 6,
-      "file": "06.png"
-    },
-    {
-      "group": 0,
-      "frame": 7,
-      "file": "07.png"
-    },
-    {
-      "group": 0,
-      "frame": 8,
-      "file": "08.png"
-    }
-  ]
+	"basepath" : "swarm/battle/projectile/infestorSporeShot/",
+	"images" : [
+		{
+			"group" : 0,
+			"frame" : 0,
+			"file" : "00.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 1,
+			"file" : "01.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 2,
+			"file" : "02.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 3,
+			"file" : "03.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 4,
+			"file" : "04.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 5,
+			"file" : "05.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 6,
+			"file" : "06.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 7,
+			"file" : "07.png"
+		},
+		{
+			"group" : 0,
+			"frame" : 8,
+			"file" : "08.png"
+		}
+	]
 }

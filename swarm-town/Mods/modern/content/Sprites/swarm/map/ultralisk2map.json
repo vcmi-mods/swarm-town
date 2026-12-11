@@ -1,187 +1,187 @@
 {
-  "images": [
-    {
-      "group": 0,
-      "frame": 0,
-      "file": "ult2map01.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 1,
-      "file": "ult2map01.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 2,
-      "file": "ult2map01.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 3,
-      "file": "ult2map01.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 4,
-      "file": "ult2map01.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 5,
-      "file": "ult2map05.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 6,
-      "file": "ult2map07.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 7,
-      "file": "ult2map09.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 8,
-      "file": "ult2map11.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 9,
-      "file": "ult2map13.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 10,
-      "file": "ult2map15.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 11,
-      "file": "ult2map17.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 12,
-      "file": "ult2map19.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 13,
-      "file": "ult2map21.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 14,
-      "file": "ult2map23.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 15,
-      "file": "ult2map25.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 16,
-      "file": "ult2map27.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 17,
-      "file": "ult2map29.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 18,
-      "file": "ult2map31.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 19,
-      "file": "ult2map33.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 20,
-      "file": "ult2map35.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 21,
-      "file": "ult2map37.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 22,
-      "file": "ult2map38.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 23,
-      "file": "ult2map01.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 24,
-      "file": "ult2map01.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    },
-    {
-      "group": 0,
-      "frame": 25,
-      "file": "ult2map01.png",
-      "generateShadow": 2,
-      "generateOverlay": 1
-    }
-  ],
-  "basepath": "swarm/map/ultralisk2map/"
+	"images" : [
+		{
+			"group" : 0,
+			"frame" : 0,
+			"file" : "ult2map01.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 1,
+			"file" : "ult2map01.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 2,
+			"file" : "ult2map01.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 3,
+			"file" : "ult2map01.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 4,
+			"file" : "ult2map01.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 5,
+			"file" : "ult2map05.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 6,
+			"file" : "ult2map07.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 7,
+			"file" : "ult2map09.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 8,
+			"file" : "ult2map11.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 9,
+			"file" : "ult2map13.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 10,
+			"file" : "ult2map15.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 11,
+			"file" : "ult2map17.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 12,
+			"file" : "ult2map19.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 13,
+			"file" : "ult2map21.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 14,
+			"file" : "ult2map23.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 15,
+			"file" : "ult2map25.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 16,
+			"file" : "ult2map27.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 17,
+			"file" : "ult2map29.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 18,
+			"file" : "ult2map31.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 19,
+			"file" : "ult2map33.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 20,
+			"file" : "ult2map35.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 21,
+			"file" : "ult2map37.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 22,
+			"file" : "ult2map38.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 23,
+			"file" : "ult2map01.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 24,
+			"file" : "ult2map01.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 0,
+			"frame" : 25,
+			"file" : "ult2map01.png",
+			"generateShadow" : 2,
+			"generateOverlay" : 1
+		}
+	],
+	"basepath" : "swarm/map/ultralisk2map/"
 }

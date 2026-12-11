@@ -1,40 +1,40 @@
 {
-  "core:creatureGeneratorCommon": {
-    "types": {
-      "swcrAberrationNest": {
-        "name": "Aberration Nest",
-        "creatures": [
-          [
-            "swarm-town.modern:swcrAberration"
-          ]
-        ],
-        "guards": true,
-        "rmg": {
-          "value": 3500,
-          "rarity": 30,
-          "zoneLimit": 1
-        },
-        "templates": {
-          "base": {
-            "animation": "swarm/aberrationDwelling.def",
-            "allowedTerrains": [
-              "creep"
-            ],
-            "visitableFrom": [
-              "---",
-              "-+-",
-              "+++"
-            ],
-            "mask": [
-              "VVV",
-              "VBB",
-              "BAB"
-            ]
-          }
-        },
-        "kingdomOverviewImage": "swarm/aberrationDwellingOverview.png",
-        "bannedForRandomDwelling": true
-      }
-    }
-  }
+	"core:creatureGeneratorCommon" : {
+		"types" : {
+			"swcrAberrationNest" : {
+				"name" : "Aberration Nest",
+				"creatures" : [
+					[
+						"swarm-town.modern:swcrAberration"
+					]
+				],
+				"guards" : true,
+				"rmg" : {
+					"value" : 3500,
+					"rarity" : 30,
+					"zoneLimit" : 1
+				},
+				"templates" : {
+					"base" : {
+						"animation" : "swarm/aberrationDwelling.def",
+						"allowedTerrains" : [
+							"creep"
+						],
+						"visitableFrom" : [
+							"---",
+							"-+-",
+							"+++"
+						],
+						"mask" : [
+							"VVV",
+							"VBB",
+							"BAB"
+						]
+					}
+				},
+				"kingdomOverviewImage" : "swarm/aberrationDwellingOverview.png",
+				"bannedForRandomDwelling" : true
+			}
+		}
+	}
 }

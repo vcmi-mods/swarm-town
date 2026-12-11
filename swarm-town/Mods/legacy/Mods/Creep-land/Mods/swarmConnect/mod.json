@@ -1,29 +1,29 @@
 {
-  "name": "Swarm connector",
-  "description": "Adds a unique bank.",
-  "modType": "Compatibility",
-  "version": "1.0",
-  "author": "Zeryss, ",
-  "contact": "https://vk.com/club184999722",
-  "chinese": {
-    "name": "虫群连接器",
-    "description": "将菌毯设为虫群的本土地形，并添加专属生物宝屋。"
-  },
-  "changelog": {
-    "1.0": [
-      "Initial release"
-    ]
-  },
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "depends": [
-    "swarm-town.legacy"
-  ],
-  "factions": [
-    "config/creep/terrain/factionTerrain.json"
-  ],
-  "objects": [
-    "config/creep/banks/Infested.json"
-  ]
+	"name" : "Swarm connector",
+	"description" : "Adds a unique bank.",
+	"modType" : "Compatibility",
+	"version" : "1.0",
+	"author" : "Zeryss, ",
+	"contact" : "https://vk.com/club184999722",
+	"chinese" : {
+		"name" : "虫群连接器",
+		"description" : "将菌毯设为虫群的本土地形，并添加专属生物宝屋。"
+	},
+	"changelog" : {
+		"1.0" : [
+			"Initial release"
+		]
+	},
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"depends" : [
+		"swarm-town.legacy"
+	],
+	"factions" : [
+		"config/creep/terrain/factionTerrain.json"
+	],
+	"objects" : [
+		"config/creep/banks/Infested.json"
+	]
 }

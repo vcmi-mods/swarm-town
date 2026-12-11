@@ -1,52 +1,52 @@
 {
-  "swToxicAura": {
-    "implements": "battleEvent",
-    "script": "swarmCreatures/toxicAura",
-    "patches": [],
-    "priority": 100,
-    "schema": {
-      "type": "object",
-      "properties": {
-        "monitor": {
-          "type": "boolean"
-        }
-      },
-      "additionalProperties": false
-    },
-    "description": "Toxic Aura: adjacent living enemies lose 5% maximum HP for 3 rounds. Refreshed each round and on contact; only the stronger of Toxic Aura and Fungal applies."
-  },
-  "swToxicAuraMonitor": {
-    "implements": "battleEvent",
-    "script": "swarmCreatures/toxicAura",
-    "patches": [],
-    "priority": 100,
-    "schema": {
-      "type": "object",
-      "properties": {
-        "monitor": {
-          "type": "boolean"
-        }
-      },
-      "additionalProperties": false
-    },
-    "description": "Toxic Aura movement observer"
-  },
-  "swToxinHealth": {
-    "implements": "spellEffect",
-    "script": "swarmCreatures/toxinHealth",
-    "patches": [],
-    "schema": {
-      "properties": {
-        "type": {},
-        "optional": {},
-        "indirect": {},
-        "bonus": {
-          "additionalProperties": {
-            "$ref": "bonusInstance.json"
-          }
-        }
-      },
-      "additionalProperties": false
-    }
-  }
+	"swToxicAura" : {
+		"implements" : "battleEvent",
+		"script" : "swarmCreatures/toxicAura",
+		"patches" : [],
+		"priority" : 100,
+		"schema" : {
+			"type" : "object",
+			"properties" : {
+				"monitor" : {
+					"type" : "boolean"
+				}
+			},
+			"additionalProperties" : false
+		},
+		"description" : "Toxic Aura: adjacent living enemies lose 5% maximum HP for 3 rounds. Refreshed each round and on contact; only the stronger of Toxic Aura and Fungal applies."
+	},
+	"swToxicAuraMonitor" : {
+		"implements" : "battleEvent",
+		"script" : "swarmCreatures/toxicAura",
+		"patches" : [],
+		"priority" : 100,
+		"schema" : {
+			"type" : "object",
+			"properties" : {
+				"monitor" : {
+					"type" : "boolean"
+				}
+			},
+			"additionalProperties" : false
+		},
+		"description" : "Toxic Aura movement observer"
+	},
+	"swToxinHealth" : {
+		"implements" : "spellEffect",
+		"script" : "swarmCreatures/toxinHealth",
+		"patches" : [],
+		"schema" : {
+			"properties" : {
+				"type" : {},
+				"optional" : {},
+				"indirect" : {},
+				"bonus" : {
+					"additionalProperties" : {
+						"$ref" : "bonusInstance.json"
+					}
+				}
+			},
+			"additionalProperties" : false
+		}
+	}
 }
